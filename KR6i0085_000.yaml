@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6i0085/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 說無垢稱經疏
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T38/T38n1782.xml
+    old_id: T38n1782
+hash: sha256:48a7be3219d2b82e9e9edc2eccfead678e5de6891b1857c7fbeddff1439de1cd

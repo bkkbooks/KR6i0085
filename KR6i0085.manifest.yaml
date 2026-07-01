@@ -1,0 +1,353 @@
+canonical_identifier: bkk:krp/KR6i0085/v1
+canonical_location: https://kanripo.org/bkk/KR6i0085/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 說無垢稱經疏
+  identifiers:
+    alt_id:
+    - T38n1782
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T38/T38n1782.xml
+    old_id: T38n1782
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 原
+  label: 原
+  source_xml_id: wit2
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: ？
+  label: ？
+  source_xml_id: wit4
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6i0085_000.yaml, hash: 'sha256:48a7be3219d2b82e9e9edc2eccfead678e5de6891b1857c7fbeddff1439de1cd'}
+  - {seq: 2, filename: KR6i0085_002.yaml, hash: 'sha256:4b74265cb199fa9b40ac8136e5490e46b587d2e0e30fb4d9048ac385bdf878fa'}
+  - {seq: 3, filename: KR6i0085_003.yaml, hash: 'sha256:f34bb26f7cdc8eb7fc929641dc7793a9764112a07d57e1ef464cfe24aa8b397b'}
+  - {seq: 4, filename: KR6i0085_004.yaml, hash: 'sha256:d465dff40e9752b54422cc263debdbd83bd4523c3be8045be32997253b8dd4e5'}
+  - {seq: 5, filename: KR6i0085_005.yaml, hash: 'sha256:6699d0a8c65263777426082c114031940559c72f2cb3ac79d037aa40aa50f066'}
+  - {seq: 6, filename: KR6i0085_006.yaml, hash: 'sha256:cb93347ef281c20413d27255cb957344a63b65df87cbd2b72a798d32c577f635'}
+  - {seq: 7, filename: KR6i0085_007.yaml, hash: 'sha256:1d535e94aeb25416f8b3edf18e5f1379e04e834c2501eeaec7f07ceb0899c973'}
+  - {seq: 8, filename: KR6i0085_008.yaml, hash: 'sha256:904f8ac9abb49001b4840be98b0889320c6989f57f64b46515c4109e7ae0cbcb'}
+  - {seq: 9, filename: KR6i0085_009.yaml, hash: 'sha256:42867b7f1ec38029feffd3d96fc6d3087e79a9612eff0b8b28f5f519a0406bf4'}
+  - {seq: 10, filename: KR6i0085_010.yaml, hash: 'sha256:bccdf8f3418004041060192a3b51f49417fc9e13e238a0b43dba6f2a934ab115'}
+  - {seq: 11, filename: KR6i0085_011.yaml, hash: 'sha256:38d8908e0d15a17599c4645bc6e410fbf2eea69e9fa5c089e7f3b4d1bc3def79'}
+  - {seq: 12, filename: KR6i0085_012.yaml, hash: 'sha256:95675a3c60fd03c8728cf1685213737ed0b36fcedd0cb0fb00a39cabfc67834b'}
+  - {seq: 13, filename: KR6i0085_013.yaml, hash: 'sha256:945695c8ba1e94978abdae3cd2e1d57023fd3404bb83eda788f0df1b5899574c'}
+  markers:
+  - {seq: 2, role: markers, filename: assets/KR6i0085_002.markers.yaml, hash: 'sha256:4fbfccdbe8b51db085b847075d9e79c8535e04dbd7c56ac4857a624c3846388b'}
+  - {seq: 3, role: markers, filename: assets/KR6i0085_003.markers.yaml, hash: 'sha256:40aae8ba83b55f1781022fbb64a4c4db269ee6550d8a97ee40c6eb7e41b855eb'}
+  - {seq: 4, role: markers, filename: assets/KR6i0085_004.markers.yaml, hash: 'sha256:2dc5a59a4748f50e5cbb7d0aa435859227c2c5cefc3e64b13a9ca3b66392ca85'}
+  - {seq: 5, role: markers, filename: assets/KR6i0085_005.markers.yaml, hash: 'sha256:8ba6738137d5aab61fc0ea672db5adee989b1397a3be6ebaa82ef6714ca798d9'}
+  - {seq: 6, role: markers, filename: assets/KR6i0085_006.markers.yaml, hash: 'sha256:42bc5c34d24760d3f3059043ff61c110867653bce0062fc94d48d46f6a974c9b'}
+  - {seq: 7, role: markers, filename: assets/KR6i0085_007.markers.yaml, hash: 'sha256:bbdc69510a46198f261002a3e725b09caeb23ad0f2acfdfe09bbeac058b90d1c'}
+  - {seq: 8, role: markers, filename: assets/KR6i0085_008.markers.yaml, hash: 'sha256:49cbbc66056a0e7165f6f69d842d9868ffd01d5bde3efebc6479e23c382499e4'}
+  - {seq: 9, role: markers, filename: assets/KR6i0085_009.markers.yaml, hash: 'sha256:ef444c6d5fe63a4adf1b6c0297adcc7fa2930a3b481f4884008f72a3a46f5e58'}
+  - {seq: 10, role: markers, filename: assets/KR6i0085_010.markers.yaml, hash: 'sha256:fa4198be255bacaf8575392f376b1b5995cb7bc13fe8348d3856b19f908872e0'}
+  - {seq: 11, role: markers, filename: assets/KR6i0085_011.markers.yaml, hash: 'sha256:37ecdff0d73628bdf60cbbe58911b47e8af2c02cae348e43aed7bdd24ae989ed'}
+  - {seq: 12, role: markers, filename: assets/KR6i0085_012.markers.yaml, hash: 'sha256:d72e00bd0487c744b54381cbeaef2dcdd05001c3e6d85507be9f8a73c47d697f'}
+  - {seq: 13, role: markers, filename: assets/KR6i0085_013.markers.yaml, hash: 'sha256:1386e4cc1bc363bfee0590342a3c307da8b8a728c3d96f74f953f58a33d8b9eb'}
+table_of_contents:
+- ref:
+    seq: 2
+    marker_id: KR6i0085_T_001a-juan-start
+    span:
+    - body
+    - 0
+    - 14816
+  label: 說無垢稱經疏卷第一本
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0085_T_001a-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 1 序品(一本-二末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6i0085_T_001a-mulu-2
+    span:
+    - body
+    - 8
+    - 8
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6i0085_T_001b-juan-start
+    span:
+    - body
+    - 0
+    - 9780
+  label: 說無垢稱經疏第一末
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6i0085_T_002a-juan-start
+    span:
+    - body
+    - 0
+    - 18715
+  label: 說無垢稱經贊卷第二本
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6i0085_T_002b-juan-start
+    span:
+    - body
+    - 0
+    - 14014
+  label: 說無垢稱經疏卷第二末至第三之始
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0085_T_003a-juan-start
+    span:
+    - body
+    - 0
+    - 15398
+  label: 說無垢稱經贊卷第三本
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0085_T_003a-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 2 顯不思議方便善巧品(三本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0085_T_003a-mulu-2
+    span:
+    - body
+    - 10650
+    - 10650
+  label: 3 聲聞品(三本-四本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6i0085_T_003a-mulu-3
+    span:
+    - body
+    - 10650
+    - 10650
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6i0085_T_003b-juan-start
+    span:
+    - body
+    - 0
+    - 13279
+  label: 說無垢稱經疏卷第三末
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0085_T_004a-juan-start
+    span:
+    - body
+    - 0
+    - 15849
+  label: 說無垢稱經贊卷第四本
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6i0085_T_004a-mulu-1
+    span:
+    - body
+    - 3959
+    - 3959
+  label: 4 菩薩品(四本-四末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6i0085_T_004b-juan-start
+    span:
+    - body
+    - 0
+    - 10815
+  label: 說無垢稱經贊卷第四末
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6i0085_T_004b-mulu-1
+    span:
+    - body
+    - 2338
+    - 2338
+  label: 5 問疾品(四末-五本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6i0085_T_004b-mulu-2
+    span:
+    - body
+    - 2338
+    - 2338
+  label: '1'
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6i0085_T_005a-juan-start
+    span:
+    - body
+    - 0
+    - 11986
+  label: 說無垢稱經贊卷第五本
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6i0085_T_005a-mulu-1
+    span:
+    - body
+    - 3717
+    - 3717
+  label: 6 不思議品(五本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6i0085_T_005a-mulu-2
+    span:
+    - body
+    - 8859
+    - 8859
+  label: 7 觀有情品(五本-五末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6i0085_T_005b-juan-start
+    span:
+    - body
+    - 0
+    - 13124
+  label: 說無垢稱經疏卷第五末
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6i0085_T_005b-mulu-1
+    span:
+    - body
+    - 3355
+    - 3355
+  label: 8 菩提分品(五末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6i0085_T_005b-mulu-2
+    span:
+    - body
+    - 9572
+    - 9572
+  label: 9 不二法門品(五末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6i0085_T_006a-juan-start
+    span:
+    - body
+    - 0
+    - 14110
+  label: 說無垢稱經贊卷第六本
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6i0085_T_006a-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 10 香臺品(六本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6i0085_T_006a-mulu-2
+    span:
+    - body
+    - 6036
+    - 6036
+  label: 11 菩薩行品(六本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6i0085_T_006b-juan-start
+    span:
+    - body
+    - 0
+    - 12665
+  label: 說無垢稱經贊卷第六末
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6i0085_T_006b-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 12 觀如來品(六末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6i0085_T_006b-mulu-2
+    span:
+    - body
+    - 5152
+    - 5152
+  label: 13 法供養品(六末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6i0085_T_006b-mulu-3
+    span:
+    - body
+    - 10372
+    - 10372
+  label: 14 囑累品(六末)
+  type: mulu
+  level: 1
+hash: sha256:20d0b112c7d209ff999dc9ad1ac490fe1f32518c9922457cd32ccf1785b6be01
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

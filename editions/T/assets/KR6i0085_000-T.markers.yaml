@@ -1,0 +1,2246 @@
+canonical_identifier: bkk:krp/KR6i0085/T/v1/markers/0
+seq: 0
+markers:
+  front:
+  - {type: page-break, offset: 0, content: '', id: KR6i0085_T_000-0993a, 'n': 0993a, ed: T, source_xml_id: T38.1782.0993a}
+  - {type: line-break, offset: 0, content: '', id: KR6i0085_T_000-0993a01, ed: T, 'n': 0993a01}
+  - {type: line-break, offset: 0, content: '', id: KR6i0085_T_000-0993a02, ed: T, 'n': 0993a02}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6i0085_T_000-bkkpn1}
+  - {type: punctuation, offset: 0, content: o, id: KR6i0085_T_000-bkkpn2}
+  - {type: punctuation, offset: 0, content: ., id: KR6i0085_T_000-bkkpn3}
+  - {type: punctuation, offset: 0, content: '1', id: KR6i0085_T_000-bkkpn4}
+  - {type: punctuation, offset: 0, content: '7', id: KR6i0085_T_000-bkkpn5}
+  - {type: punctuation, offset: 0, content: '8', id: KR6i0085_T_000-bkkpn6}
+  - {type: punctuation, offset: 0, content: '2', id: KR6i0085_T_000-bkkpn7}
+  - {type: punctuation, offset: 0, content: '[', id: KR6i0085_T_000-bkkpn8}
+  - {type: punctuation, offset: 0, content: c, id: KR6i0085_T_000-bkkpn9}
+  - {type: punctuation, offset: 0, content: f, id: KR6i0085_T_000-bkkpn10}
+  - {type: punctuation, offset: 0, content: ., id: KR6i0085_T_000-bkkpn11}
+  - {type: punctuation, offset: 0, content: 'N', id: KR6i0085_T_000-bkkpn12}
+  - {type: punctuation, offset: 0, content: o, id: KR6i0085_T_000-bkkpn13}
+  - {type: punctuation, offset: 0, content: ., id: KR6i0085_T_000-bkkpn14}
+  - {type: punctuation, offset: 0, content: '4', id: KR6i0085_T_000-bkkpn15}
+  - {type: punctuation, offset: 0, content: '7', id: KR6i0085_T_000-bkkpn16}
+  - {type: punctuation, offset: 0, content: '6', id: KR6i0085_T_000-bkkpn17}
+  - {type: punctuation, offset: 0, content: ']', id: KR6i0085_T_000-bkkpn18}
+  - {type: line-break, offset: 0, content: '', id: KR6i0085_T_000-0993a03, ed: T, 'n': 0993a03}
+  - {type: variant, offset: 1, length: 1, content: 言, 甲: 六釋本文義者經言}
+  - {type: variant, offset: 9, length: 1, content: 墮X19n0344_p0349a12, 大: 隨, 甲: 墮}
+  - {type: variant, offset: 11, length: 2, content: 吉祥X19n0344_p0337c24, 大: 吉, 甲: 吉祥}
+  - {type: variant, offset: 13, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 16, length: 1, content: 蜜X19n0344_p0264b11, 大: 密, 甲: 蜜}
+  - {type: variant, offset: 20, length: 1, content: 權, 甲: 種}
+  - {type: variant, offset: 22, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 31, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 32, length: 2, content: 慈悲X19n0344_p0303a05, 大: 慈, 甲: 慈悲}
+  - {type: variant, offset: 34, length: 1, content: 蜜X19n0344_p0264b11, 大: 密, 甲: 蜜}
+  - {type: variant, offset: 50, length: 1, content: 自X19n0344_p0290b05, 大: 身, 原: 自, 甲: 自}
+  - {type: variant, offset: 56, length: 1, content: 楚, 原: 楚用}
+  - {type: variant, offset: 57, length: 1, content: 察, 原: '', 甲: 觀察}
+  - {type: variant, offset: 59, length: 1, content: 循, 甲: 脩}
+  - {type: variant, offset: 59, length: 1, content: 去X19n0344_p0349a17, 大: 云, 甲: 去}
+  - {type: variant, offset: 68, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 73, length: 1, content: 以, 甲: 已}
+  - {type: variant, offset: 80, length: 2, content: 無規, 原: 祈現}
+  - {type: variant, offset: 80, length: 1, content: 二, 甲: 三}
+  - {type: variant, offset: 82, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 83, length: 1, content: 福, 原: 福故, 甲: 福故}
+  - {type: variant, offset: 89, length: 1, content: 以, 甲: 已}
+  - {type: variant, offset: 94, length: 3, content: 此非天X19n0344_p0314b10, 大: 非天此, 甲: 此非天}
+  - {type: variant, offset: 95, length: 1, content: 光X19n0344_p0361b02, 大: 支, 甲: 光}
+  - {type: variant, offset: 97, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 100, length: 1, content: 筌, 甲: 詮}
+  - {type: variant, offset: 101, length: 1, content: 生, 甲: 土}
+  - {type: variant, offset: 108, length: 1, content: 十, 甲: 七}
+  - {type: variant, offset: 116, length: 1, content: 施X19n0344_p0264b17, 大: 大, 甲: 施}
+  - {type: variant, offset: 116, length: 2, content: 女說X19n0344_p0349a23, 大: 女, 甲: 女說}
+  - {type: variant, offset: 123, length: 1, content: 有, 甲: 在}
+  - {type: variant, offset: 128, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 133, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 138, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 149, length: 1, content: 耶, 甲: 耶}
+  - {type: variant, offset: 151, length: 1, content: 除X19n0344_p0264b19, 大: 陰, 甲: 除}
+  - {type: variant, offset: 154, length: 1, content: 總, 甲: 總於}
+  - {type: variant, offset: 154, length: 1, content: 法, 甲: ''}
+  - {type: variant, offset: 159, length: 1, content: 握, 甲: 擴}
+  - {type: variant, offset: 164, length: 1, content: 蓋, 甲: 益}
+  - {type: variant, offset: 180, length: 1, content: 生, 甲: 至}
+  - {type: variant, offset: 183, length: 1, content: 義, 甲: 果}
+  - {type: variant, offset: 185, length: 1, content: 覩, 甲: 看}
+  - {type: variant, offset: 194, length: 1, content: 獲, 原: 莊, 甲: 機}
+  - {type: variant, offset: 202, length: 1, content: 洋, 甲: 祥}
+  - {type: variant, offset: 202, length: 3, content: 別分別X19n0344_p0349b05, 大: 別, 甲: 別分別}
+  - {type: variant, offset: 213, length: 1, content: 亦, 甲: 又}
+  - {type: variant, offset: 221, length: 1, content: 則T14n0476_p0573c05, 大: 已, 甲: 即}
+  - {type: variant, offset: 227, length: 0, content: X19n0344_p0303a18, 大: 總, 甲: ''}
+  - {type: variant, offset: 239, length: 1, content: 遵, 甲: 道}
+  - {type: variant, offset: 243, length: 1, content: 蜜X19n0344_p0264b23, 大: 密, 甲: 蜜}
+  - {type: variant, offset: 257, length: 1, content: 教, 甲: 數}
+  - {type: variant, offset: 259, length: 1, content: 家X19n0344_p0303a20, 大: 豪, 甲: 家}
+  - {type: variant, offset: 260, length: 1, content: 足, 甲: 中}
+  - {type: variant, offset: 264, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 266, length: 2, content: 真理X19n0344_p0349b09, 大: 理真, 甲: 真理}
+  - {type: variant, offset: 270, length: 1, content: 足, 甲: 中}
+  - {type: variant, offset: 275, length: 1, content: 臺, 甲: 臺合}
+  - {type: variant, offset: 280, length: 2, content: 彼陳, 甲: 陳彼}
+  - {type: variant, offset: 284, length: 1, content: 永X19n0344_p0361b14, 大: 水, 甲: 永}
+  - {type: variant, offset: 288, length: 1, content: 復, 甲: 復}
+  - {type: variant, offset: 288, length: 1, content: 無T38n1782_p1054c22, 大: 有, 甲: ''}
+  - {type: variant, offset: 296, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 300, length: 1, content: 有, 甲: 生}
+  - {type: variant, offset: 306, length: 1, content: 等, 甲: ''}
+  - {type: variant, offset: 324, length: 1, content: 除X19n0344_p0303a24, 大: 陳, 甲: 除}
+  - {type: variant, offset: 325, length: 1, content: 有, 甲: ''}
+  - {type: variant, offset: 329, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 331, length: 1, content: 袂, 甲: 袂}
+  - {type: variant, offset: 332, length: 1, content: 到, 甲: 到}
+  - {type: variant, offset: 335, length: 1, content: 偶, 甲: 倡}
+  - {type: variant, offset: 335, length: 1, content: 邑X19n0344_p0303a24, 大: 色, 甲: 邑}
+  - {type: variant, offset: 335, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 349, length: 2, content: 善減, 甲: 長滅}
+  - {type: variant, offset: 353, length: 1, content: 教X19n0344_p0264c06, 大: 都, 甲: 教}
+  - {type: variant, offset: 361, length: 1, content: 體, 甲: 休}
+  - {type: variant, offset: 364, length: 1, content: 咕X19n0344_p0314c02, 大: 呫, 甲: 咕}
+  - {type: variant, offset: 373, length: 1, content: 性X19n0344_p0290b22, 大: 情, 原: 性, 甲: 性}
+  - {type: variant, offset: 381, length: 1, content: 闕, 甲: 𨷂}
+  - {type: variant, offset: 390, length: 1, content: 㯲, 甲: 禁}
+  - {type: variant, offset: 411, length: 2, content: 不得X19n0344_p0349b16, 大: 不, 甲: 不得}
+  - {type: variant, offset: 422, length: 1, content: 名, 原: 應名, 甲: 應}
+  - {type: variant, offset: 427, length: 1, content: 因, 甲: 圓}
+  - {type: variant, offset: 438, length: 1, content: 傳, 甲: 得}
+  - {type: variant, offset: 441, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 454, length: 1, content: 迮T27n1545_p0128a17T26n1536_p0406c10, 大: 進, 甲: 迫}
+  - {type: variant, offset: 463, length: 1, content: 雀, 甲: 鵲}
+  - {type: variant, offset: 465, length: 1, content: 有, 甲: ''}
+  - {type: variant, offset: 467, length: 1, content: 蜜X19n0344_p0264c12, 大: 密, 甲: 蜜}
+  - {type: variant, offset: 478, length: 1, content: 邪T08n0235_p0752a18T08n0236ap0756b21, 大: 耶}
+  - {type: variant, offset: 494, length: 2, content: 理義, 甲: 義理}
+  - {type: variant, offset: 495, length: 1, content: 敬, 甲: 救}
+  - {type: variant, offset: 514, length: 1, content: 因, 甲: 圓}
+  - {type: variant, offset: 519, length: 1, content: 假X19n0344_p0290c06, 大: 情, 原: '', 甲: 假}
+  - {type: variant, offset: 526, length: 1, content: 分T14n0476_p0579a13, 大: 念, 甲: 分}
+  - {type: variant, offset: 533, length: 1, content: 亦, 原: 又}
+  - {type: variant, offset: 534, length: 2, content: 謂財, 甲: 財謂}
+  - {type: variant, offset: 536, length: 1, content: 趣, 甲: 起}
+  - {type: variant, offset: 538, length: 1, content: 心, 甲: 相}
+  - {type: variant, offset: 539, length: 2, content: 形相, 原: ''}
+  - {type: variant, offset: 540, length: 1, content: 戒, 甲: 或}
+  - {type: variant, offset: 541, length: 1, content: 令X19n0344_p0349c03, 大: 合, 甲: 令}
+  - {type: variant, offset: 542, length: 1, content: 貧X19n0344_p0264c16, 大: 貪, 甲: 貧}
+  - {type: variant, offset: 542, length: 1, content: 可, 原: ''}
+  - {type: variant, offset: 548, length: 2, content: 詮敘, 甲: 呼轍}
+  - {type: variant, offset: 551, length: 1, content: 合, 甲: 合}
+  - {type: variant, offset: 560, length: 1, content: 從, 甲: ''}
+  - {type: variant, offset: 569, length: 1, content: 德, 甲: ''}
+  - {type: variant, offset: 629, length: 1, content: 他, 甲: 他是}
+  - {type: variant, offset: 631, length: 1, content: 標X19n0344_p0314c20, 大: 票, 甲: 標}
+  - {type: variant, offset: 636, length: 1, content: 標X19n0344_p0314c20, 大: 票, 甲: 標}
+  - {type: variant, offset: 657, length: 1, content: 利, 甲: 利行}
+  - {type: variant, offset: 661, length: 1, content: 勝, 甲: ''}
+  - {type: variant, offset: 666, length: 1, content: 智, 甲: 智}
+  - {type: variant, offset: 668, length: 2, content: 此中X19n0344_p0303b22, 大: 中, 甲: 此中}
+  - {type: variant, offset: 675, length: 1, content: 相, 甲: 想}
+  - {type: variant, offset: 688, length: 1, content: 瞋, 甲: 恚}
+  - {type: variant, offset: 688, length: 1, content: 主, 甲: 至}
+  - {type: variant, offset: 691, length: 1, content: 昔, 甲: 皆}
+  - {type: variant, offset: 695, length: 1, content: 相, 甲: 想}
+  - {type: variant, offset: 702, length: 1, content: 印, 甲: 印}
+  - {type: variant, offset: 712, length: 1, content: 修, 甲: 修諸}
+  - {type: variant, offset: 728, length: 1, content: 諸, 甲: ''}
+  - {type: variant, offset: 730, length: 2, content: 持等, 甲: ''}
+  - {type: variant, offset: 731, length: 1, content: 受, 甲: 食}
+  - {type: variant, offset: 735, length: 1, content: 化X19n0344_p0328c19, 大: 他, 甲: 化}
+  - {type: variant, offset: 740, length: 1, content: 發, 甲: 修}
+  - {type: variant, offset: 743, length: 1, content: 上, 甲: 長}
+  - {type: variant, offset: 754, length: 2, content: 行利X19n0344_p0290c18, 大: 利行, 甲: 行利}
+  - {type: variant, offset: 755, length: 1, content: 益, 甲: 樂}
+  - {type: variant, offset: 756, length: 1, content: 見, 甲: 見色}
+  - {type: variant, offset: 764, length: 1, content: 如, 原: 切}
+  - {type: variant, offset: 768, length: 2, content: 者何X19n0344_p0375a22, 大: 何者, 甲: 者何}
+  - {type: variant, offset: 773, length: 1, content: 所, 甲: ''}
+  - {type: variant, offset: 783, length: 2, content: 現緣, 甲: 觀法}
+  - {type: variant, offset: 785, length: 1, content: 四, 甲: 三}
+  - {type: variant, offset: 794, length: 1, content: 還, 甲: 退}
+  - {type: variant, offset: 797, length: 1, content: 像, 甲: 像也諸}
+  - {type: variant, offset: 798, length: 1, content: 根, 甲: 根信}
+  - {type: variant, offset: 804, length: 1, content: 論, 原: 詮}
+  - {type: variant, offset: 806, length: 1, content: 與, 甲: ''}
+  - {type: variant, offset: 807, length: 1, content: 諸, 甲: ''}
+  - {type: variant, offset: 811, length: 1, content: 雜, 甲: 離}
+  - {type: variant, offset: 825, length: 1, content: 四X19n0344_p0290c22, 大: 三, 原: 四, 甲: 四}
+  - {type: variant, offset: 831, length: 1, content: 下, 原: ''}
+  - {type: variant, offset: 839, length: 2, content: 涅槃, 甲: 菩薩}
+  - {type: variant, offset: 841, length: 1, content: 都, 甲: ''}
+  - {type: variant, offset: 842, length: 1, content: 異, 甲: ''}
+  - {type: variant, offset: 848, length: 1, content: 皆X19n0344_p0362a05, 大: 能, 甲: 皆}
+  - {type: variant, offset: 857, length: 1, content: 牙, 甲: 身}
+  - {type: variant, offset: 864, length: 1, content: 待X19n0344_p0362a06, 大: 侍, 甲: 待}
+  - {type: variant, offset: 871, length: 1, content: 大, 甲: 人}
+  - {type: variant, offset: 877, length: 1, content: 解, 甲: 本性解}
+  - {type: variant, offset: 883, length: 1, content: 人X19n0344_p0246c02, 大: 文, 甲: 人}
+  - {type: variant, offset: 889, length: 1, content: 遍X19n0344_p0291a01, 大: 通, 甲: 遍}
+  - {type: variant, offset: 901, length: 1, content: 本, 甲: 法}
+  - {type: variant, offset: 905, length: 1, content: 戀, 甲: ''}
+  - {type: variant, offset: 906, length: 0, content: X19n0344_p0375b05, 大: 能, 原: '', 甲: ''}
+  - {type: variant, offset: 909, length: 1, content: 從, 甲: ''}
+  - {type: variant, offset: 909, length: 1, content: 如X19n0344_p0375b05, 大: 加}
+  - {type: variant, offset: 911, length: 1, content: 生, 甲: 性}
+  - {type: variant, offset: 915, length: 1, content: 作, 甲: 作}
+  - {type: variant, offset: 923, length: 1, content: 大, 甲: 人}
+  - {type: variant, offset: 923, length: 1, content: 熟, 甲: 就}
+  - {type: variant, offset: 925, length: 1, content: 即, 甲: 即為}
+  - {type: variant, offset: 933, length: 1, content: 身, 甲: ''}
+  - {type: variant, offset: 939, length: 1, content: 徵, 甲: 徹}
+  - {type: variant, offset: 942, length: 1, content: 亦, 原: 又}
+  - {type: variant, offset: 944, length: 1, content: 晈, 甲: 映}
+  - {type: variant, offset: 951, length: 1, content: 輝, 甲: 耀}
+  - {type: variant, offset: 956, length: 1, content: 生, 甲: 立}
+  - {type: variant, offset: 963, length: 1, content: 無, 甲: 無實}
+  - {type: variant, offset: 965, length: 1, content: 次, 原: 恣}
+  - {type: variant, offset: 967, length: 2, content: 唯二, 甲: 焦}
+  - {type: variant, offset: 970, length: 1, content: 示, 甲: 等}
+  - {type: variant, offset: 975, length: 1, content: 聲, 原: 色, 甲: 色}
+  - {type: variant, offset: 984, length: 1, content: 古, 甲: 舊}
+  - {type: variant, offset: 991, length: 1, content: 闕, 甲: 𨷂}
+  - {type: variant, offset: 995, length: 1, content: 一, 甲: 二}
+  - {type: variant, offset: 995, length: 1, content: 未T14n0476_p0579b04, 大: 末}
+  - {type: variant, offset: 1000, length: 1, content: 聲, 甲: 色}
+  - {type: variant, offset: 1007, length: 1, content: 任X19n0344_p0246c08, 大: 住, 甲: 任}
+  - {type: variant, offset: 1008, length: 1, content: 闕, 甲: 𨷂}
+  - {type: variant, offset: 1008, length: 1, content: 堅, 甲: ''}
+  - {type: variant, offset: 1009, length: 2, content: 佛土X19n0344_p0338c17, 大: 佛, 甲: 佛土}
+  - {type: variant, offset: 1014, length: 1, content: 後X19n0344_p0303c19, 大: 得, 甲: 後}
+  - {type: variant, offset: 1016, length: 1, content: 非, 甲: 悲}
+  - {type: variant, offset: 1022, length: 1, content: 齋, 甲: 齊}
+  - {type: variant, offset: 1024, length: 1, content: 雖, 原: 雜}
+  - {type: variant, offset: 1025, length: 1, content: 義, 甲: 義與色}
+  - {type: variant, offset: 1025, length: 1, content: 未X19n0344_p0362a17, 大: 末, 甲: 未}
+  - {type: variant, offset: 1035, length: 3, content: 自此、亦, 甲: 身自}
+  - {type: variant, offset: 1045, length: 1, content: 無, 甲: 無非}
+  - {type: variant, offset: 1047, length: 1, content: 性, 甲: 積}
+  - {type: variant, offset: 1047, length: 3, content: 與無色, 甲: ''}
+  - {type: variant, offset: 1055, length: 1, content: 受X19n0344_p0291a10, 大: 愛, 甲: 受}
+  - {type: variant, offset: 1055, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 1058, length: 1, content: 化T14n0476_p0579b05, 大: 他}
+  - {type: variant, offset: 1063, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 1064, length: 1, content: 趣X19n0344_p0350a23, 大: 起, 甲: 趣}
+  - {type: variant, offset: 1065, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 1066, length: 1, content: 菜, 大: 葉, 甲: 菜}
+  - {type: variant, offset: 1068, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 1070, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 1072, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 1073, length: 2, content: 王公, 大: 公主, 甲: 王公}
+  - {type: variant, offset: 1074, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 1076, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 1078, length: 1, content: 隨X19n0344_p0291a11, 大: 遍, 甲: 隨}
+  - {type: variant, offset: 1078, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 1091, length: 1, content: 化, 甲: 他}
+  - {type: variant, offset: 1092, length: 1, content: 音, 甲: 意}
+  - {type: variant, offset: 1095, length: 1, content: 故, 甲: ''}
+  - {type: variant, offset: 1096, length: 1, content: 曰, 甲: 云}
+  - {type: variant, offset: 1101, length: 1, content: 近, 原: 延}
+  - {type: variant, offset: 1110, length: 1, content: 超X19n0344_p0375b17, 大: 趣, 甲: 超}
+  - {type: variant, offset: 1111, length: 1, content: 番, 甲: 翻}
+  - {type: variant, offset: 1123, length: 1, content: 往X19n0344_p0291a14, 大: 性, 甲: 往}
+  - {type: variant, offset: 1123, length: 0, content: X19n0344_p0329a19, 大: 根, 甲: ''}
+  - {type: variant, offset: 1135, length: 1, content: 亦, 甲: 又}
+  - {type: variant, offset: 1143, length: 1, content: 姓, 甲: 性}
+  - {type: variant, offset: 1157, length: 1, content: 之, 甲: 之}
+  - {type: variant, offset: 1168, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 1169, length: 2, content: 又云, 甲: 文之}
+  - {type: variant, offset: 1171, length: 1, content: 到, 原: 對}
+  - {type: variant, offset: 1173, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 1184, length: 1, content: 待, 甲: 得}
+  - {type: variant, offset: 1195, length: 1, content: 言X19n0344_p0315b04, 大: 之, 甲: 言}
+  - {type: variant, offset: 1197, length: 1, content: 有X19n0344_p0315b04, 大: 者, 甲: 有}
+  - {type: variant, offset: 1199, length: 1, content: 謂, 甲: ''}
+  - {type: variant, offset: 1200, length: 1, content: 就, 甲: 熟}
+  - {type: variant, offset: 1202, length: 1, content: 癡, 甲: 癡慢疑}
+  - {type: variant, offset: 1204, length: 1, content: 亦, 甲: 不}
+  - {type: variant, offset: 1209, length: 1, content: 辦X19n0344_p0291a18, 大: 辨, 甲: 辦}
+  - {type: variant, offset: 1211, length: 1, content: 河, 甲: 何}
+  - {type: variant, offset: 1212, length: 2, content: 盲等X19n0344_p0304a06, 大: 盲, 原: 盲等, 甲: 盲等}
+  - {type: variant, offset: 1215, length: 1, content: 非, 大: ''}
+  - {type: variant, offset: 1216, length: 1, content: 隨, 甲: 隨}
+  - {type: variant, offset: 1228, length: 1, content: 是X19n0344_p0315b06, 大: 見, 甲: 是}
+  - {type: variant, offset: 1237, length: 1, content: 著, 甲: 著能修善本有妙慧也不迴向菩提生執著}
+  - {type: variant, offset: 1243, length: 1, content: 來T14n0476_p0559b02, 大: 未}
+  - {type: variant, offset: 1249, length: 1, content: 劣, 甲: 當}
+  - {type: variant, offset: 1251, length: 1, content: 草, 甲: 芽}
+  - {type: variant, offset: 1262, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 1284, length: 0, content: 󱉫, 甲: 祀}
+  - {type: variant, offset: 1292, length: 1, content: 諸, 甲: 說}
+  - {type: variant, offset: 1307, length: 1, content: 主X19n0344_p0291a24, 大: 立, 甲: 主}
+  - {type: variant, offset: 1309, length: 1, content: 田, 甲: 由}
+  - {type: variant, offset: 1314, length: 1, content: 遠, 原: 惑, 甲: 遠惑}
+  - {type: variant, offset: 1314, length: 1, content: 見, 原: 具}
+  - {type: variant, offset: 1327, length: 2, content: 皆是X19n0344_p0339a21, 大: 是, 原: 也, 甲: 皆是}
+  - {type: variant, offset: 1330, length: 1, content: 捶X19n0344_p0291b01, 大: 搖, 甲: 捶}
+  - {type: variant, offset: 1333, length: 1, content: 樂, 原: 穩}
+  - {type: variant, offset: 1361, length: 0, content: X19n0344_p0339b01, 大: 善巧, 甲: ''}
+  - {type: variant, offset: 1363, length: 1, content: 右X19n0344_p0362b07, 大: 各, 甲: 右}
+  - {type: variant, offset: 1365, length: 1, content: 二, 甲: 二翻}
+  - {type: variant, offset: 1367, length: 1, content: 番, 甲: 翻}
+  - {type: variant, offset: 1383, length: 1, content: 趣, 甲: 處}
+  - {type: variant, offset: 1385, length: 1, content: 說, 甲: 設}
+  - {type: variant, offset: 1387, length: 2, content: 無常X19n0344_p0339b01, 大: 無, 甲: 無常}
+  - {type: variant, offset: 1398, length: 1, content: 若X19n0344_p0350b22, 大: 答, 甲: 若}
+  - {type: variant, offset: 1400, length: 1, content: 樂, 原: 等}
+  - {type: variant, offset: 1403, length: 2, content: 是名X19n0344_p0339b04, 大: 名, 甲: 是名}
+  - {type: variant, offset: 1404, length: 1, content: 三, 原: 二}
+  - {type: variant, offset: 1435, length: 1, content: 來, 甲: 來生}
+  - {type: variant, offset: 1449, length: 1, content: 初, 甲: 相}
+  - {type: variant, offset: 1457, length: 1, content: 瞻, 大: 膽}
+  - {type: variant, offset: 1462, length: 1, content: 相, 甲: 想}
+  - {type: variant, offset: 1475, length: 1, content: 間X19n0344_p0339b09, 大: 問, 原: 間, 甲: 間}
+  - {type: variant, offset: 1489, length: 1, content: 樂, 原: 等}
+  - {type: variant, offset: 1494, length: 1, content: 方, 原: ''}
+  - {type: variant, offset: 1500, length: 1, content: 勝, 甲: 勝謂}
+  - {type: variant, offset: 1502, length: 1, content: 若, 甲: 苦}
+  - {type: variant, offset: 1512, length: 1, content: 蜜X19n0344_p0291b10, 大: 密, 甲: 蜜}
+  - {type: variant, offset: 1512, length: 1, content: 戒, 甲: 或}
+  - {type: variant, offset: 1519, length: 1, content: 情, 甲: 情情}
+  - {type: variant, offset: 1520, length: 1, content: 來, 甲: 未}
+  - {type: variant, offset: 1521, length: 1, content: 道, 甲: 噵}
+  - {type: variant, offset: 1531, length: 1, content: 共, 甲: 共}
+  - {type: variant, offset: 1539, length: 1, content: 減, 甲: 滅}
+  - {type: variant, offset: 1555, length: 1, content: 權X19n0344_p0291b13, 大: 種, 甲: 權}
+  - {type: variant, offset: 1573, length: 1, content: 其, 甲: 具}
+  - {type: variant, offset: 1581, length: 1, content: 根X19n0344_p0258a15, 大: 不, 甲: 根}
+  - {type: variant, offset: 1583, length: 1, content: 即, 甲: 則}
+  - {type: variant, offset: 1583, length: 1, content: 云T34n1723_p0675c07, 大: 去}
+  - {type: variant, offset: 1590, length: 1, content: 法, 甲: 法者}
+  - {type: variant, offset: 1614, length: 13, content: 而不永滅」，云而非眾生觀應寂滅, 甲: '', 原: 不永滅云而非眾生觀應寂滅}
+  - {type: variant, offset: 1615, length: 2, content: 法體, 甲: 體法}
+  - {type: variant, offset: 1627, length: 1, content: 非, 甲: 而不永滅云而非眾生觀應寂滅非}
+  - {type: variant, offset: 1629, length: 1, content: 滅, 甲: 寂}
+  - {type: variant, offset: 1632, length: 1, content: 咸, 甲: 滅}
+  - {type: variant, offset: 1649, length: 1, content: 局, 甲: 屬}
+  - {type: variant, offset: 1651, length: 1, content: 倒, 甲: 到}
+  - {type: variant, offset: 1664, length: 1, content: 曰, 甲: 言}
+  - {type: variant, offset: 1664, length: 1, content: 即, 甲: 則}
+  - {type: variant, offset: 1670, length: 1, content: 義, 甲: 義故}
+  - {type: variant, offset: 1670, length: 1, content: 說X19n0344_p0291b19, 大: 緣, 原: 說, 甲: 說}
+  - {type: variant, offset: 1677, length: 1, content: 文X19n0344_p0304b10, 大: 大, 甲: 文}
+  - {type: variant, offset: 1687, length: 1, content: 因, 原: 因行}
+  - {type: variant, offset: 1690, length: 1, content: 心, 原: 身, 甲: 身}
+  - {type: variant, offset: 1692, length: 1, content: 觀, 甲: 觀}
+  - {type: variant, offset: 1696, length: 1, content: 名, 甲: ''}
+  - {type: variant, offset: 1701, length: 1, content: 耳, 甲: 二}
+  - {type: variant, offset: 1711, length: 1, content: 云, 甲: 執}
+  - {type: variant, offset: 1723, length: 1, content: 滅, 原: 善, 甲: 咸}
+  - {type: variant, offset: 1734, length: 1, content: 等, 原: 舉, 甲: 奉}
+  - {type: variant, offset: 1747, length: 1, content: 為, 甲: 能為}
+  - {type: variant, offset: 1750, length: 1, content: 雜, 甲: 離}
+  - {type: variant, offset: 1752, length: 1, content: 土X19n0344_p0247a23, 大: 王, 原: 土, 甲: 土}
+  - {type: variant, offset: 1767, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 1775, length: 1, content: 諂, 大: 謟}
+  - {type: variant, offset: 1776, length: 1, content: 誑, 甲: 詐}
+  - {type: variant, offset: 1776, length: 1, content: 惑, 甲: 滅}
+  - {type: variant, offset: 1781, length: 1, content: 二X19n0344_p0247a24, 大: 一, 甲: 二}
+  - {type: variant, offset: 1785, length: 1, content: 校, 甲: 校}
+  - {type: variant, offset: 1796, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 1797, length: 1, content: 性, 原: 性同}
+  - {type: variant, offset: 1819, length: 1, content: 番, 甲: 翻}
+  - {type: variant, offset: 1821, length: 1, content: 苦X19n0344_p0265c13, 大: 者, 甲: 苦}
+  - {type: variant, offset: 1823, length: 1, content: 無, 甲: 無}
+  - {type: variant, offset: 1826, length: 1, content: 請X19n0344_p0247b03, 大: 諸, 原: 請, 甲: 請}
+  - {type: variant, offset: 1826, length: 2, content: 擾亂, 甲: ''}
+  - {type: variant, offset: 1829, length: 1, content: 冀X19n0344_p0329c19, 大: 異, 原: 冀, 甲: 冀}
+  - {type: variant, offset: 1843, length: 1, content: 無T14n0476_p0584b21, 大: 不}
+  - {type: variant, offset: 1844, length: 1, content: 因X19n0344_p0247b04, 大: 田, 原: 因, 甲: 因}
+  - {type: variant, offset: 1844, length: 1, content: 復, 甲: 獲}
+  - {type: variant, offset: 1852, length: 1, content: 或, 甲: 或無}
+  - {type: variant, offset: 1853, length: 1, content: 本, 原: 等}
+  - {type: variant, offset: 1855, length: 1, content: 是, 甲: 意}
+  - {type: variant, offset: 1856, length: 1, content: 先, 甲: 者}
+  - {type: variant, offset: 1865, length: 1, content: 內, 甲: 肉}
+  - {type: variant, offset: 1865, length: 1, content: 運, 原: 聽, 甲: 聽}
+  - {type: variant, offset: 1867, length: 1, content: 拘, 甲: 物}
+  - {type: variant, offset: 1868, length: 1, content: 貧X19n0344_p0351a08, 大: 貪, 甲: 貧}
+  - {type: variant, offset: 1871, length: 1, content: 位X19n0344_p0265c16, 大: 住, 甲: 位}
+  - {type: variant, offset: 1893, length: 1, content: 族X19n0344_p0351a10, 大: 旅, 甲: 族}
+  - {type: variant, offset: 1893, length: 1, content: 力, 甲: ''}
+  - {type: variant, offset: 1900, length: 1, content: 逐X19n0344_p0265c17, 大: 遂, 甲: 逐}
+  - {type: variant, offset: 1903, length: 1, content: 詰, 甲: 誥}
+  - {type: variant, offset: 1906, length: 1, content: 彼, 甲: 復}
+  - {type: variant, offset: 1910, length: 0, content: X19n0344_p0265c18, 大: 轉, 甲: ''}
+  - {type: variant, offset: 1919, length: 1, content: 觀, 甲: 覩}
+  - {type: variant, offset: 1921, length: 1, content: 義, 甲: 義來}
+  - {type: variant, offset: 1924, length: 1, content: 請, 甲: ''}
+  - {type: variant, offset: 1939, length: 2, content: 瞻仰, 甲: ''}
+  - {type: variant, offset: 1943, length: 1, content: 物, 甲: 拘}
+  - {type: variant, offset: 1946, length: 1, content: 輪, 甲: 轉}
+  - {type: variant, offset: 1951, length: 1, content: 諍, 甲: 淨}
+  - {type: variant, offset: 1952, length: 1, content: 舊, 甲: 舊}
+  - {type: variant, offset: 1959, length: 1, content: 諍, 甲: 淨}
+  - {type: variant, offset: 1987, length: 1, content: 不, 原: 亦}
+  - {type: variant, offset: 1999, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 2000, length: 1, content: 相, 甲: 想}
+  - {type: variant, offset: 2005, length: 1, content: 標X19n0344_p0316a06, 大: 票, 甲: 標}
+  - {type: variant, offset: 2009, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 2009, length: 1, content: 賤, 甲: 賤}
+  - {type: variant, offset: 2009, length: 1, content: 恒, 大: 洹}
+  - {type: variant, offset: 2011, length: 1, content: 宣X19n0344_p0265c23, 大: 宜, 甲: 宣}
+  - {type: variant, offset: 2013, length: 1, content: 說, 原: 訖}
+  - {type: variant, offset: 2015, length: 1, content: 實, 甲: 寶}
+  - {type: variant, offset: 2024, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 2033, length: 1, content: 執, 甲: 軌}
+  - {type: variant, offset: 2036, length: 1, content: 奇, 甲: 棄}
+  - {type: variant, offset: 2041, length: 1, content: 各, 甲: 名}
+  - {type: variant, offset: 2055, length: 1, content: 無, 原: ''}
+  - {type: variant, offset: 2061, length: 1, content: 心, 原: 正, 甲: 正}
+  - {type: variant, offset: 2063, length: 1, content: 想, 原: 想三無緣}
+  - {type: variant, offset: 2064, length: 1, content: 拔, 原: 故}
+  - {type: variant, offset: 2076, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 2082, length: 1, content: 徧, 甲: 偏}
+  - {type: variant, offset: 2086, length: 1, content: 初, 甲: 即}
+  - {type: variant, offset: 2089, length: 0, content: X19n0344_p0281a02, 大: 者, 甲: ''}
+  - {type: variant, offset: 2109, length: 1, content: 三, 甲: 四}
+  - {type: variant, offset: 2115, length: 1, content: 却X19n0344_p0351b02, 大: 劫, 甲: 却}
+  - {type: variant, offset: 2115, length: 1, content: 𠎝X19n0344_p0376b11, 大: 倦, 甲: 愆}
+  - {type: variant, offset: 2118, length: 1, content: 迅X19n0344_p0291c22, 大: 退, 甲: 迅}
+  - {type: variant, offset: 2123, length: 2, content: 四無X19n0344_p0291c22, 大: 四, 甲: 四無}
+  - {type: variant, offset: 2147, length: 1, content: 惑, 甲: 或}
+  - {type: variant, offset: 2151, length: 1, content: 必, 原: 心}
+  - {type: variant, offset: 2169, length: 1, content: 有, 甲: 有}
+  - {type: variant, offset: 2170, length: 1, content: 蜜X19n0344_p0281a07, 大: 密, 甲: 蜜}
+  - {type: variant, offset: 2173, length: 2, content: 轉法, 甲: 轉法}
+  - {type: variant, offset: 2175, length: 1, content: 人, 甲: 人如}
+  - {type: variant, offset: 2188, length: 1, content: 絲, 甲: 綵}
+  - {type: variant, offset: 2194, length: 1, content: 滅, 甲: 減}
+  - {type: variant, offset: 2198, length: 1, content: 內X19n0344_p0340a04, 大: 因, 甲: 內}
+  - {type: variant, offset: 2205, length: 1, content: 諍X19n0344_p0304c20, 大: 淨, 甲: 諍}
+  - {type: variant, offset: 2214, length: 1, content: 慰T33n1710_p0531a04T34n1723_p0681c26, 大: 尉}
+  - {type: variant, offset: 2216, length: 1, content: 絲, 甲: 綵}
+  - {type: variant, offset: 2219, length: 1, content: 獲X19n0344_p0292a04, 大: 護, 甲: 獲}
+  - {type: variant, offset: 2223, length: 1, content: 諍X19n0344_p0304c20, 大: 淨, 甲: 諍}
+  - {type: variant, offset: 2229, length: 1, content: 故, 甲: ''}
+  - {type: variant, offset: 2232, length: 1, content: 亦, 甲: 又}
+  - {type: variant, offset: 2236, length: 1, content: 摧, 甲: 推}
+  - {type: variant, offset: 2254, length: 1, content: 雖T34n1723_p0664a14T37n1758_p0332c06, 大: 離}
+  - {type: variant, offset: 2286, length: 1, content: 蜜X19n0344_p0292a08, 大: 密, 甲: 蜜}
+  - {type: variant, offset: 2286, length: 1, content: 起, 甲: 趣}
+  - {type: variant, offset: 2287, length: 1, content: 諍X19n0344_p0304c20, 大: 淨, 甲: 諍}
+  - {type: variant, offset: 2291, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 2292, length: 2, content: 彌荼, 甲: 旃茶}
+  - {type: variant, offset: 2297, length: 1, content: 食, 原: 空, 甲: 空}
+  - {type: variant, offset: 2300, length: 1, content: 同X19n0344_p0281a14, 大: 固, 原: 同, 甲: 同}
+  - {type: variant, offset: 2301, length: 2, content: 利子X19n0344_p0351b13, 大: 利, 甲: 利子}
+  - {type: variant, offset: 2307, length: 1, content: 蜜X19n0344_p0292a09, 大: 密, 甲: 蜜}
+  - {type: variant, offset: 2315, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 2336, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 2338, length: 1, content: 侍X19n0344_p0316b06, 大: 待, 甲: 侍}
+  - {type: variant, offset: 2356, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 2361, length: 1, content: 三, 甲: 二}
+  - {type: variant, offset: 2367, length: 1, content: 所, 甲: ''}
+  - {type: variant, offset: 2383, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 2385, length: 2, content: 當機, 甲: 常儀}
+  - {type: variant, offset: 2398, length: 1, content: 說, 原: 託, 甲: 託}
+  - {type: variant, offset: 2399, length: 1, content: 來, 原: 法來}
+  - {type: variant, offset: 2405, length: 1, content: 粟X19n0344_p0292a15, 大: 栗, 甲: 粟}
+  - {type: variant, offset: 2409, length: 1, content: 換X19n0344_p0351b22, 大: 摸, 甲: 換}
+  - {type: variant, offset: 2410, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 2416, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 2417, length: 1, content: 以, 甲: ''}
+  - {type: variant, offset: 2418, length: 2, content: 佛告, 甲: 世尊}
+  - {type: variant, offset: 2419, length: 1, content: 經, 甲: 以經}
+  - {type: variant, offset: 2423, length: 1, content: 像T14n0476_p0574b29, 大: 身}
+  - {type: variant, offset: 2424, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 2428, length: 2, content: 法相, 甲: ''}
+  - {type: variant, offset: 2429, length: 1, content: 之, 原: 又}
+  - {type: variant, offset: 2444, length: 1, content: 或X19n0344_p0266a23, 大: 義, 甲: 或}
+  - {type: variant, offset: 2445, length: 1, content: 能, 甲: 可}
+  - {type: variant, offset: 2449, length: 1, content: 化, 原: 他, 甲: 他}
+  - {type: variant, offset: 2459, length: 1, content: 三, 甲: 二}
+  - {type: variant, offset: 2484, length: 1, content: 空X19n0344_p0340a23, 大: 豈, 原: 空, 甲: 空}
+  - {type: variant, offset: 2486, length: 1, content: 見, 甲: 是}
+  - {type: variant, offset: 2490, length: 1, content: 萃, 甲: 華}
+  - {type: variant, offset: 2491, length: 1, content: 一, 甲: ''}
+  - {type: variant, offset: 2491, length: 1, content: 住X19n0344_p0376c10, 大: 性, 原: 住}
+  - {type: variant, offset: 2497, length: 1, content: 吉, 甲: 喜}
+  - {type: variant, offset: 2498, length: 1, content: 調X19n0344_p0266b03, 大: 謂, 甲: 調}
+  - {type: variant, offset: 2499, length: 1, content: 度, 甲: 度成}
+  - {type: variant, offset: 2502, length: 2, content: 成就, 甲: 熟}
+  - {type: variant, offset: 2515, length: 1, content: 祥, 原: 荷, 甲: 荷}
+  - {type: variant, offset: 2516, length: 1, content: 生, 原: 生之, 甲: 生之}
+  - {type: variant, offset: 2518, length: 2, content: 作是, 甲: 謂我}
+  - {type: variant, offset: 2520, length: 1, content: 吉, 原: 祥}
+  - {type: variant, offset: 2526, length: 1, content: 是, 甲: 此}
+  - {type: variant, offset: 2526, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 2527, length: 1, content: 二, 大: 三}
+  - {type: variant, offset: 2543, length: 1, content: 清X19n0344_p0305a17, 大: 得, 甲: 清}
+  - {type: variant, offset: 2556, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 2563, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 2573, length: 0, content: T34n1723_p0664b06T48n2016_p0950b13, 大: 了, 甲: 丁}
+  - {type: variant, offset: 2583, length: 1, content: 解, 原: 前, 甲: 前}
+  - {type: variant, offset: 2589, length: 1, content: 亦, 甲: 亦變}
+  - {type: variant, offset: 2590, length: 1, content: 元, 甲: ''}
+  - {type: variant, offset: 2593, length: 1, content: 瘀, 原: 癈, 甲: 癈}
+  - {type: variant, offset: 2597, length: 1, content: 智, 甲: 慧}
+  - {type: variant, offset: 2599, length: 1, content: 長, 甲: 長劫}
+  - {type: variant, offset: 2602, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 2603, length: 1, content: 生T41n1821_p0379b27X53n0837_p0113a17, 大: 正}
+  - {type: variant, offset: 2604, length: 1, content: 位, 甲: 任}
+  - {type: variant, offset: 2607, length: 1, content: 圓, 甲: 因}
+  - {type: variant, offset: 2607, length: 1, content: 圓, 甲: ''}
+  - {type: variant, offset: 2607, length: 1, content: 起, 甲: ''}
+  - {type: variant, offset: 2612, length: 1, content: 自, 甲: 自}
+  - {type: variant, offset: 2618, length: 1, content: 一, 甲: ''}
+  - {type: variant, offset: 2621, length: 1, content: 亦, 甲: 又}
+  - {type: variant, offset: 2623, length: 1, content: 元, 大: 無, 原: 元}
+  - {type: variant, offset: 2624, length: 1, content: 無, 甲: 在}
+  - {type: variant, offset: 2625, length: 1, content: 以, 甲: 已}
+  - {type: variant, offset: 2640, length: 1, content: 語X19n0344_p0351c15, 大: 諸, 甲: 語}
+  - {type: variant, offset: 2647, length: 1, content: 步, 甲: 口}
+  - {type: variant, offset: 2648, length: 1, content: 暄X19n0344_p0258c24, 大: 喧, 甲: 暄}
+  - {type: variant, offset: 2651, length: 1, content: 惡, 甲: 慧}
+  - {type: variant, offset: 2654, length: 3, content: 無間者, 甲: ''}
+  - {type: variant, offset: 2656, length: 1, content: 別, 甲: 引}
+  - {type: variant, offset: 2663, length: 1, content: 若, 甲: 苦}
+  - {type: variant, offset: 2665, length: 1, content: 誥X19n0344_p0363c14, 大: 結, 甲: 誥}
+  - {type: variant, offset: 2666, length: 1, content: 是, 甲: 之}
+  - {type: variant, offset: 2667, length: 1, content: 滅, 原: 咸}
+  - {type: variant, offset: 2695, length: 1, content: 曰, 甲: 云}
+  - {type: variant, offset: 2701, length: 1, content: 闕, 甲: 𨷂}
+  - {type: variant, offset: 2703, length: 1, content: 集X19n0344_p0266b16, 大: 果, 甲: 集}
+  - {type: variant, offset: 2706, length: 1, content: 二, 原: 二句, 甲: 二句}
+  - {type: variant, offset: 2727, length: 2, content: 隈羞X19n0344_p0316c09, 大: 限此, 原: 愧羞, 甲: 隈羞}
+  - {type: variant, offset: 2735, length: 1, content: 縛, 甲: ''}
+  - {type: variant, offset: 2738, length: 1, content: 食, 甲: 令}
+  - {type: variant, offset: 2739, length: 1, content: 立, 甲: 立至}
+  - {type: variant, offset: 2744, length: 1, content: 本, 甲: 未}
+  - {type: variant, offset: 2756, length: 1, content: 名, 甲: 名}
+  - {type: variant, offset: 2760, length: 1, content: 權, 甲: 種}
+  - {type: variant, offset: 2768, length: 1, content: 齊, 甲: 齋}
+  - {type: variant, offset: 2770, length: 1, content: 悲, 甲: 慈}
+  - {type: variant, offset: 2776, length: 1, content: 我X19n0344_p0351c24, 大: 哉, 甲: 我}
+  - {type: variant, offset: 2783, length: 1, content: 亦, 甲: 久}
+  - {type: variant, offset: 2788, length: 1, content: 生X19n0344_p0352a01, 大: 至, 甲: 生}
+  - {type: variant, offset: 2791, length: 1, content: 者, 甲: 者本}
+  - {type: variant, offset: 2792, length: 1, content: 亦, 甲: 又}
+  - {type: variant, offset: 2793, length: 1, content: 有X19n0344_p0363c22, 大: 者, 甲: 有}
+  - {type: variant, offset: 2810, length: 1, content: 攝, 甲: 隔}
+  - {type: variant, offset: 2826, length: 1, content: 覺X19n0344_p0281b20, 大: 哾, 甲: 覺}
+  - {type: variant, offset: 2832, length: 2, content: 榮貴X19n0344_p0266b22, 大: 業青, 甲: 榮貴}
+  - {type: variant, offset: 2837, length: 1, content: 標X19n0344_p0292b18, 大: 票, 甲: 標}
+  - {type: variant, offset: 2844, length: 1, content: 一, 甲: 一}
+  - {type: variant, offset: 2847, length: 1, content: 量, 甲: 重}
+  - {type: variant, offset: 2851, length: 1, content: 生, 甲: 住}
+  - {type: variant, offset: 2852, length: 1, content: 死, 甲: ''}
+  - {type: variant, offset: 2854, length: 1, content: 生, 甲: 故}
+  - {type: variant, offset: 2855, length: 1, content: 於, 甲: 他於}
+  - {type: variant, offset: 2858, length: 1, content: 磣, 原: 磽}
+  - {type: variant, offset: 2859, length: 1, content: 切, 原: 确}
+  - {type: variant, offset: 2861, length: 1, content: 不, 甲: 非}
+  - {type: variant, offset: 2878, length: 1, content: 使, 甲: 便}
+  - {type: variant, offset: 2881, length: 1, content: 訖, 甲: 證}
+  - {type: variant, offset: 2882, length: 1, content: 辨, 甲: 辦}
+  - {type: variant, offset: 2883, length: 1, content: 使, 甲: 令}
+  - {type: variant, offset: 2893, length: 1, content: 忉X19n0344_p0266c02, 大: 而, 甲: 忉}
+  - {type: variant, offset: 2897, length: 1, content: 伺, 甲: 伺}
+  - {type: variant, offset: 2900, length: 2, content: 前之, 甲: 之前}
+  - {type: variant, offset: 2915, length: 0, content: X19n0344_p0377a18, 大: 生, 原: '', 甲: ''}
+  - {type: variant, offset: 2943, length: 1, content: 心, 原: 心不}
+  - {type: variant, offset: 2944, length: 1, content: 動, 甲: 動}
+  - {type: variant, offset: 2953, length: 0, content: X19n0344_p0266c05, 大: 名, 甲: ''}
+  - {type: variant, offset: 2954, length: 0, content: X19n0344_p0266c05, 大: 皆, 甲: ''}
+  - {type: variant, offset: 2958, length: 1, content: 達, 原: 遠, 甲: 違}
+  - {type: variant, offset: 2963, length: 1, content: 信X19n0344_p0281c03, 大: 位, 甲: 信}
+  - {type: variant, offset: 2978, length: 2, content: 斷常, 甲: 常斷}
+  - {type: variant, offset: 2982, length: 1, content: 壞, 甲: 壞彼}
+  - {type: variant, offset: 2990, length: 1, content: 舍, 甲: 營}
+  - {type: variant, offset: 2992, length: 1, content: 城, 甲: ''}
+  - {type: variant, offset: 2994, length: 1, content: 人, 甲: 人}
+  - {type: variant, offset: 2995, length: 2, content: 其舍, 甲: ''}
+  - {type: variant, offset: 3006, length: 2, content: 命。語X19n0344_p0281c05, 大: 命。, 甲: 命語}
+  - {type: variant, offset: 3012, length: 1, content: 化X19n0344_p0266c08, 大: 他, 甲: 化}
+  - {type: variant, offset: 3012, length: 1, content: 逐X19n0344_p0317a02, 大: 遂, 原: 逐}
+  - {type: variant, offset: 3013, length: 1, content: 所, 甲: 所是傾}
+  - {type: variant, offset: 3027, length: 1, content: 隈X19n0344_p0317a03, 大: 愧, 甲: 隈}
+  - {type: variant, offset: 3029, length: 0, content: X19n0344_p0259a21, 大: 一時, 甲: ''}
+  - {type: variant, offset: 3029, length: 1, content: 到, 原: 到到, 甲: 到}
+  - {type: variant, offset: 3046, length: 8, content: 未來當證，過去已證, 甲: 過去已證未來當證}
+  - {type: variant, offset: 3047, length: 1, content: 上X19n0344_p0266c11, 大: 三, 甲: 上}
+  - {type: variant, offset: 3053, length: 1, content: 而, 甲: 而}
+  - {type: variant, offset: 3063, length: 1, content: 自, 甲: 目}
+  - {type: variant, offset: 3063, length: 1, content: 食〔者〕－【甲】〔－〕【CB】【卍續-CB】【甲】，者【大】X19n0344_p0364a19者, 原: ''}
+  - {type: variant, offset: 3064, length: 0, content: X19n0344_p0364a19, 大: 者, 甲: ''}
+  - {type: variant, offset: 3066, length: 1, content: 得, 甲: 自}
+  - {type: variant, offset: 3074, length: 1, content: 而, 甲: 即}
+  - {type: variant, offset: 3078, length: 1, content: 阻X19n0344_p0266c13, 大: 但, 甲: 阻}
+  - {type: variant, offset: 3080, length: 1, content: 𡞸, 甲: 嫉}
+  - {type: variant, offset: 3087, length: 1, content: 阻X19n0344_p0266c13, 大: 但, 甲: 阻}
+  - {type: variant, offset: 3087, length: 1, content: 怡X19n0344_p0364a20, 大: 胎, 甲: 怡}
+  - {type: variant, offset: 3098, length: 1, content: 墮, 甲: 隨}
+  - {type: variant, offset: 3108, length: 1, content: 不, 原: 不能}
+  - {type: variant, offset: 3122, length: 1, content: 准X19n0344_p0281c11, 大: 唯, 甲: 准}
+  - {type: variant, offset: 3126, length: 1, content: 訶X19n0344_p0305c04, 大: 何, 甲: 訶}
+  - {type: variant, offset: 3133, length: 1, content: 進, 甲: 進或}
+  - {type: variant, offset: 3145, length: 1, content: 古, 甲: 舊}
+  - {type: variant, offset: 3157, length: 1, content: 亦, 甲: 又}
+  - {type: variant, offset: 3162, length: 1, content: 事X19n0344_p0266c17, 大: 華, 甲: 事}
+  - {type: variant, offset: 3163, length: 1, content: 言, 甲: 曰}
+  - {type: variant, offset: 3169, length: 1, content: 脫, 甲: 脫者}
+  - {type: variant, offset: 3173, length: 1, content: 以, 甲: 八解脫以}
+  - {type: variant, offset: 3175, length: 1, content: 離, 甲: 難}
+  - {type: variant, offset: 3177, length: 1, content: 所, 甲: 取}
+  - {type: variant, offset: 3177, length: 1, content: 疑, 甲: 癡}
+  - {type: variant, offset: 3181, length: 1, content: 土X19n0344_p0248b03, 大: 之, 甲: 土}
+  - {type: variant, offset: 3182, length: 1, content: 利, 甲: 離}
+  - {type: variant, offset: 3182, length: 1, content: 德, 甲: 德根}
+  - {type: variant, offset: 3195, length: 1, content: 希, 甲: 布}
+  - {type: variant, offset: 3203, length: 1, content: 死, 甲: 身}
+  - {type: variant, offset: 3207, length: 1, content: 拘, 甲: 均}
+  - {type: variant, offset: 3207, length: 0, content: '', 大: 無所, 甲: ''}
+  - {type: variant, offset: 3210, length: 1, content: 德X19n0344_p0281c17, 大: 境, 甲: 德}
+  - {type: variant, offset: 3211, length: 1, content: 異X19n0344_p0292c16, 大: 巽, 甲: 異}
+  - {type: variant, offset: 3211, length: 1, content: 即, 甲: 則}
+  - {type: variant, offset: 3226, length: 1, content: 趣, 甲: 惡趣}
+  - {type: variant, offset: 3227, length: 1, content: 故, 甲: 說}
+  - {type: variant, offset: 3234, length: 1, content: 解, 甲: 解脫}
+  - {type: variant, offset: 3234, length: 1, content: 番T38n1782_p1024c12T38n1782_p1026b26, 大: 翻}
+  - {type: variant, offset: 3236, length: 1, content: 用, 原: 用趣謂, 甲: 用趣謂}
+  - {type: variant, offset: 3237, length: 2, content: 無所, 甲: 先時}
+  - {type: variant, offset: 3238, length: 1, content: 況, 原: 況或趣是所趣已到智慧妙用趣況, 甲: 況或或趣是所趣已到智慧妙用趣況}
+  - {type: variant, offset: 3240, length: 1, content: 刪, 甲: 剛}
+  - {type: variant, offset: 3240, length: 1, content: 所, 甲: 所}
+  - {type: variant, offset: 3244, length: 1, content: 能, 甲: ''}
+  - {type: variant, offset: 3248, length: 2, content: 所證, 甲: ''}
+  - {type: variant, offset: 3257, length: 1, content: 受X09n0245_p0498c17, 大: 愛}
+  - {type: variant, offset: 3274, length: 2, content: 其具X19n0344_p0259b10, 大: 其, 甲: 其具}
+  - {type: variant, offset: 3282, length: 2, content: 所由, 甲: ''}
+  - {type: variant, offset: 3284, length: 1, content: 為, 甲: 寶}
+  - {type: variant, offset: 3286, length: 1, content: 是, 甲: ''}
+  - {type: variant, offset: 3300, length: 2, content: 便請X19n0344_p0248b09, 大: 便, 甲: 便請}
+  - {type: variant, offset: 3304, length: 1, content: 永, 甲: 不}
+  - {type: variant, offset: 3305, length: 1, content: 食, 甲: 飡}
+  - {type: variant, offset: 3305, length: 1, content: 喑, 甲: 暗}
+  - {type: variant, offset: 3308, length: 1, content: 以, 甲: 已}
+  - {type: variant, offset: 3309, length: 1, content: 即, 甲: 便}
+  - {type: variant, offset: 3309, length: 1, content: 徒, 原: '', 甲: 徒}
+  - {type: variant, offset: 3317, length: 1, content: 便X19n0344_p0364b13, 大: 使, 甲: 便}
+  - {type: variant, offset: 3318, length: 1, content: 攝X19n0344_p0317a22, 大: 獲, 甲: 攝}
+  - {type: variant, offset: 3320, length: 0, content: X19n0344_p0267a04, 大: 既, 甲: ''}
+  - {type: variant, offset: 3324, length: 1, content: 障, 甲: 障}
+  - {type: variant, offset: 3328, length: 2, content: 有犎, 甲: 封}
+  - {type: variant, offset: 3329, length: 1, content: 命, 甲: 命之}
+  - {type: variant, offset: 3332, length: 2, content: 身作, 甲: 作身}
+  - {type: variant, offset: 3352, length: 1, content: 想, 甲: ''}
+  - {type: variant, offset: 3360, length: 1, content: 便X19n0344_p0352c04, 大: 方}
+  - {type: variant, offset: 3366, length: 1, content: 六, 大: 大}
+  - {type: variant, offset: 3375, length: 1, content: 天, 甲: 夫}
+  - {type: variant, offset: 3381, length: 1, content: 四, 甲: 四能}
+  - {type: variant, offset: 3383, length: 1, content: 示, 甲: ''}
+  - {type: variant, offset: 3387, length: 1, content: 愛, 甲: 受}
+  - {type: variant, offset: 3387, length: 1, content: 無X19n0344_p0317b01, 大: 示, 甲: 無}
+  - {type: variant, offset: 3413, length: 1, content: 以, 甲: 已}
+  - {type: variant, offset: 3433, length: 1, content: 以, 甲: 已}
+  - {type: variant, offset: 3441, length: 1, content: 標X19n0344_p0331b12, 大: 票}
+  - {type: variant, offset: 3462, length: 1, content: 愛X19n0344_p0267a12, 大: 受, 甲: 愛}
+  - {type: variant, offset: 3468, length: 1, content: 便X19n0344_p0364b22, 大: 使, 甲: 便}
+  - {type: variant, offset: 3470, length: 1, content: 悲, 甲: 非}
+  - {type: variant, offset: 3499, length: 1, content: 邪, 甲: 取}
+  - {type: variant, offset: 3503, length: 1, content: 善, 甲: 普}
+  - {type: variant, offset: 3518, length: 1, content: 權, 甲: 摧}
+  - {type: variant, offset: 3519, length: 1, content: 禁, 甲: 犯禁}
+  - {type: variant, offset: 3526, length: 1, content: 二X19n0344_p0293a08, 大: 三, 原: 二, 甲: 二}
+  - {type: variant, offset: 3541, length: 2, content: 理妙, 甲: 妙理}
+  - {type: variant, offset: 3555, length: 2, content: 何以, 甲: 以何}
+  - {type: variant, offset: 3577, length: 2, content: 有見, 甲: 見有}
+  - {type: variant, offset: 3590, length: 1, content: 若, 甲: 苦}
+  - {type: variant, offset: 3595, length: 1, content: 輕, 原: 轉}
+  - {type: variant, offset: 3613, length: 1, content: 耶, 甲: 邪}
+  - {type: variant, offset: 3626, length: 1, content: 而, 甲: 不}
+  - {type: variant, offset: 3633, length: 1, content: 示X19n0344_p0341a22, 大: 未, 甲: 樂}
+  - {type: variant, offset: 3638, length: 1, content: 除, 原: 染, 甲: 染}
+  - {type: variant, offset: 3640, length: 1, content: 支, 甲: 文}
+  - {type: variant, offset: 3642, length: 1, content: 隨, 大: 離, 甲: 隨}
+  - {type: variant, offset: 3652, length: 1, content: 使, 甲: 便}
+  - {type: variant, offset: 3656, length: 1, content: 諍, 甲: 淨}
+  - {type: variant, offset: 3668, length: 1, content: 忉X19n0344_p0377c24, 大: 助, 甲: 忉}
+  - {type: variant, offset: 3677, length: 1, content: 修, 甲: 修別}
+  - {type: variant, offset: 3678, length: 2, content: 末夏X19n0344_p0378a01, 大: 未憂, 甲: 末夏}
+  - {type: variant, offset: 3680, length: 1, content: 別, 甲: ''}
+  - {type: variant, offset: 3687, length: 1, content: 說X19n0344_p0293a17, 大: 悅, 原: 說, 甲: 說}
+  - {type: variant, offset: 3687, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 3703, length: 1, content: 免, 甲: 勉}
+  - {type: variant, offset: 3708, length: 7, content: 觀色不言外，其內, 甲: ''}
+  - {type: variant, offset: 3709, length: 1, content: 十, 原: 十菩}
+  - {type: variant, offset: 3715, length: 1, content: 含, 甲: 合}
+  - {type: variant, offset: 3717, length: 1, content: 議, 甲: 議}
+  - {type: variant, offset: 3722, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 3730, length: 1, content: 白, 甲: 迫}
+  - {type: variant, offset: 3733, length: 1, content: 遊, ？: 進}
+  - {type: variant, offset: 3752, length: 1, content: 中, 甲: 聲}
+  - {type: variant, offset: 3761, length: 1, content: 深, 原: 深理}
+  - {type: variant, offset: 3763, length: 1, content: 染X19n0344_p0267b04, 大: 深, 甲: 染}
+  - {type: variant, offset: 3772, length: 1, content: 侍T38n1782_p1069a10, 大: 待, 原: 侍}
+  - {type: variant, offset: 3781, length: 1, content: 界, 甲: ''}
+  - {type: variant, offset: 3784, length: 1, content: 見X19n0344_p0267b05, 大: 是, 甲: 見}
+  - {type: variant, offset: 3791, length: 1, content: 亦, 甲: 又}
+  - {type: variant, offset: 3794, length: 1, content: 言, 甲: 權}
+  - {type: variant, offset: 3798, length: 1, content: 類, 甲: 類此}
+  - {type: variant, offset: 3799, length: 1, content: 矣, 甲: ''}
+  - {type: variant, offset: 3812, length: 1, content: 乳, 甲: 乳取乳}
+  - {type: variant, offset: 3816, length: 1, content: 至, 甲: 住}
+  - {type: variant, offset: 3828, length: 1, content: 意, 甲: 意也}
+  - {type: variant, offset: 3830, length: 1, content: 亦, 甲: 又}
+  - {type: variant, offset: 3831, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 3858, length: 2, content: 區區, 甲: 逼逼}
+  - {type: variant, offset: 3860, length: 2, content: 兩舌, 甲: ''}
+  - {type: variant, offset: 3864, length: 1, content: 道, 原: 首}
+  - {type: variant, offset: 3872, length: 1, content: 首, 甲: 道}
+  - {type: variant, offset: 3894, length: 1, content: 達X19n0344_p0378a14, 大: 違, 甲: 達}
+  - {type: variant, offset: 3903, length: 1, content: 善X19n0344_p0353a12, 大: 吾, 甲: 善}
+  - {type: variant, offset: 3919, length: 2, content: 靜慮, 原: 解脫, 甲: 解脫}
+  - {type: variant, offset: 3919, length: 1, content: 皆, 甲: 背}
+  - {type: variant, offset: 3928, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 3930, length: 1, content: 敢X19n0344_p0317c11, 大: 散, 原: 敢, 甲: 敢}
+  - {type: variant, offset: 3934, length: 1, content: 諸, 甲: 語}
+  - {type: variant, offset: 3947, length: 1, content: 證, 甲: 澄}
+  - {type: variant, offset: 3954, length: 1, content: 諸, 甲: 語}
+  - {type: variant, offset: 3958, length: 1, content: 彼X19n0344_p0378a19, 大: 波, 甲: 彼}
+  - {type: variant, offset: 3962, length: 1, content: 世X19n0344_p0248c20, 大: 母, 甲: 世}
+  - {type: variant, offset: 3968, length: 1, content: 其, 甲: 其}
+  - {type: variant, offset: 3972, length: 1, content: 密X19n0344_p0267b16, 大: 蜜, 甲: 密}
+  - {type: variant, offset: 3983, length: 1, content: 各, 大: 名, 甲: 各}
+  - {type: variant, offset: 3985, length: 1, content: 錯X19n0344_p0353a16, 大: 錆, 甲: 錯}
+  - {type: variant, offset: 3987, length: 2, content: 清淨X19n0344_p0293b08, 大: 淨請, 甲: 清淨}
+  - {type: variant, offset: 4013, length: 1, content: 達X19n0344_p0378a23, 大: 違, 甲: 達}
+  - {type: variant, offset: 4038, length: 1, content: 即, 甲: 則}
+  - {type: variant, offset: 4039, length: 1, content: 有, 甲: 在}
+  - {type: variant, offset: 4041, length: 1, content: 田, 甲: 田}
+  - {type: variant, offset: 4048, length: 1, content: 墮, 甲: 墜}
+  - {type: variant, offset: 4068, length: 1, content: 便, 甲: 使}
+  - {type: variant, offset: 4075, length: 2, content: 未見X19n0344_p0332a06, 大: 見, 甲: 未見}
+  - {type: variant, offset: 4088, length: 1, content: 應, 甲: 互}
+  - {type: variant, offset: 4089, length: 1, content: 說, 甲: 說}
+  - {type: variant, offset: 4090, length: 1, content: 但, 甲: 且}
+  - {type: variant, offset: 4114, length: 1, content: 諂X19n0344_p0267b24, 大: 謂, 甲: 諂}
+  - {type: variant, offset: 4116, length: 1, content: 憍, 甲: 傷}
+  - {type: variant, offset: 4118, length: 1, content: 盛T31n1606_p0728b03, 大: 威, 甲: 盛}
+  - {type: variant, offset: 4120, length: 1, content: 文, 原: 文言}
+  - {type: variant, offset: 4121, length: 1, content: 彌X19n0344_p0318a07, 大: 稱, 甲: 彌}
+  - {type: variant, offset: 4126, length: 1, content: 盛, 甲: 威}
+  - {type: variant, offset: 4128, length: 1, content: 誷, 甲: 網}
+  - {type: variant, offset: 4129, length: 1, content: 第, 甲: ''}
+  - {type: variant, offset: 4130, length: 1, content: 略X19n0344_p0318a07, 大: 路, 甲: 略}
+  - {type: variant, offset: 4134, length: 1, content: 盛, 甲: 威}
+  - {type: variant, offset: 4139, length: 1, content: 始X19n0344_p0332a09, 大: 如, 原: 始, 甲: 始}
+  - {type: variant, offset: 4142, length: 1, content: 過X19n0344_p0293b16, 大: 遇, 甲: 過}
+  - {type: variant, offset: 4145, length: 1, content: 除, 原: 陳}
+  - {type: variant, offset: 4148, length: 1, content: 博, 甲: 塼}
+  - {type: variant, offset: 4155, length: 1, content: 二, 甲: 一}
+  - {type: variant, offset: 4162, length: 1, content: 減X19n0344_p0378b08, 大: 咸, 甲: 減}
+  - {type: variant, offset: 4165, length: 1, content: 戒X19n0344_p0341c16, 大: 戎, 甲: 戎}
+  - {type: variant, offset: 4166, length: 1, content: 卑X19n0344_p0341c16, 大: 畢, 甲: 卑}
+  - {type: variant, offset: 4178, length: 1, content: 離, 甲: 離離}
+  - {type: variant, offset: 4180, length: 1, content: 即, 甲: 即}
+  - {type: variant, offset: 4198, length: 1, content: 之, 甲: 之國}
+  - {type: variant, offset: 4204, length: 1, content: 名, 甲: 善}
+  - {type: variant, offset: 4204, length: 1, content: 身, 甲: 身}
+  - {type: variant, offset: 4204, length: 1, content: 憍T14n0476_p0575a12, 大: 故, 甲: 放}
+  - {type: variant, offset: 4217, length: 1, content: 恃X19n0344_p0353b05, 大: 特}
+  - {type: variant, offset: 4217, length: 2, content: 恃【CB】【卍續-CB】，特【大】恃X19n0344_p0353b05特傲, 甲: 恃撥}
+  - {type: variant, offset: 4230, length: 1, content: 取, 甲: ''}
+  - {type: variant, offset: 4243, length: 1, content: 教, 原: 數}
+  - {type: variant, offset: 4247, length: 1, content: 乃, 甲: 了}
+  - {type: variant, offset: 4250, length: 1, content: 今, 甲: 今}
+  - {type: variant, offset: 4253, length: 1, content: 即, 甲: 則}
+  - {type: variant, offset: 4255, length: 1, content: 言, 甲: 意}
+  - {type: variant, offset: 4255, length: 1, content: 領, 原: 顧, 甲: 顧}
+  - {type: variant, offset: 4262, length: 1, content: 千, 甲: 干}
+  - {type: variant, offset: 4275, length: 1, content: 嚴, 甲: 嚴}
+  - {type: variant, offset: 4281, length: 1, content: 怠, 甲: 倦}
+  - {type: variant, offset: 4290, length: 1, content: 諍, 甲: 淨}
+  - {type: variant, offset: 4293, length: 2, content: 後顯X19n0344_p0318a19, 大: 後, 甲: 後顯}
+  - {type: variant, offset: 4295, length: 1, content: 來, 甲: 來名為謗佛}
+  - {type: variant, offset: 4306, length: 1, content: 謂, 甲: 深}
+  - {type: variant, offset: 4306, length: 1, content: 多X19n0344_p0318a19, 大: 名, 甲: 多}
+  - {type: variant, offset: 4312, length: 5, content: 名為謗佛。二, 甲: ''}
+  - {type: variant, offset: 4336, length: 1, content: 進, 甲: 近}
+  - {type: variant, offset: 4337, length: 1, content: 以, 甲: 次}
+  - {type: variant, offset: 4345, length: 2, content: 二乘, 甲: ''}
+  - {type: variant, offset: 4350, length: 1, content: 真, 甲: 真名為毀法二乘}
+  - {type: variant, offset: 4357, length: 4, content: 名為毀法, 甲: ''}
+  - {type: variant, offset: 4368, length: 1, content: 持, 甲: 轉}
+  - {type: variant, offset: 4376, length: 1, content: 相, 甲: ''}
+  - {type: variant, offset: 4389, length: 1, content: 儀, 甲: 義}
+  - {type: variant, offset: 4390, length: 2, content: 菩薩, 甲: 菩薩}
+  - {type: variant, offset: 4393, length: 1, content: 圓, 甲: 聞}
+  - {type: variant, offset: 4399, length: 1, content: 標X19n0344_p0332a24, 大: 票}
+  - {type: variant, offset: 4400, length: 1, content: 總, 甲: 德}
+  - {type: variant, offset: 4405, length: 1, content: 標X19n0344_p0332a24, 大: 票}
+  - {type: variant, offset: 4410, length: 1, content: 番, 甲: 翻}
+  - {type: variant, offset: 4411, length: 1, content: 勸X19n0344_p0260a23, 大: 勤, 甲: 勸}
+  - {type: variant, offset: 4419, length: 1, content: 勝, 甲: 修}
+  - {type: variant, offset: 4432, length: 1, content: 問X19n0344_p0378c05, 大: 間, 甲: 問}
+  - {type: variant, offset: 4443, length: 1, content: 若X19n0344_p0342a09, 大: 名, 原: 若, 甲: 若}
+  - {type: variant, offset: 4448, length: 1, content: 番, 甲: 翻}
+  - {type: variant, offset: 4461, length: 1, content: 鬧, 甲: 鬧而}
+  - {type: variant, offset: 4463, length: 1, content: 俗, 原: 侶俗, 甲: 俗侶}
+  - {type: variant, offset: 4464, length: 1, content: 五X19n0344_p0249a23, 大: 之, 甲: 五}
+  - {type: variant, offset: 4466, length: 1, content: 虔X19n0344_p0318b04, 大: 慮, 原: 處, 甲: 虔}
+  - {type: variant, offset: 4474, length: 2, content: 不共X19n0344_p0267c21, 大: 共, 甲: 不共}
+  - {type: variant, offset: 4483, length: 1, content: 如, 甲: 知}
+  - {type: variant, offset: 4488, length: 1, content: 具, 甲: 其}
+  - {type: variant, offset: 4495, length: 1, content: 覺X19n0344_p0306c08, 大: 覽, 甲: 覺}
+  - {type: variant, offset: 4497, length: 1, content: 位X19n0344_p0267c23, 大: 德, 甲: 位}
+  - {type: variant, offset: 4505, length: 1, content: 替X19n0344_p0353c01, 大: 智, 甲: 替}
+  - {type: variant, offset: 4506, length: 1, content: 番, 甲: 翻}
+  - {type: variant, offset: 4513, length: 1, content: 三X19n0344_p0282c17, 大: 二, 甲: 三}
+  - {type: variant, offset: 4530, length: 2, content: 此初X19n0344_p0318b09, 大: 此, 甲: 此初}
+  - {type: variant, offset: 4532, length: 1, content: 番, 甲: 翻}
+  - {type: variant, offset: 4534, length: 0, content: X19n0344_p0318b09, 大: 初, 甲: ''}
+  - {type: variant, offset: 4536, length: 1, content: 各, 甲: 名}
+  - {type: variant, offset: 4536, length: 1, content: 蜜X19n0344_p0353c04, 大: 密, 甲: 蜜}
+  - {type: variant, offset: 4543, length: 1, content: 也, 甲: 者}
+  - {type: variant, offset: 4544, length: 1, content: 住, 甲: 位}
+  - {type: variant, offset: 4556, length: 1, content: 力, 甲: 力無}
+  - {type: variant, offset: 4562, length: 1, content: 一, 甲: 二}
+  - {type: variant, offset: 4564, length: 1, content: 去, 原: 去者體亦無故不可復去, 甲: 去者體亦無故不可復去}
+  - {type: variant, offset: 4577, length: 1, content: 橋X19n0344_p0353c07, 大: 憍, 甲: 橋}
+  - {type: variant, offset: 4579, length: 1, content: 心, 甲: ''}
+  - {type: variant, offset: 4583, length: 1, content: 辨X19n0344_p0268a05, 大: 爾, 甲: 辨}
+  - {type: variant, offset: 4587, length: 1, content: 密, 甲: 蜜}
+  - {type: variant, offset: 4588, length: 1, content: 根, 原: '', 甲: ''}
+  - {type: variant, offset: 4591, length: 1, content: 起, 原: 起性, 甲: 起性}
+  - {type: variant, offset: 4594, length: 1, content: 雖, 甲: 雖}
+  - {type: variant, offset: 4595, length: 1, content: 變, 甲: ''}
+  - {type: variant, offset: 4605, length: 1, content: 是, 甲: 是詮}
+  - {type: variant, offset: 4608, length: 1, content: 乘, 原: '', 甲: ''}
+  - {type: variant, offset: 4611, length: 1, content: 令X19n0344_p0353c09, 大: 今, 甲: 令}
+  - {type: variant, offset: 4624, length: 4, content: 人天二生, 甲: ''}
+  - {type: variant, offset: 4628, length: 1, content: 大X19n0344_p0318b14, 大: 去, 原: 大, 甲: 大}
+  - {type: variant, offset: 4632, length: 1, content: 即, 甲: 則}
+  - {type: variant, offset: 4642, length: 1, content: 想, 甲: 想}
+  - {type: variant, offset: 4659, length: 2, content: 論》說X19n0344_p0293c20, 大: 說論》, 甲: 論說}
+  - {type: variant, offset: 4679, length: 1, content: 來, 原: 來去, 甲: 來去}
+  - {type: variant, offset: 4686, length: 1, content: 內, 甲: 肉}
+  - {type: variant, offset: 4687, length: 1, content: 義X19n0344_p0268a10, 大: 我, 甲: 義}
+  - {type: variant, offset: 4697, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 4716, length: 1, content: 示, 甲: 爾}
+  - {type: variant, offset: 4716, length: 1, content: 證, 甲: 論}
+  - {type: variant, offset: 4716, length: 1, content: 手, 原: 守}
+  - {type: variant, offset: 4720, length: 0, content: X19n0344_p0365c07, 大: 世, 甲: ''}
+  - {type: variant, offset: 4724, length: 1, content: 主, 甲: 王}
+  - {type: variant, offset: 4731, length: 1, content: 達X19n0344_p0342b04, 大: 遠, 原: 遺, 甲: 達}
+  - {type: variant, offset: 4752, length: 1, content: 生, 甲: 坐}
+  - {type: variant, offset: 4754, length: 1, content: 貧X19n0344_p0353c17, 大: 貪, 甲: 貧}
+  - {type: variant, offset: 4755, length: 1, content: 缺X19n0344_p0353c17, 大: 鈌, 甲: 缺}
+  - {type: variant, offset: 4770, length: 1, content: 界, 甲: 果}
+  - {type: variant, offset: 4771, length: 2, content: 住法, 甲: 法住}
+  - {type: variant, offset: 4781, length: 1, content: 正X19n0344_p0379a04, 大: 止, 甲: 正}
+  - {type: variant, offset: 4788, length: 1, content: 小, 甲: 少}
+  - {type: variant, offset: 4797, length: 2, content: 色故X19n0344_p0294a03, 大: 色, 甲: 色故}
+  - {type: variant, offset: 4814, length: 0, content: X19n0344_p0379a05, 大: 勝, 原: '', 甲: ''}
+  - {type: variant, offset: 4820, length: 1, content: 搆, 原: 攝}
+  - {type: variant, offset: 4822, length: 1, content: 知, 甲: ''}
+  - {type: variant, offset: 4824, length: 1, content: 興X19n0344_p0365c15, 大: 與, 甲: 興}
+  - {type: variant, offset: 4831, length: 1, content: 來, 原: 未來, 甲: 未來}
+  - {type: variant, offset: 4837, length: 1, content: 住, 甲: 注}
+  - {type: variant, offset: 4852, length: 1, content: 珍, 甲: 彌}
+  - {type: variant, offset: 4863, length: 1, content: 去, 原: 去也, 甲: 去也}
+  - {type: variant, offset: 4869, length: 1, content: 量, 甲: 聖}
+  - {type: variant, offset: 4873, length: 2, content: 皆體, 甲: 體皆}
+  - {type: variant, offset: 4877, length: 1, content: 不, 甲: 等}
+  - {type: variant, offset: 4885, length: 1, content: 都, 甲: 覩}
+  - {type: variant, offset: 4892, length: 1, content: 乎, 甲: 歟}
+  - {type: variant, offset: 4895, length: 1, content: 所, 甲: 取}
+  - {type: variant, offset: 4914, length: 1, content: 說, 甲: 設}
+  - {type: variant, offset: 4916, length: 1, content: 資, 原: 賢}
+  - {type: variant, offset: 4918, length: 1, content: 使X19n0344_p0260c03, 大: 便便, 原: 使, 甲: 使}
+  - {type: variant, offset: 4918, length: 1, content: 心, 甲: ''}
+  - {type: variant, offset: 4924, length: 1, content: 挹, 甲: 抱}
+  - {type: variant, offset: 4925, length: 1, content: 諸, 甲: 此諸}
+  - {type: variant, offset: 4935, length: 1, content: 則X19n0344_p0307a15, 大: 別, 甲: 則}
+  - {type: variant, offset: 4949, length: 1, content: 無, 甲: 天}
+  - {type: variant, offset: 4960, length: 3, content: 名字語, 甲: 亦空故}
+  - {type: variant, offset: 4963, length: 1, content: 室X19n0344_p0332c09, 大: 寂, 甲: 室}
+  - {type: variant, offset: 4970, length: 2, content: 法。諸, 甲: 諸法}
+  - {type: variant, offset: 4986, length: 1, content: 持, 甲: 等}
+  - {type: variant, offset: 4997, length: 1, content: 眾, 甲: 耎}
+  - {type: variant, offset: 5006, length: 1, content: 使X19n0344_p0379a19, 大: 便, 甲: 使}
+  - {type: variant, offset: 5018, length: 3, content: 數，帶數X19n0344_p0294a15, 大: 數, 原: 帶數, 甲: 數帶數}
+  - {type: variant, offset: 5020, length: 1, content: 相, 甲: 相}
+  - {type: variant, offset: 5021, length: 1, content: 先X19n0344_p0268b03, 大: 無, 甲: 先}
+  - {type: variant, offset: 5027, length: 1, content: 貿X19n0344_p0354a13, 大: 質, 甲: 貿}
+  - {type: variant, offset: 5044, length: 1, content: 具, 原: 見}
+  - {type: variant, offset: 5059, length: 2, content: 得法X19n0344_p0342c02, 大: 得, 甲: 得法}
+  - {type: variant, offset: 5060, length: 1, content: 定, 甲: 字}
+  - {type: variant, offset: 5075, length: 1, content: 少X19n0344_p0294a18, 大: 步, 甲: 少}
+  - {type: variant, offset: 5082, length: 1, content: 乃X19n0344_p0268b06, 大: 為, 甲: 乃}
+  - {type: variant, offset: 5084, length: 1, content: 若X19n0344_p0379a24, 大: 者, 甲: 若}
+  - {type: variant, offset: 5099, length: 1, content: 初, 甲: 初說}
+  - {type: variant, offset: 5100, length: 1, content: 後, 甲: 勝}
+  - {type: variant, offset: 5105, length: 1, content: 邪T14n0476_p0575b16, 大: 耶}
+  - {type: variant, offset: 5119, length: 2, content: 之色, 甲: 色之}
+  - {type: variant, offset: 5121, length: 1, content: 貪X19n0344_p0268b08, 大: 實, 甲: 貪}
+  - {type: variant, offset: 5128, length: 1, content: 因, 甲: 困}
+  - {type: variant, offset: 5133, length: 1, content: 二X19n0344_p0342c07, 大: 三, 甲: 二}
+  - {type: variant, offset: 5136, length: 0, content: X19n0344_p0318c21, 大: 病, 甲: ''}
+  - {type: variant, offset: 5137, length: 2, content: 老者X19n0344_p0318c21, 大: 者, 甲: 老者}
+  - {type: variant, offset: 5146, length: 1, content: 讚, 甲: 贊}
+  - {type: variant, offset: 5153, length: 1, content: 問X19n0344_p0342c07, 大: 間, 甲: 問}
+  - {type: variant, offset: 5160, length: 1, content: 世, 甲: ''}
+  - {type: variant, offset: 5165, length: 1, content: 體, 甲: 理}
+  - {type: variant, offset: 5167, length: 2, content: 菩薩, 甲: 實法}
+  - {type: variant, offset: 5169, length: 1, content: 詮, 甲: 經}
+  - {type: variant, offset: 5184, length: 2, content: 訶；禮, 原: 何訶}
+  - {type: variant, offset: 5185, length: 2, content: 外感, 甲: 感外}
+  - {type: variant, offset: 5185, length: 1, content: 止X19n0344_p0332c22, 大: 心, 原: 止, 甲: 止}
+  - {type: variant, offset: 5194, length: 1, content: 設, 甲: 說}
+  - {type: variant, offset: 5211, length: 1, content: 亦, 甲: 亦}
+  - {type: variant, offset: 5227, length: 1, content: 道, 甲: 近}
+  - {type: variant, offset: 5227, length: 1, content: 眾, 甲: ''}
+  - {type: variant, offset: 5232, length: 1, content: 𧫙, 甲: 殑}
+  - {type: variant, offset: 5252, length: 1, content: 色, 甲: 處}
+  - {type: variant, offset: 5262, length: 1, content: 稱X19n0344_p0333a04, 大: 祥, 原: 稱, 甲: 稱}
+  - {type: variant, offset: 5264, length: 1, content: 性, 甲: 姓}
+  - {type: variant, offset: 5266, length: 1, content: 膳T14n0476_p0570c12, 大: 僐, 甲: 繕}
+  - {type: variant, offset: 5271, length: 2, content: 愛著, 甲: 變者}
+  - {type: variant, offset: 5277, length: 1, content: 膳T14n0476_p0570c12, 大: 僐, 甲: 繕}
+  - {type: variant, offset: 5289, length: 1, content: 膳T14n0476_p0570c12, 大: 贊}
+  - {type: variant, offset: 5300, length: 1, content: 膳T14n0476_p0570c12, 大: 僐, 甲: 繕}
+  - {type: variant, offset: 5302, length: 3, content: 住宿世X19n0344_p0268b18, 大: 住宿也, 甲: 宿住世}
+  - {type: variant, offset: 5304, length: 1, content: 生, 甲: 起}
+  - {type: variant, offset: 5307, length: 0, content: X19n0344_p0342c17, 大: 僐, 甲: ''}
+  - {type: variant, offset: 5311, length: 1, content: 起, 甲: 趣}
+  - {type: variant, offset: 5314, length: 1, content: 或, 甲: 成}
+  - {type: variant, offset: 5317, length: 1, content: 膳T14n0476_p0570c12, 大: 繕}
+  - {type: variant, offset: 5318, length: 1, content: 土X19n0344_p0283b16, 大: 與, 甲: 土}
+  - {type: variant, offset: 5326, length: 1, content: 順, 甲: 須}
+  - {type: variant, offset: 5330, length: 1, content: 摧, 甲: 權}
+  - {type: variant, offset: 5345, length: 1, content: 乃, 甲: 土}
+  - {type: variant, offset: 5350, length: 1, content: 後, 甲: 後生}
+  - {type: variant, offset: 5351, length: 1, content: 主, 甲: 士}
+  - {type: variant, offset: 5355, length: 1, content: 寂, 甲: 報}
+  - {type: variant, offset: 5358, length: 1, content: 即, 甲: 亦}
+  - {type: variant, offset: 5361, length: 1, content: 敢, 甲: 敢}
+  - {type: variant, offset: 5392, length: 1, content: 常, 原: 帝}
+  - {type: variant, offset: 5399, length: 1, content: 姓, 甲: 性}
+  - {type: variant, offset: 5415, length: 1, content: 願, 甲: 欲}
+  - {type: variant, offset: 5416, length: 1, content: 慰, 甲: 乘}
+  - {type: variant, offset: 5420, length: 1, content: 王, 甲: 主}
+  - {type: variant, offset: 5422, length: 1, content: 喻, 甲: 喻後持髻喻佛喻}
+  - {type: variant, offset: 5425, length: 1, content: 為, 甲: ''}
+  - {type: variant, offset: 5435, length: 1, content: 犍, 甲: 揵}
+  - {type: variant, offset: 5443, length: 1, content: 姓, 甲: 性}
+  - {type: variant, offset: 5465, length: 1, content: 名, 甲: 名實}
+  - {type: variant, offset: 5475, length: 1, content: 部, 甲: 鄔}
+  - {type: variant, offset: 5477, length: 1, content: 大, 甲: 天}
+  - {type: variant, offset: 5478, length: 1, content: 諸F10n0407_p0008a25, 大: 誰, 甲: 諸}
+  - {type: variant, offset: 5482, length: 1, content: 先F10n0407_p0008a25, 大: 既, 甲: 先}
+  - {type: variant, offset: 5483, length: 1, content: 亦F10n0407_p0008a25, 大: 所}
+  - {type: variant, offset: 5483, length: 4, content: 無漏熏習, 甲: 熏習無漏}
+  - {type: variant, offset: 5489, length: 1, content: 明X19n0344_p0343a08, 大: 時, 甲: 明}
+  - {type: variant, offset: 5495, length: 1, content: 摩, 甲: 磨}
+  - {type: variant, offset: 5498, length: 2, content: 未聞, 原: 能聞}
+  - {type: variant, offset: 5501, length: 2, content: 能見X19n0344_p0343a08, 大: 見, 甲: 能見}
+  - {type: variant, offset: 5508, length: 2, content: 能見, 甲: ''}
+  - {type: variant, offset: 5525, length: 1, content: 欻X19n0344_p0343a10, 大: 欲, 甲: 欻}
+  - {type: variant, offset: 5548, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 5562, length: 1, content: 隨, 甲: 隨順}
+  - {type: variant, offset: 5564, length: 1, content: 夷X19n0344_p0379c05, 大: 戾, 甲: 夷}
+  - {type: variant, offset: 5577, length: 2, content: 違背, 甲: ''}
+  - {type: variant, offset: 5591, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 5593, length: 1, content: 小, 甲: 小}
+  - {type: variant, offset: 5595, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 5600, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 5611, length: 1, content: 說, 甲: ''}
+  - {type: variant, offset: 5626, length: 1, content: 為, 甲: 名}
+  - {type: variant, offset: 5631, length: 1, content: 言X19n0344_p0333b04, 大: 吉, 甲: 言}
+  - {type: variant, offset: 5633, length: 1, content: 時X19n0344_p0354c02, 大: 持, 甲: 時}
+  - {type: variant, offset: 5635, length: 1, content: 臨, 原: 障}
+  - {type: variant, offset: 5645, length: 1, content: 故, 甲: ''}
+  - {type: variant, offset: 5669, length: 1, content: 通X19n0344_p0379c11, 大: 道, 原: 開, 甲: 通}
+  - {type: variant, offset: 5678, length: 1, content: 一, 甲: 一文}
+  - {type: variant, offset: 5688, length: 1, content: 遍, 甲: 通}
+  - {type: variant, offset: 5706, length: 1, content: 侍X19n0344_p0333b09, 大: 待, 甲: 侍}
+  - {type: variant, offset: 5722, length: 1, content: 姓, 大: 性}
+  - {type: variant, offset: 5743, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 5745, length: 1, content: 邪T14n0476_p0575b28, 大: 耶}
+  - {type: variant, offset: 5749, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 5755, length: 1, content: 責X19n0344_p0307c20, 大: 贊, 甲: 責}
+  - {type: variant, offset: 5758, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 5762, length: 1, content: 相, 甲: 想}
+  - {type: variant, offset: 5764, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 5767, length: 1, content: 上X19n0344_p0268c18, 大: 止, 甲: 上}
+  - {type: variant, offset: 5774, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 5779, length: 1, content: 故, 甲: 極}
+  - {type: variant, offset: 5785, length: 2, content: 有至X19n0344_p0379c20, 大: 有, 甲: 有至}
+  - {type: variant, offset: 5788, length: 1, content: 利, 甲: 利子}
+  - {type: variant, offset: 5789, length: 1, content: 得, 甲: 得謂}
+  - {type: variant, offset: 5799, length: 1, content: 攝, 甲: 總}
+  - {type: variant, offset: 5800, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 5801, length: 1, content: 上X19n0344_p0268c18, 大: 止, 甲: 上}
+  - {type: variant, offset: 5812, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 5813, length: 1, content: 空X19n0344_p0333b15, 大: 宜, 甲: 空}
+  - {type: variant, offset: 5839, length: 1, content: 六, 甲: 三}
+  - {type: variant, offset: 5839, length: 1, content: 謂, 甲: 諸}
+  - {type: variant, offset: 5840, length: 1, content: 樂, 甲: 無}
+  - {type: variant, offset: 5848, length: 1, content: 樂, 甲: 業}
+  - {type: variant, offset: 5851, length: 2, content: 空空X19n0344_p0333b19, 大: 空, 甲: 空空}
+  - {type: variant, offset: 5853, length: 1, content: 淨, 甲: 汝}
+  - {type: variant, offset: 5855, length: 1, content: 言, 甲: 云}
+  - {type: variant, offset: 5862, length: 1, content: 珠X19n0344_p0308a02, 大: 疎, 甲: 珠}
+  - {type: variant, offset: 5864, length: 1, content: 下, 甲: 十}
+  - {type: variant, offset: 5879, length: 1, content: 喜X19n0344_p0380a02, 大: 善, 甲: 喜}
+  - {type: variant, offset: 5893, length: 1, content: 成, 原: 或}
+  - {type: variant, offset: 5897, length: 1, content: 佛, 甲: 化}
+  - {type: variant, offset: 5901, length: 1, content: 佛, 甲: 化}
+  - {type: variant, offset: 5908, length: 1, content: 空, 甲: 空空}
+  - {type: variant, offset: 5909, length: 1, content: 識, 甲: 識處}
+  - {type: variant, offset: 5911, length: 2, content: 說開, 甲: 開說}
+  - {type: variant, offset: 5916, length: 1, content: 有, 甲: 百}
+  - {type: variant, offset: 5917, length: 1, content: 自, 甲: 息}
+  - {type: variant, offset: 5923, length: 1, content: 慮, 原: 慮有}
+  - {type: variant, offset: 5927, length: 0, content: X19n0344_p0284a09, 大: 復, 甲: ''}
+  - {type: variant, offset: 5940, length: 1, content: 令, 甲: 今}
+  - {type: variant, offset: 5941, length: 1, content: 珠, 甲: 喻}
+  - {type: variant, offset: 5943, length: 2, content: 數數X19n0344_p0269a04, 大: 教教, 甲: 數數}
+  - {type: variant, offset: 5950, length: 1, content: 化X19n0344_p0269a04, 大: 他, 甲: 化}
+  - {type: variant, offset: 5953, length: 1, content: 抄, 原: 攝, 甲: 妙}
+  - {type: variant, offset: 5956, length: 1, content: 生X19n0344_p0269a04, 大: 王, 甲: 生}
+  - {type: variant, offset: 5958, length: 1, content: 受, 甲: 授法}
+  - {type: variant, offset: 5960, length: 1, content: 就, 甲: 熟}
+  - {type: variant, offset: 5971, length: 1, content: 平X19n0344_p0284a11, 大: 不, 甲: 平}
+  - {type: variant, offset: 5978, length: 2, content: 自下, 甲: 下自}
+  - {type: variant, offset: 5983, length: 2, content: 煩惱, 甲: ''}
+  - {type: variant, offset: 5987, length: 1, content: 理, 甲: 涅槃理}
+  - {type: variant, offset: 5999, length: 2, content: 煩惱, 甲: 涅槃}
+  - {type: variant, offset: 6001, length: 1, content: 憎, 甲: 增}
+  - {type: variant, offset: 6024, length: 1, content: 顯, 甲: 明}
+  - {type: variant, offset: 6032, length: 1, content: 晤X19n0344_p0343a10, 大: 悟, 甲: 晤}
+  - {type: variant, offset: 6040, length: 1, content: 希, 甲: 布}
+  - {type: variant, offset: 6040, length: 1, content: 示X19n0344_p0308a13, 大: 爾, 甲: 示}
+  - {type: variant, offset: 6041, length: 2, content: 不共X19n0344_p0284a16, 大: 不, 甲: 不共}
+  - {type: variant, offset: 6044, length: 1, content: 平, 原: 爾}
+  - {type: variant, offset: 6054, length: 1, content: 當, 甲: 當}
+  - {type: variant, offset: 6055, length: 1, content: 吾X19n0344_p0343b24, 大: 五, 甲: 吾}
+  - {type: variant, offset: 6061, length: 1, content: 亦, 原: 又}
+  - {type: variant, offset: 6066, length: 1, content: 越, 甲: 超}
+  - {type: variant, offset: 6067, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 6068, length: 1, content: 聖, 甲: 生}
+  - {type: variant, offset: 6069, length: 1, content: 廣, 甲: 度}
+  - {type: variant, offset: 6075, length: 1, content: 漏X19n0344_p0355a03, 大: 滿, 甲: 漏}
+  - {type: variant, offset: 6087, length: 1, content: 者, 甲: 云}
+  - {type: variant, offset: 6090, length: 1, content: 出, 原: 山}
+  - {type: variant, offset: 6091, length: 1, content: 他, 甲: 化}
+  - {type: variant, offset: 6098, length: 1, content: 加, 甲: 如}
+  - {type: variant, offset: 6103, length: 1, content: 復, 甲: 後}
+  - {type: variant, offset: 6107, length: 1, content: 滅X19n0344_p0380a16, 大: 成, 甲: 滅}
+  - {type: variant, offset: 6117, length: 1, content: 辨, 甲: 辦}
+  - {type: variant, offset: 6118, length: 1, content: 處, 甲: 處非處}
+  - {type: variant, offset: 6118, length: 1, content: 失X19n0344_p0308a17, 大: 共, 甲: 失}
+  - {type: variant, offset: 6131, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 6137, length: 1, content: 今, 甲: 令}
+  - {type: variant, offset: 6141, length: 1, content: 住, 甲: 性}
+  - {type: variant, offset: 6146, length: 1, content: 即, 甲: 則}
+  - {type: variant, offset: 6150, length: 1, content: 者X19n0344_p0380a19, 大: 有, 甲: 者}
+  - {type: variant, offset: 6152, length: 1, content: 有, 甲: 有}
+  - {type: variant, offset: 6153, length: 1, content: 次, 甲: 以}
+  - {type: variant, offset: 6168, length: 1, content: 往X19n0344_p0250b17, 大: 住}
+  - {type: variant, offset: 6170, length: 1, content: 曰, 甲: 云}
+  - {type: variant, offset: 6181, length: 1, content: 亦, 原: 又}
+  - {type: variant, offset: 6185, length: 1, content: 槃, 甲: 槃者}
+  - {type: variant, offset: 6185, length: 2, content: 法喻, 大: 法, 原: 法喻}
+  - {type: variant, offset: 6187, length: 1, content: 煩, 甲: 垢}
+  - {type: variant, offset: 6199, length: 2, content: 褊促, 甲: 偏從}
+  - {type: variant, offset: 6200, length: 1, content: 取, 甲: ''}
+  - {type: variant, offset: 6202, length: 1, content: 物, 甲: 幻}
+  - {type: variant, offset: 6205, length: 1, content: 界, 甲: 勇}
+  - {type: variant, offset: 6206, length: 1, content: 有, 原: 有濕}
+  - {type: variant, offset: 6212, length: 1, content: 起, 甲: 趣}
+  - {type: variant, offset: 6215, length: 1, content: 淨, 甲: 中}
+  - {type: variant, offset: 6218, length: 1, content: 起, 甲: 趣}
+  - {type: variant, offset: 6240, length: 1, content: 盡X19n0344_p0295a07, 大: 蓋, 原: 盡, 甲: 盡}
+  - {type: variant, offset: 6243, length: 1, content: 且, 甲: 但}
+  - {type: variant, offset: 6247, length: 1, content: 其, 原: 實其, 甲: 其實}
+  - {type: variant, offset: 6249, length: 1, content: 真, 甲: 其}
+  - {type: variant, offset: 6251, length: 1, content: 所T14n0476_p0586a11, 大: 取}
+  - {type: variant, offset: 6253, length: 1, content: 轉, 原: 輔, 甲: 轉}
+  - {type: variant, offset: 6257, length: 1, content: 勿, 甲: 自}
+  - {type: variant, offset: 6261, length: 1, content: 途, 甲: 定}
+  - {type: variant, offset: 6270, length: 1, content: 別, 甲: ''}
+  - {type: variant, offset: 6282, length: 1, content: 室, 甲: 定}
+  - {type: variant, offset: 6303, length: 1, content: 昇, 甲: 升}
+  - {type: variant, offset: 6305, length: 1, content: 知X19n0344_p0319c21, 大: 智, 甲: 知}
+  - {type: variant, offset: 6319, length: 1, content: 有, 甲: 者}
+  - {type: variant, offset: 6324, length: 1, content: 弗, 甲: 子}
+  - {type: variant, offset: 6328, length: 1, content: 柱, 甲: 桂}
+  - {type: variant, offset: 6330, length: 1, content: 爾, 甲: 然}
+  - {type: variant, offset: 6340, length: 2, content: 邪推, 甲: 耶惟}
+  - {type: variant, offset: 6341, length: 1, content: 談, 原: 於}
+  - {type: variant, offset: 6349, length: 1, content: 熟X19n0344_p0367b06, 大: 就, 甲: 熟}
+  - {type: variant, offset: 6352, length: 1, content: 洹X19n0344_p0355a20, 大: 涅, 甲: 洹}
+  - {type: variant, offset: 6361, length: 1, content: 手, 甲: 于}
+  - {type: variant, offset: 6374, length: 1, content: 耨, 甲: 耨多羅三藐三}
+  - {type: variant, offset: 6386, length: 0, content: X19n0344_p0261c09, 大: 義, 甲: ''}
+  - {type: variant, offset: 6389, length: 1, content: 燒X19n0344_p0380b09, 大: 曉, 甲: 燒}
+  - {type: variant, offset: 6395, length: 1, content: 短, 甲: 舒短}
+  - {type: variant, offset: 6406, length: 1, content: 曰, 甲: 云}
+  - {type: variant, offset: 6414, length: 1, content: 軌X19n0344_p0295a17, 大: 執, 甲: 軌}
+  - {type: variant, offset: 6425, length: 2, content: 不可X19n0344_p0343c24, 大: 可, 甲: 不可}
+  - {type: variant, offset: 6428, length: 1, content: 戚X19n0344_p0295a17, 大: 威, 甲: 戚}
+  - {type: variant, offset: 6431, length: 1, content: 相X19n0344_p0334a08, 大: 想, 甲: 相}
+  - {type: variant, offset: 6445, length: 0, content: X19n0344_p0367b13, 大: 初, 甲: ''}
+  - {type: variant, offset: 6458, length: 1, content: 皆X19n0344_p0355b01, 大: 背, 甲: 皆}
+  - {type: variant, offset: 6458, length: 1, content: 香, 原: ''}
+  - {type: variant, offset: 6459, length: 2, content: 歎恨X19n0344_p0344a02, 大: 歡眼, 甲: 歎恨}
+  - {type: variant, offset: 6467, length: 1, content: 色X19n0344_p0250c09, 大: 也, 甲: 色}
+  - {type: variant, offset: 6481, length: 1, content: 結, 甲: 結成}
+  - {type: variant, offset: 6488, length: 1, content: 已, 甲: 以}
+  - {type: variant, offset: 6491, length: 0, content: X19n0344_p0250c10, 大: 變, 甲: ''}
+  - {type: variant, offset: 6500, length: 1, content: 向X19n0344_p0367b16, 大: 而, 原: 向, 甲: 向}
+  - {type: variant, offset: 6501, length: 2, content: 乘至X19n0344_p0308b17, 大: 乘, 甲: 乘至}
+  - {type: variant, offset: 6508, length: 1, content: 亦, 甲: 亦名解脫}
+  - {type: variant, offset: 6509, length: 1, content: 持, 甲: 特}
+  - {type: variant, offset: 6511, length: 1, content: 淪X19n0344_p0320a10, 大: 論, 甲: 淪}
+  - {type: variant, offset: 6511, length: 1, content: 天X19n0344_p0380b18, 大: 入, 甲: 天}
+  - {type: variant, offset: 6513, length: 0, content: X19n0344_p0344a05, 大: 名, 甲: ''}
+  - {type: variant, offset: 6518, length: 1, content: 色, 甲: 色也}
+  - {type: variant, offset: 6524, length: 1, content: 惟X19n0344_p0269b10, 大: 恒, 甲: 惟}
+  - {type: variant, offset: 6528, length: 1, content: 所, 原: 所被}
+  - {type: variant, offset: 6549, length: 1, content: 生, 甲: 望}
+  - {type: variant, offset: 6557, length: 4, content: 為味至等, 甲: 等至為味}
+  - {type: variant, offset: 6562, length: 1, content: 滯X19n0344_p0320a13, 大: 深, 甲: 滯}
+  - {type: variant, offset: 6565, length: 1, content: 澣, 甲: 浣}
+  - {type: variant, offset: 6569, length: 1, content: 見, 甲: 是}
+  - {type: variant, offset: 6575, length: 1, content: 而, 甲: ''}
+  - {type: variant, offset: 6581, length: 1, content: 位, 甲: 住}
+  - {type: variant, offset: 6584, length: 1, content: 用, 甲: 用}
+  - {type: variant, offset: 6596, length: 2, content: 菩提, 甲: 涅槃}
+  - {type: variant, offset: 6599, length: 1, content: 濟, 甲: 齊}
+  - {type: variant, offset: 6607, length: 1, content: 辨X19n0344_p0269b15, 大: 爾, 甲: 辨}
+  - {type: variant, offset: 6609, length: 0, content: X19n0344_p0284b22, 大: 第, 甲: ''}
+  - {type: variant, offset: 6609, length: 1, content: 齊, 甲: 齊}
+  - {type: variant, offset: 6613, length: 1, content: 著, 甲: 差}
+  - {type: variant, offset: 6635, length: 2, content: 二：初X19n0344_p0344a13, 大: 二, 甲: 二初}
+  - {type: variant, offset: 6638, length: 1, content: 將, 原: 證}
+  - {type: variant, offset: 6660, length: 1, content: 子, 原: 小}
+  - {type: variant, offset: 6670, length: 1, content: 力X19n0344_p0250c19, 大: 刃, 甲: 力}
+  - {type: variant, offset: 6671, length: 1, content: 不, 甲: ''}
+  - {type: variant, offset: 6684, length: 1, content: 住, 甲: 徃}
+  - {type: variant, offset: 6706, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 6717, length: 1, content: 誨X19n0344_p0380c08, 大: 海, 甲: 誨}
+  - {type: variant, offset: 6731, length: 1, content: 觀, 甲: 觀}
+  - {type: variant, offset: 6745, length: 1, content: 有, 甲: 昔}
+  - {type: variant, offset: 6747, length: 1, content: 標X19n0344_p0320b02, 大: 票, 甲: 標}
+  - {type: variant, offset: 6758, length: 1, content: 侍, 甲: 待}
+  - {type: variant, offset: 6772, length: 1, content: 容, 甲: 客}
+  - {type: variant, offset: 6788, length: 1, content: 悉, 甲: 委}
+  - {type: variant, offset: 6788, length: 1, content: 二, 甲: ''}
+  - {type: variant, offset: 6799, length: 1, content: 行, 甲: 行惡}
+  - {type: variant, offset: 6802, length: 1, content: 後, 甲: 復}
+  - {type: variant, offset: 6802, length: 0, content: T30n1579_p0765a16, 大: 行, 甲: 行善行}
+  - {type: variant, offset: 6806, length: 1, content: 容, 甲: 客}
+  - {type: variant, offset: 6808, length: 1, content: 憶, 甲: ''}
+  - {type: variant, offset: 6819, length: 1, content: 贊, 原: 賞, 甲: 賞}
+  - {type: variant, offset: 6823, length: 1, content: 容, 甲: 客}
+  - {type: variant, offset: 6830, length: 1, content: 魔T38n1782_p1071b10, 大: 摩}
+  - {type: variant, offset: 6837, length: 1, content: 此, 甲: 此亦}
+  - {type: variant, offset: 6839, length: 1, content: 差, 甲: ''}
+  - {type: variant, offset: 6839, length: 1, content: 杳X19n0344_p0344a23, 大: 香, 甲: 杳}
+  - {type: variant, offset: 6841, length: 1, content: 諸, 甲: 謂}
+  - {type: variant, offset: 6843, length: 1, content: 思, 原: 爾}
+  - {type: variant, offset: 6844, length: 2, content: 體有, 甲: 有體}
+  - {type: variant, offset: 6850, length: 1, content: 新, 原: 斯}
+  - {type: variant, offset: 6851, length: 1, content: 位, 原: 性}
+  - {type: variant, offset: 6859, length: 1, content: 有X19n0344_p0251a05, 大: 者, 甲: 有}
+  - {type: variant, offset: 6859, length: 1, content: 魔T38n1782_p1071b10, 大: 摩}
+  - {type: variant, offset: 6867, length: 1, content: 都, 甲: 覩}
+  - {type: variant, offset: 6873, length: 2, content: 法身X19n0344_p0284c12, 大: 法, 甲: 法身}
+  - {type: variant, offset: 6887, length: 1, content: 則, 甲: 即}
+  - {type: variant, offset: 6888, length: 1, content: 德, 甲: 位}
+  - {type: variant, offset: 6888, length: 1, content: 心, 甲: ''}
+  - {type: variant, offset: 6893, length: 1, content: 復, 甲: 後}
+  - {type: variant, offset: 6897, length: 1, content: 也, 甲: 地}
+  - {type: variant, offset: 6919, length: 1, content: 獲, 甲: 護}
+  - {type: variant, offset: 6925, length: 2, content: 發心, 甲: ''}
+  - {type: variant, offset: 6928, length: 2, content: 驚疑, 甲: 疑驚}
+  - {type: variant, offset: 6936, length: 1, content: 幼, 甲: 幼}
+  - {type: variant, offset: 6955, length: 1, content: 乏, 甲: 之}
+  - {type: variant, offset: 6980, length: 1, content: 自, 甲: 身}
+  - {type: variant, offset: 6985, length: 1, content: 候, 甲: 雙}
+  - {type: variant, offset: 6986, length: 1, content: 亦X19n0344_p0368a06, 大: 然, 甲: 亦}
+  - {type: variant, offset: 6993, length: 1, content: 誼X19n0344_p0295c05, 大: 演, 甲: 誼}
+  - {type: variant, offset: 6994, length: 2, content: 靜咸X19n0344_p0295c05, 大: 靜, 甲: 靜咸}
+  - {type: variant, offset: 6997, length: 1, content: 條, 甲: 條普}
+  - {type: variant, offset: 7001, length: 1, content: 巧X19n0344_p0295c05, 大: 功, 甲: 巧}
+  - {type: variant, offset: 7006, length: 1, content: 筵X19n0344_p0295c05, 大: 延, 甲: 莚}
+  - {type: variant, offset: 7007, length: 1, content: 棄, 甲: 寄}
+  - {type: variant, offset: 7011, length: 1, content: 席, 甲: 帶}
+  - {type: variant, offset: 7018, length: 2, content: 癩癎, 甲: 癎癩}
+  - {type: variant, offset: 7023, length: 1, content: 孔, 甲: 吼}
+  - {type: variant, offset: 7027, length: 1, content: 經, 甲: 種}
+  - {type: variant, offset: 7029, length: 1, content: 聞X19n0344_p0368a09, 大: 問, 甲: 聞}
+  - {type: variant, offset: 7035, length: 2, content: 初二, 甲: 二初}
+  - {type: variant, offset: 7036, length: 1, content: 說, 甲: 設}
+  - {type: variant, offset: 7045, length: 1, content: 極T30n1579_p0765b01, 大: 最, 原: 極}
+  - {type: variant, offset: 7048, length: 1, content: 用, 甲: 佛}
+  - {type: variant, offset: 7065, length: 1, content: 叱, 甲: 吒}
+  - {type: variant, offset: 7066, length: 1, content: 樂, 甲: 樂}
+  - {type: variant, offset: 7073, length: 1, content: 入X19n0344_p0344b16, 大: 人, 甲: 入}
+  - {type: variant, offset: 7079, length: 1, content: 情, 甲: 諳}
+  - {type: variant, offset: 7081, length: 1, content: 倡X19n0344_p0295c10, 大: 偶, 甲: 倡}
+  - {type: variant, offset: 7081, length: 1, content: 幷X19n0344_p0381a04, 大: 等, 甲: 并}
+  - {type: variant, offset: 7086, length: 2, content: 正等, 甲: 等正}
+  - {type: variant, offset: 7089, length: 1, content: 法X19n0344_p0309a05, 大: 佛, 甲: 法}
+  - {type: variant, offset: 7094, length: 1, content: 樂, 甲: 伎}
+  - {type: variant, offset: 7095, length: 1, content: 業, 原: ''}
+  - {type: variant, offset: 7096, length: 1, content: 妄, 甲: 忘}
+  - {type: variant, offset: 7098, length: 1, content: 佛, 甲: 仙}
+  - {type: variant, offset: 7098, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 7103, length: 1, content: 間X19n0344_p0368a16, 大: 聞, 甲: 間}
+  - {type: variant, offset: 7104, length: 1, content: 所X19n0344_p0368a16, 大: 取, 甲: 所}
+  - {type: variant, offset: 7107, length: 0, content: T30n1579_p0765b05, 大: 得}
+  - {type: variant, offset: 7112, length: 1, content: 叱, 甲: 吒}
+  - {type: variant, offset: 7113, length: 1, content: 殞X19n0344_p0251a19, 大: 須, 甲: 殞}
+  - {type: variant, offset: 7125, length: 1, content: 遂, 甲: 逐}
+  - {type: variant, offset: 7128, length: 1, content: 意, 甲: 意意}
+  - {type: variant, offset: 7129, length: 1, content: 標X19n0344_p0320b23, 大: 票, 甲: 標}
+  - {type: variant, offset: 7138, length: 1, content: 頓X19n0344_p0356a01, 大: 損, 原: 頓, 甲: 頓}
+  - {type: variant, offset: 7139, length: 1, content: 瞋, 甲: 欲}
+  - {type: variant, offset: 7152, length: 1, content: 權, 原: 權有十一句初八人尊后三天尊此有三句年耆, 甲: 權有十一句初八人尊後三天尊此有二句年耆}
+  - {type: variant, offset: 7154, length: 1, content: 如, 甲: ''}
+  - {type: variant, offset: 7159, length: 1, content: 瓦X19n0344_p0344b22, 大: 凡, 原: 瓦, 甲: 瓦}
+  - {type: variant, offset: 7171, length: 1, content: 節X19n0344_p0368a21, 大: 即, 甲: 節}
+  - {type: variant, offset: 7175, length: 1, content: 懷, 甲: 壞}
+  - {type: variant, offset: 7186, length: 1, content: 悉, 甲: 委}
+  - {type: variant, offset: 7186, length: 1, content: 多, 原: 多無}
+  - {type: variant, offset: 7190, length: 1, content: 悉, 甲: 委}
+  - {type: variant, offset: 7197, length: 1, content: 亦, 原: 又}
+  - {type: variant, offset: 7207, length: 1, content: 善, 甲: 普}
+  - {type: variant, offset: 7214, length: 1, content: 提, 甲: 提之}
+  - {type: variant, offset: 7215, length: 1, content: 取, 甲: 所}
+  - {type: variant, offset: 7222, length: 1, content: 時, 原: 將, 甲: 將}
+  - {type: variant, offset: 7231, length: 1, content: 悉, 甲: 委}
+  - {type: variant, offset: 7243, length: 1, content: 無X19n0344_p0262b08, 大: 冗, 甲: 無}
+  - {type: variant, offset: 7245, length: 1, content: 延, 甲: 近}
+  - {type: variant, offset: 7254, length: 1, content: 得, 甲: 辦}
+  - {type: variant, offset: 7256, length: 1, content: 者, 甲: 者靜慮}
+  - {type: variant, offset: 7259, length: 1, content: 來X19n0344_p0309a16, 大: 未}
+  - {type: variant, offset: 7259, length: 2, content: 來【CB】【卍續-CB】，未【大】來X19n0344_p0309a16未覩, 甲: 來看}
+  - {type: variant, offset: 7261, length: 1, content: 貨, 甲: 貿}
+  - {type: variant, offset: 7262, length: 0, content: X19n0344_p0356a11, 大: 發, 甲: ''}
+  - {type: variant, offset: 7263, length: 1, content: 此, 甲: 此明}
+  - {type: variant, offset: 7268, length: 1, content: 戌X19n0344_p0295c23, 大: 戒, 甲: 戌}
+  - {type: variant, offset: 7273, length: 2, content: 耕田X19n0344_p0295c23, 大: 耕, 原: 耕田}
+  - {type: variant, offset: 7280, length: 6, content: 乃為法仙剃之, 甲: 剃於髮}
+  - {type: variant, offset: 7283, length: 1, content: 住, 甲: 位}
+  - {type: variant, offset: 7289, length: 1, content: 見, 原: 現}
+  - {type: variant, offset: 7290, length: 2, content: 焚身, 甲: 楚有}
+  - {type: variant, offset: 7290, length: 1, content: 彰X19n0344_p0295c23, 大: 影, 甲: 彰}
+  - {type: variant, offset: 7295, length: 2, content: 剪剃, 甲: 剃剪}
+  - {type: variant, offset: 7305, length: 1, content: 五X19n0344_p0356a13, 大: 上, 甲: 五}
+  - {type: variant, offset: 7309, length: 2, content: 彰下, 甲: 下彰}
+  - {type: variant, offset: 7313, length: 2, content: 世事X19n0344_p0356a14, 大: 事世, 甲: 世事}
+  - {type: variant, offset: 7316, length: 1, content: 忘T30n1579_p0499a13T30n1579_p0566c10T33n1695_p0055a26, 大: 妄}
+  - {type: variant, offset: 7319, length: 1, content: 知, 甲: 思}
+  - {type: variant, offset: 7321, length: 1, content: 在, 甲: 至}
+  - {type: variant, offset: 7342, length: 1, content: 辜X19n0344_p0296a03, 大: 事, 原: 辜, 甲: 辜}
+  - {type: variant, offset: 7346, length: 1, content: 惠, 甲: 惡}
+  - {type: variant, offset: 7355, length: 1, content: 臣, 甲: 姻}
+  - {type: variant, offset: 7356, length: 1, content: 未, 甲: 有}
+  - {type: variant, offset: 7360, length: 1, content: 大, 原: 願大, 甲: 大願}
+  - {type: variant, offset: 7369, length: 1, content: 因, 甲: 因}
+  - {type: variant, offset: 7371, length: 1, content: 排, 甲: 俳}
+  - {type: variant, offset: 7379, length: 1, content: 姓, 大: 性}
+  - {type: variant, offset: 7386, length: 1, content: 知X19n0344_p0368b11, 大: 處, 甲: 知}
+  - {type: variant, offset: 7392, length: 1, content: 理X19n0344_p0334c23, 大: 離, 甲: 理}
+  - {type: variant, offset: 7411, length: 1, content: 二X19n0344_p0368b14, 大: 三, 甲: 二}
+  - {type: variant, offset: 7412, length: 1, content: 切X19n0344_p0334c24, 大: 初, 原: 切, 甲: 切}
+  - {type: variant, offset: 7417, length: 1, content: 便, 甲: 便初}
+  - {type: variant, offset: 7427, length: 1, content: 加X19n0344_p0262b19, 大: 如, 甲: 加}
+  - {type: variant, offset: 7431, length: 1, content: 以, 原: 以者, 甲: 有}
+  - {type: variant, offset: 7433, length: 1, content: 諍X19n0344_p0320c20, 大: 靜, 甲: 諍}
+  - {type: variant, offset: 7443, length: 1, content: 善X19n0344_p0381b02, 大: 菩, 甲: 善}
+  - {type: variant, offset: 7451, length: 1, content: 香, 甲: 色香}
+  - {type: variant, offset: 7454, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 7457, length: 1, content: 如, 甲: 真如}
+  - {type: variant, offset: 7461, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 7472, length: 1, content: 上, 甲: 上無}
+  - {type: variant, offset: 7475, length: 1, content: 殊, 甲: 殊殊}
+  - {type: variant, offset: 7476, length: 1, content: 壞, 甲: 城}
+  - {type: variant, offset: 7478, length: 1, content: 佛, 甲: 佛}
+  - {type: variant, offset: 7481, length: 1, content: 若, 甲: 名}
+  - {type: variant, offset: 7481, length: 1, content: 人, 甲: ''}
+  - {type: variant, offset: 7498, length: 1, content: 云, 甲: 加此}
+  - {type: variant, offset: 7498, length: 1, content: 去, 甲: 玄}
+  - {type: variant, offset: 7499, length: 2, content: 佛多X19n0344_p0309a16, 大: 佛, 甲: 佛多}
+  - {type: variant, offset: 7503, length: 4, content: 順於如故, 甲: ''}
+  - {type: variant, offset: 7512, length: 1, content: 橫, 甲: 損}
+  - {type: variant, offset: 7516, length: 1, content: 命, 甲: 命今}
+  - {type: variant, offset: 7523, length: 2, content: 世間, 甲: 聲聞}
+  - {type: variant, offset: 7533, length: 1, content: 第, 甲: 於}
+  - {type: variant, offset: 7536, length: 1, content: 殊X19n0344_p0335a06, 大: 珠, 甲: 殊}
+  - {type: variant, offset: 7542, length: 1, content: 示X19n0344_p0296a15, 大: 未, 甲: 示}
+  - {type: variant, offset: 7543, length: 1, content: 彼X19n0344_p0381b10, 大: 被, 甲: 彼}
+  - {type: variant, offset: 7558, length: 1, content: 威X19n0344_p0251b18, 大: 成, 甲: 威}
+  - {type: variant, offset: 7561, length: 0, content: X19n0344_p0251b18, 大: 威, 甲: ''}
+  - {type: variant, offset: 7578, length: 1, content: 諸, 原: 詣}
+  - {type: variant, offset: 7583, length: 1, content: 作X19n0344_p0335a10, 大: 依, 甲: 作}
+  - {type: variant, offset: 7587, length: 1, content: 知, 甲: 和}
+  - {type: variant, offset: 7600, length: 1, content: 教, 甲: 敢}
+  - {type: variant, offset: 7604, length: 1, content: 勸, 甲: 勸身}
+  - {type: variant, offset: 7615, length: 1, content: 結X19n0344_p0270a20, 大: 知, 甲: 結}
+  - {type: variant, offset: 7629, length: 1, content: 剛, 甲: 對}
+  - {type: variant, offset: 7633, length: 1, content: 乘X19n0344_p0335a13, 大: 眾, 甲: 乘}
+  - {type: variant, offset: 7643, length: 1, content: 如, 甲: 知}
+  - {type: variant, offset: 7643, length: 1, content: 有, 甲: ''}
+  - {type: variant, offset: 7646, length: 1, content: 七, 甲: 十}
+  - {type: variant, offset: 7656, length: 1, content: 者X19n0344_p0356b08, 大: 有, 甲: 者}
+  - {type: variant, offset: 7668, length: 1, content: 鬘, 甲: 鬘經}
+  - {type: variant, offset: 7677, length: 1, content: 往, 甲: 住}
+  - {type: variant, offset: 7680, length: 1, content: 義, 甲: ''}
+  - {type: variant, offset: 7683, length: 1, content: 我X19n0344_p0309b18, 大: 義, 甲: 我}
+  - {type: variant, offset: 7693, length: 1, content: 說, 甲: 說法}
+  - {type: variant, offset: 7700, length: 1, content: 如, 原: 加}
+  - {type: variant, offset: 7701, length: 1, content: 人, 甲: 天人}
+  - {type: variant, offset: 7711, length: 1, content: 亦, 甲: 亦}
+  - {type: variant, offset: 7711, length: 1, content: 室, 甲: 衣}
+  - {type: variant, offset: 7714, length: 1, content: 復, 甲: ''}
+  - {type: variant, offset: 7716, length: 1, content: 作, 原: 行}
+  - {type: variant, offset: 7716, length: 1, content: 是X19n0344_p0345a14, 大: 提, 甲: 是}
+  - {type: variant, offset: 7726, length: 1, content: 各, 甲: 利}
+  - {type: variant, offset: 7759, length: 1, content: 使X19n0344_p0356b14, 大: 俠, 甲: 使}
+  - {type: variant, offset: 7773, length: 1, content: 臺, 甲: 座}
+  - {type: variant, offset: 7776, length: 1, content: 觀, 甲: ''}
+  - {type: variant, offset: 7788, length: 1, content: 明, 原: ''}
+  - {type: variant, offset: 7792, length: 2, content: 往問X19n0344_p0296b07, 大: 經因, 甲: 往問}
+  - {type: variant, offset: 7801, length: 1, content: 離, 甲: 難}
+  - {type: variant, offset: 7805, length: 1, content: 離, 甲: 難}
+  - {type: variant, offset: 7810, length: 2, content: 變他, 甲: 他變}
+  - {type: variant, offset: 7810, length: 1, content: 繫, 甲: ''}
+  - {type: variant, offset: 7814, length: 1, content: 離, 甲: 難}
+  - {type: variant, offset: 7837, length: 1, content: 洗X19n0344_p0356b19, 大: 說, 甲: 洗}
+  - {type: variant, offset: 7841, length: 1, content: 力, 甲: 入}
+  - {type: variant, offset: 7844, length: 1, content: 標X19n0344_p0296b11, 大: 票, 甲: 標}
+  - {type: variant, offset: 7845, length: 1, content: 義, 甲: ''}
+  - {type: variant, offset: 7846, length: 1, content: 淨, 甲: 淨}
+  - {type: variant, offset: 7848, length: 1, content: 標X19n0344_p0296b11, 大: 票, 甲: 標}
+  - {type: variant, offset: 7850, length: 1, content: 他X19n0344_p0345a24, 大: 化, 甲: 他}
+  - {type: variant, offset: 7860, length: 1, content: 音X19n0344_p0356b20, 大: 奇, 甲: 音}
+  - {type: variant, offset: 7867, length: 1, content: 七, 甲: 七者}
+  - {type: variant, offset: 7870, length: 1, content: 他X19n0344_p0345a24, 大: 化, 甲: 他}
+  - {type: variant, offset: 7882, length: 1, content: 是X19n0344_p0296b14, 大: 來, 甲: 是}
+  - {type: variant, offset: 7883, length: 1, content: 提, 甲: 提至}
+  - {type: variant, offset: 7887, length: 1, content: 之X19n0344_p0309c07, 大: 以}
+  - {type: variant, offset: 7888, length: 1, content: 褥, 甲: 耨}
+  - {type: variant, offset: 7889, length: 1, content: 惑, 甲: 或}
+  - {type: variant, offset: 7904, length: 1, content: 財, 甲: 賕}
+  - {type: variant, offset: 7908, length: 1, content: 怨X19n0344_p0356b23, 大: 然, 甲: 怨}
+  - {type: variant, offset: 7918, length: 1, content: 聲, 甲: 色}
+  - {type: variant, offset: 7930, length: 1, content: 苑, 甲: 華}
+  - {type: variant, offset: 7931, length: 1, content: 際, 甲: 除}
+  - {type: variant, offset: 7936, length: 1, content: 稱, 甲: ''}
+  - {type: variant, offset: 7941, length: 1, content: 觀, 甲: 歎}
+  - {type: variant, offset: 7942, length: 1, content: 始, 甲: 始來}
+  - {type: variant, offset: 7948, length: 1, content: 段X19n0344_p0368c24, 大: 以, 甲: 段}
+  - {type: variant, offset: 7953, length: 1, content: 觀, 甲: 歎}
+  - {type: variant, offset: 7960, length: 2, content: 佛集X19n0344_p0285b22, 大: 佛, 甲: 佛集}
+  - {type: variant, offset: 7960, length: 2, content: 言詞X19n0344_p0345b07, 大: 吉祠, 甲: 言詞}
+  - {type: variant, offset: 7961, length: 1, content: 煩, 甲: 損}
+  - {type: variant, offset: 7962, length: 1, content: 悔, 甲: 悔}
+  - {type: variant, offset: 7964, length: 1, content: 沫, 甲: 法}
+  - {type: variant, offset: 7965, length: 1, content: 邪X19n0344_p0335b08, 大: 助, 甲: 邪}
+  - {type: variant, offset: 7966, length: 1, content: 示, 甲: 視}
+  - {type: variant, offset: 7966, length: 1, content: 觀, 甲: 歎}
+  - {type: variant, offset: 7967, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 7971, length: 1, content: 說X19n0344_p0345b08, 大: 悅, 原: 說, 甲: 說}
+  - {type: variant, offset: 7982, length: 1, content: 四X19n0344_p0251c17, 大: 加, 甲: 四}
+  - {type: variant, offset: 7982, length: 1, content: 等X19n0344_p0356c03, 大: 十, 甲: 等}
+  - {type: variant, offset: 7989, length: 1, content: 滿X19n0344_p0356c03, 大: 漏, 甲: 滿}
+  - {type: variant, offset: 7991, length: 1, content: 受, 甲: ''}
+  - {type: variant, offset: 8008, length: 1, content: 世X19n0344_p0309c14, 大: 也, 甲: 世}
+  - {type: variant, offset: 8010, length: 1, content: 應, 甲: 名}
+  - {type: variant, offset: 8011, length: 1, content: 寂X19n0344_p0321b10, 大: 故, 甲: 寂}
+  - {type: variant, offset: 8016, length: 1, content: 眾X19n0344_p0263a03, 大: 心, 甲: 眾}
+  - {type: variant, offset: 8016, length: 1, content: 勤, 甲: 勒}
+  - {type: variant, offset: 8018, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 8023, length: 1, content: 怖X19n0344_p0263a03, 大: 悋, 甲: 怖}
+  - {type: variant, offset: 8023, length: 1, content: 餘, 原: 餘非}
+  - {type: variant, offset: 8042, length: 1, content: 己, 甲: 亡}
+  - {type: variant, offset: 8045, length: 1, content: 警, 甲: 驚}
+  - {type: variant, offset: 8045, length: 1, content: 六, 甲: 六七}
+  - {type: variant, offset: 8047, length: 1, content: 戒, 甲: 惑}
+  - {type: variant, offset: 8058, length: 1, content: 乘X19n0344_p0345b15, 大: 葉, 甲: 乘}
+  - {type: variant, offset: 8070, length: 1, content: 名, 甲: 各}
+  - {type: variant, offset: 8085, length: 1, content: 益X19n0344_p0345b17, 大: 蓋, 甲: 益}
+  - {type: variant, offset: 8085, length: 1, content: 起, 甲: 起若}
+  - {type: variant, offset: 8086, length: 2, content: 漢等X19n0344_p0270b22, 大: 漢, 甲: 漢等}
+  - {type: variant, offset: 8089, length: 1, content: 水, 甲: 水}
+  - {type: variant, offset: 8089, length: 0, content: X19n0344_p0369a10, 大: 餘, 甲: ''}
+  - {type: variant, offset: 8090, length: 1, content: 已X19n0344_p0270b22, 大: 也, 甲: 已}
+  - {type: variant, offset: 8092, length: 0, content: X19n0344_p0369a10, 大: 餘, 原: '', 甲: ''}
+  - {type: variant, offset: 8102, length: 1, content: 式, 原: 也}
+  - {type: variant, offset: 8117, length: 1, content: 土X19n0344_p0285c07, 大: 正, 甲: 士}
+  - {type: variant, offset: 8117, length: 1, content: 老, 原: 老相壞強盛故無堅者病相壞堅狀故無力者, 甲: 老相壞強盛故無堅者病相壞堅狀故無力者}
+  - {type: variant, offset: 8126, length: 1, content: 言X19n0344_p0335b20, 大: 欲, 甲: 言}
+  - {type: variant, offset: 8136, length: 1, content: 觀, 甲: 覩}
+  - {type: variant, offset: 8138, length: 1, content: 詮, 甲: ''}
+  - {type: variant, offset: 8139, length: 1, content: 爾, 甲: 等}
+  - {type: variant, offset: 8154, length: 2, content: 為諸X19n0344_p0263a11, 大: 為, 甲: 為諸}
+  - {type: variant, offset: 8164, length: 1, content: 明, 甲: ''}
+  - {type: variant, offset: 8166, length: 1, content: 粟, 甲: 栗}
+  - {type: variant, offset: 8170, length: 1, content: 粟, 甲: 栗}
+  - {type: variant, offset: 8194, length: 1, content: 染, 甲: 淨}
+  - {type: variant, offset: 8196, length: 1, content: 無X19n0344_p0382a04, 大: 至, 甲: 無}
+  - {type: variant, offset: 8201, length: 1, content: 愧X19n0344_p0356c16, 大: 悅, 甲: 愧}
+  - {type: variant, offset: 8203, length: 1, content: 亦, 甲: 又}
+  - {type: variant, offset: 8205, length: 2, content: 切割, 原: 剎那}
+  - {type: variant, offset: 8205, length: 1, content: 御, 甲: 禦}
+  - {type: variant, offset: 8208, length: 1, content: 謂X19n0344_p0335b24, 大: 況, 甲: 謂}
+  - {type: variant, offset: 8221, length: 1, content: 威X19n0344_p0296c08, 大: 滅, 甲: 威}
+  - {type: variant, offset: 8226, length: 1, content: 剛, 甲: 剛}
+  - {type: variant, offset: 8228, length: 1, content: 二, 甲: 亦}
+  - {type: variant, offset: 8231, length: 0, content: X19n0344_p0285c13, 大: 辨, 甲: ''}
+  - {type: variant, offset: 8232, length: 1, content: 遷X19n0344_p0296c08, 大: 還, 甲: 遷}
+  - {type: variant, offset: 8249, length: 1, content: 由X19n0344_p0369a19, 大: 出, 原: 由, 甲: 由}
+  - {type: variant, offset: 8251, length: 1, content: 二, 甲: 二}
+  - {type: variant, offset: 8269, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 8278, length: 1, content: 性, 甲: 依}
+  - {type: variant, offset: 8280, length: 1, content: 伏, 甲: ''}
+  - {type: variant, offset: 8291, length: 1, content: 導T14n0476_p0586c10, 大: 道, 甲: 導}
+  - {type: variant, offset: 8292, length: 0, content: X19n0344_p0285c17, 大: 必, 甲: ''}
+  - {type: variant, offset: 8294, length: 1, content: 觀, 甲: 歎}
+  - {type: variant, offset: 8297, length: 2, content: 祠祀T14n0476_p0586c10, 大: 祀祠}
+  - {type: variant, offset: 8307, length: 1, content: 勿X19n0344_p0296c14, 大: 自, 甲: 勿}
+  - {type: variant, offset: 8309, length: 1, content: 說, 甲: 證}
+  - {type: variant, offset: 8311, length: 2, content: 世間, 甲: 也前}
+  - {type: variant, offset: 8312, length: 1, content: 立, 原: 妙}
+  - {type: variant, offset: 8313, length: 1, content: 令, 甲: 今}
+  - {type: variant, offset: 8316, length: 1, content: 生, 甲: 上}
+  - {type: variant, offset: 8328, length: 1, content: 敗, 甲: 毀}
+  - {type: variant, offset: 8331, length: 1, content: 二, 甲: 一}
+  - {type: variant, offset: 8334, length: 2, content: 默然, 甲: 世尊}
+  - {type: variant, offset: 8340, length: 1, content: 耨, 甲: 褥}
+  - {type: variant, offset: 8344, length: 1, content: 十, 甲: 千}
+  - {type: variant, offset: 8344, length: 1, content: 觀, 甲: 覩}
+  - {type: variant, offset: 8346, length: 1, content: 畫, 甲: 盡}
+  - {type: variant, offset: 8369, length: 1, content: 後, 甲: 復}
+  - {type: variant, offset: 8373, length: 1, content: 是, 甲: 見}
+  - {type: variant, offset: 8374, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 8380, length: 1, content: 波, 甲: 婆}
+  - {type: variant, offset: 8382, length: 1, content: 戲X19n0344_p0263a23, 大: 獻, 甲: 戲}
+  - {type: variant, offset: 8384, length: 1, content: 是, 甲: 見}
+  - {type: variant, offset: 8388, length: 1, content: 逐X19n0344_p0296c19, 大: 遂, 原: 逐, 甲: 逐}
+  - {type: variant, offset: 8391, length: 1, content: 友, 甲: 之}
+  - {type: variant, offset: 8402, length: 1, content: 是, 甲: 見}
+  - {type: variant, offset: 8430, length: 1, content: 苦, 甲: 若}
+  - {type: variant, offset: 8455, length: 1, content: 離, 甲: 無}
+  - {type: variant, offset: 8458, length: 2, content: 己詰, 大: 已誥}
+  - {type: variant, offset: 8474, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 8494, length: 1, content: 便X19n0344_p0321c20, 大: 使, 甲: 便}
+  - {type: variant, offset: 8513, length: 1, content: 貌, 甲: 首}
+  - {type: variant, offset: 8537, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 8539, length: 1, content: 結, 甲: 結顯}
+  - {type: variant, offset: 8548, length: 1, content: 無, 甲: ''}
+  - {type: variant, offset: 8555, length: 2, content: 此初, 甲: 初此}
+  - {type: variant, offset: 8558, length: 0, content: X19n0344_p0286a07, 大: 是, 甲: ''}
+  - {type: variant, offset: 8570, length: 1, content: 休X19n0344_p0357a12, 大: 體, 甲: 休}
+  - {type: variant, offset: 8590, length: 1, content: 也, 甲: 怗者恃也}
+  - {type: variant, offset: 8604, length: 1, content: 聽, 原: 聰, 甲: 聰}
+  - {type: variant, offset: 8612, length: 1, content: 蔽T31n1605_p0692b19T31n1606_p0763b21, 大: 敞, 甲: 蔽}
+  - {type: variant, offset: 8612, length: 1, content: 有, 甲: ''}
+  - {type: variant, offset: 8616, length: 1, content: 而, 甲: 而可}
+  - {type: variant, offset: 8618, length: 1, content: 復X19n0344_p0263b12, 大: 種, 甲: 復}
+  - {type: variant, offset: 8624, length: 1, content: 沫X19n0344_p0297a09, 大: 法, 甲: 沫}
+  - {type: variant, offset: 8626, length: 1, content: 徒, 甲: 從}
+  - {type: variant, offset: 8628, length: 1, content: 四, 甲: ''}
+  - {type: variant, offset: 8630, length: 1, content: 壞, 大: 懷}
+  - {type: variant, offset: 8636, length: 1, content: 觀, 甲: 歎}
+  - {type: variant, offset: 8642, length: 1, content: 生, 甲: 在}
+  - {type: variant, offset: 8655, length: 1, content: 亦, 甲: 又}
+  - {type: variant, offset: 8655, length: 1, content: 苦, 原: 苦三, 甲: 苦三}
+  - {type: variant, offset: 8656, length: 1, content: 三X19n0344_p0382b10, 大: ''}
+  - {type: variant, offset: 8659, length: 1, content: 沫X19n0344_p0297a09, 大: 法, 甲: 沫}
+  - {type: variant, offset: 8659, length: 1, content: 共X19n0344_p0310b04, 大: 其, 原: 共, 甲: 共}
+  - {type: variant, offset: 8665, length: 1, content: 理, 原: 行, 甲: 理}
+  - {type: variant, offset: 8669, length: 1, content: 減T30n1579_p0768c11, 大: 滅}
+  - {type: variant, offset: 8692, length: 1, content: 波X19n0344_p0346a20, 大: 彼, 甲: 波}
+  - {type: variant, offset: 8729, length: 1, content: 由, 甲: 曲}
+  - {type: variant, offset: 8731, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 8732, length: 1, content: 詰, 甲: 誥}
+  - {type: variant, offset: 8734, length: 1, content: 實, 甲: 實寂}
+  - {type: variant, offset: 8740, length: 1, content: 域, 甲: 城}
+  - {type: variant, offset: 8744, length: 1, content: 云, 甲: 三}
+  - {type: variant, offset: 8746, length: 1, content: 尚, 甲: 當}
+  - {type: variant, offset: 8747, length: 1, content: 薩, 甲: 薩大施菩薩}
+  - {type: variant, offset: 8787, length: 0, content: X19n0344_p0310b13, 大: 結, 甲: ''}
+  - {type: variant, offset: 8787, length: 1, content: 辨, 甲: 辦}
+  - {type: variant, offset: 8802, length: 1, content: 湯, 甲: 渴}
+  - {type: variant, offset: 8802, length: 1, content: 詣X19n0344_p0369c06, 大: 謂, 甲: 詣}
+  - {type: variant, offset: 8804, length: 4, content: 八地之位, 甲: 位之八地}
+  - {type: variant, offset: 8805, length: 1, content: 自, 甲: 白}
+  - {type: variant, offset: 8817, length: 1, content: 惱, 甲: ''}
+  - {type: variant, offset: 8827, length: 2, content: 雖此, 甲: 此雖}
+  - {type: variant, offset: 8849, length: 1, content: 以, 甲: ''}
+  - {type: variant, offset: 8864, length: 1, content: 關T10n0293_p0846b03T14n0475_p0537a25, 大: 開}
+  - {type: variant, offset: 8870, length: 1, content: 受, 甲: 受佛}
+  - {type: variant, offset: 8884, length: 1, content: 以, 甲: 已}
+  - {type: variant, offset: 8888, length: 1, content: 歎, 甲: 難}
+  - {type: variant, offset: 8894, length: 1, content: 便, 甲: 使}
+  - {type: variant, offset: 8900, length: 1, content: 悟, 甲: 悟}
+  - {type: variant, offset: 8905, length: 1, content: 徧, 原: 編, 甲: 編}
+  - {type: variant, offset: 8906, length: 1, content: 此, 原: 比}
+  - {type: variant, offset: 8920, length: 1, content: 止, 甲: 正}
+  - {type: variant, offset: 8930, length: 1, content: 掉, 大: 悼}
+  - {type: variant, offset: 8936, length: 1, content: 諸, 甲: 請}
+  - {type: variant, offset: 8945, length: 1, content: 憎, 甲: 憎}
+  - {type: variant, offset: 8951, length: 1, content: 墮X19n0344_p0357b11, 大: 隨, 甲: 墮}
+  - {type: variant, offset: 8954, length: 1, content: 當, 甲: 黨}
+  - {type: variant, offset: 8980, length: 1, content: 乃X19n0344_p0336a24, 大: 及, 甲: 乃}
+  - {type: variant, offset: 8983, length: 1, content: 志, 甲: 悉}
+  - {type: variant, offset: 8989, length: 1, content: 墮X19n0344_p0357b11, 大: 隨, 甲: 墮}
+  - {type: variant, offset: 9007, length: 1, content: 情, 原: 情類}
+  - {type: variant, offset: 9011, length: 1, content: 攝, 甲: 授}
+  - {type: variant, offset: 9030, length: 1, content: 二X19n0344_p0310c02, 大: 一, 原: 二, 甲: 二}
+  - {type: variant, offset: 9042, length: 1, content: 男X19n0344_p0310c02, 大: 果, 甲: 男}
+  - {type: variant, offset: 9054, length: 1, content: 觀, 甲: 歎}
+  - {type: variant, offset: 9054, length: 1, content: 亦, 原: 又}
+  - {type: variant, offset: 9059, length: 1, content: 陣X19n0344_p0357b20, 大: 陳, 甲: 陣}
+  - {type: variant, offset: 9073, length: 0, content: X19n0344_p0357b21, 大: 因, 原: '', 甲: ''}
+  - {type: variant, offset: 9074, length: 1, content: 佛X19n0344_p0310c05, 大: 仙, 甲: 佛}
+  - {type: variant, offset: 9081, length: 1, content: 德, 甲: 法}
+  - {type: variant, offset: 9092, length: 1, content: 故, 甲: 故}
+  - {type: variant, offset: 9093, length: 1, content: 蚌, 甲: 蜯}
+  - {type: variant, offset: 9103, length: 1, content: 難, 甲: 雖}
+  - {type: variant, offset: 9105, length: 1, content: 使, 甲: 便}
+  - {type: variant, offset: 9106, length: 1, content: 名, 甲: ''}
+  - {type: variant, offset: 9107, length: 1, content: 睡, 甲: 眠}
+  - {type: variant, offset: 9114, length: 1, content: 示, 原: 爾}
+  - {type: variant, offset: 9115, length: 1, content: 乃, 甲: 乃是}
+  - {type: variant, offset: 9119, length: 1, content: 藥, 甲: 藥}
+  - {type: variant, offset: 9131, length: 1, content: 一X19n0344_p0252c06, 大: 二, 甲: 一}
+  - {type: variant, offset: 9132, length: 1, content: 眠, 甲: 眼}
+  - {type: variant, offset: 9138, length: 1, content: 與, 甲: 以}
+  - {type: variant, offset: 9139, length: 1, content: 睡, 甲: 眠}
+  - {type: variant, offset: 9142, length: 1, content: 由, 甲: 戒}
+  - {type: variant, offset: 9142, length: 1, content: 又X19n0344_p0346b20, 大: 文, 甲: 又}
+  - {type: variant, offset: 9147, length: 1, content: 勤X19n0344_p0322b13, 大: 勸, 甲: 勤}
+  - {type: variant, offset: 9162, length: 1, content: 懷, 甲: 壞}
+  - {type: variant, offset: 9163, length: 1, content: 住X19n0344_p0263c19, 大: 注, 甲: 住}
+  - {type: variant, offset: 9167, length: 1, content: 樂, 甲: ''}
+  - {type: variant, offset: 9171, length: 1, content: 謂, 甲: ''}
+  - {type: variant, offset: 9173, length: 1, content: 見, 原: 有, 甲: 有}
+  - {type: variant, offset: 9176, length: 1, content: 須X19n0344_p0336b11, 大: 順, 甲: 須}
+  - {type: variant, offset: 9179, length: 1, content: 往, 甲: 王}
+  - {type: variant, offset: 9180, length: 1, content: 救, 原: 昔}
+  - {type: variant, offset: 9188, length: 1, content: 貨, 甲: 貿}
+  - {type: variant, offset: 9190, length: 1, content: 明X19n0344_p0297b17, 大: 期, 原: 明, 甲: 明}
+  - {type: variant, offset: 9199, length: 1, content: 四, 甲: 三}
+  - {type: variant, offset: 9201, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 9203, length: 1, content: 憂X19n0344_p0382c22, 大: 愛, 甲: 憂}
+  - {type: variant, offset: 9219, length: 1, content: 世, 甲: 世}
+  - {type: variant, offset: 9226, length: 1, content: 逐X19n0344_p0346b24, 大: 遂, 甲: 逐}
+  - {type: variant, offset: 9227, length: 1, content: 離, 原: 雖, 甲: 雖}
+  - {type: variant, offset: 9231, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 9239, length: 1, content: 力, 甲: ''}
+  - {type: variant, offset: 9240, length: 1, content: 願, 甲: 顧}
+  - {type: variant, offset: 9249, length: 1, content: 時, 甲: 時所}
+  - {type: variant, offset: 9259, length: 1, content: 也, 甲: ''}
+  - {type: variant, offset: 9259, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 9263, length: 1, content: 即, 甲: 則}
+  - {type: variant, offset: 9263, length: 1, content: 合, 甲: 令}
+  - {type: variant, offset: 9265, length: 1, content: 恚X19n0344_p0322b22, 大: 意, 甲: 恚}
+  - {type: variant, offset: 9266, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 9272, length: 2, content: 菩薩, 甲: 舉}
+  - {type: variant, offset: 9277, length: 1, content: 宰, 甲: ''}
+  - {type: variant, offset: 9290, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 9291, length: 1, content: 危, 甲: 危無}
+  - {type: variant, offset: 9298, length: 1, content: 未, 甲: 來}
+  - {type: variant, offset: 9299, length: 1, content: 門, 甲: 門以}
+  - {type: variant, offset: 9301, length: 1, content: 門, 甲: 為門}
+  - {type: variant, offset: 9307, length: 1, content: 愛X19n0344_p0322c01, 大: 受, 甲: 愛}
+  - {type: variant, offset: 9314, length: 1, content: 忍X19n0344_p0383a05, 大: 愆, 甲: 忍}
+  - {type: variant, offset: 9317, length: 0, content: X19n0344_p0297b24, 大: 所, 甲: ''}
+  - {type: variant, offset: 9325, length: 1, content: 請X19n0344_p0383a06, 大: 清, 甲: 請}
+  - {type: variant, offset: 9346, length: 1, content: 生, 甲: 生及}
+  - {type: variant, offset: 9346, length: 1, content: 怯, 大: 性, 甲: 怯}
+  - {type: variant, offset: 9359, length: 1, content: 請X19n0344_p0383a06, 大: 清, 甲: 請}
+  - {type: variant, offset: 9366, length: 1, content: 殖, 甲: 植}
+  - {type: variant, offset: 9375, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 9376, length: 4, content: 從天來人X19n0344_p0346c10, 大: 往天未人, 甲: 從天來人}
+  - {type: variant, offset: 9386, length: 2, content: 弱強, 甲: 強弱}
+  - {type: variant, offset: 9390, length: 1, content: 感, 甲: 惑}
+  - {type: variant, offset: 9417, length: 1, content: 住X19n0344_p0297c06, 大: 位, 甲: 住}
+  - {type: variant, offset: 9424, length: 1, content: 舉, 甲: 悲}
+  - {type: variant, offset: 9428, length: 1, content: 指, 甲: 措}
+  - {type: variant, offset: 9439, length: 1, content: 國, 原: 因, 甲: 因}
+  - {type: variant, offset: 9441, length: 1, content: 諸X19n0344_p0297c07, 大: 清, 甲: 諸}
+  - {type: variant, offset: 9452, length: 1, content: 成X19n0344_p0346c14, 大: 或, 甲: 成}
+  - {type: variant, offset: 9455, length: 1, content: 同, 原: 同同, 甲: 同同}
+  - {type: variant, offset: 9469, length: 1, content: 況, 甲: 說}
+  - {type: variant, offset: 9483, length: 1, content: 劣, 甲: 少}
+  - {type: variant, offset: 9487, length: 1, content: 危, 甲: 偽}
+  - {type: variant, offset: 9487, length: 1, content: 請X19n0344_p0383a17, 大: 諸, 甲: 請}
+  - {type: variant, offset: 9491, length: 1, content: 見X19n0344_p0253a01, 大: 是, 甲: 見}
+  - {type: variant, offset: 9503, length: 1, content: 已, 甲: 以}
+  - {type: variant, offset: 9504, length: 2, content: 億億, 甲: 摳億}
+  - {type: variant, offset: 9529, length: 1, content: 徵, 甲: ''}
+  - {type: variant, offset: 9530, length: 1, content: 億, 甲: 口}
+  - {type: variant, offset: 9532, length: 1, content: 寤, 甲: 悟}
+  - {type: variant, offset: 9533, length: 1, content: 讚, 甲: 贊}
+  - {type: variant, offset: 9542, length: 1, content: 難X19n0344_p0383a20, 大: 離, 甲: 難}
+  - {type: variant, offset: 9545, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 9556, length: 2, content: 藥王X19n0344_p0383a21, 大: 樂上, 甲: 藥王}
+  - {type: variant, offset: 9563, length: 0, content: X19n0344_p0383a21, 大: 正, 甲: ''}
+  - {type: variant, offset: 9564, length: 1, content: 城X19n0344_p0383a21, 大: 誠, 甲: 城}
+  - {type: variant, offset: 9567, length: 1, content: 成, 甲: 咸}
+  - {type: variant, offset: 9589, length: 1, content: 實, 原: 空}
+  - {type: variant, offset: 9591, length: 1, content: 土, 甲: ''}
+  - {type: variant, offset: 9592, length: 1, content: 門, 甲: 行}
+  - {type: variant, offset: 9606, length: 1, content: 經, 原: 經有}
+  - {type: variant, offset: 9607, length: 1, content: 猛, 甲: 孟}
+  - {type: variant, offset: 9615, length: 1, content: 穢, 甲: 識}
+  - {type: variant, offset: 9615, length: 1, content: 歎X19n0344_p0297c18, 大: 難, 甲: 歎}
+  - {type: variant, offset: 9642, length: 1, content: 下X19n0344_p0264a21, 大: 中, 甲: 下}
+  - {type: variant, offset: 9656, length: 1, content: 言, 甲: 云}
+  - {type: variant, offset: 9657, length: 1, content: 共X19n0344_p0370b11, 大: 其, 甲: 共}
+  - {type: variant, offset: 9661, length: 2, content: 解第, 甲: 辨才}
+  - {type: variant, offset: 9674, length: 1, content: 隧X19n0344_p0297c21, 大: 墜, 甲: 隊}
+  - {type: variant, offset: 9675, length: 2, content: 便識, 甲: 識便}
+  - {type: variant, offset: 9683, length: 1, content: 古, 甲: 方}
+  - {type: variant, offset: 9690, length: 1, content: 陀X19n0344_p0383b06, 大: 詑, 甲: 陀}
+  - {type: variant, offset: 9692, length: 1, content: 觀, 甲: 勸}
+  - {type: variant, offset: 9696, length: 1, content: 隧X19n0344_p0297c21, 大: 墜, 甲: 隊}
+  - {type: variant, offset: 9696, length: 1, content: 標X19n0344_p0323a02, 大: 票, 甲: 標}
+  - {type: variant, offset: 9706, length: 1, content: 挹, 大: 扱, 原: 抱, 甲: 抱}
+  - {type: variant, offset: 9707, length: 1, content: 況, 原: 以, 甲: 𭘄}
+  - {type: variant, offset: 9708, length: 0, content: '', 大: 坑, 甲: ''}
+  - {type: variant, offset: 9708, length: 1, content: 借, 甲: 借}
+  - {type: variant, offset: 9710, length: 1, content: 其, 大: 亭, 甲: 其}
+  - {type: variant, offset: 9722, length: 1, content: 才T14n0475_p0537a13T38n1775_p0329a28, 大: 第, 甲: 才}
+  - {type: variant, offset: 9735, length: 1, content: 姓, 大: 性}
+  - {type: variant, offset: 9740, length: 1, content: 者, 甲: ''}
+  - {type: variant, offset: 9745, length: 1, content: 為, 甲: ''}
+  - {type: variant, offset: 9746, length: 1, content: 殊, 大: 珠}
+  - {type: variant, offset: 9761, length: 19, content: 天保六乙未中冬第八日寫之於愛智寮釋遊識, 甲: ''}
+  - {type: variant, offset: 9766, length: 1, content: 主, 甲: 生}
+  - {type: variant, offset: 9769, length: 1, content: 常, 原: 當, 甲: 當}
+  - {type: variant, offset: 9774, length: 1, content: 申, 原: 中, 甲: 中}
+  - {type: variant, offset: 9778, length: 1, content: 說, 甲: 訖}
+  - {type: variant, offset: 9793, length: 1, content: 此, 甲: 以}
+  - {type: variant, offset: 9796, length: 2, content: 且問, 甲: ''}
+  - {type: variant, offset: 9809, length: 1, content: 詮, 甲: 詮}
+  - {type: variant, offset: 9810, length: 1, content: 而X19n0344_p0337a04, 大: 耶, 甲: 而}
+  - {type: variant, offset: 9815, length: 1, content: 姓, 甲: 性}
+  - {type: variant, offset: 9827, length: 2, content: 次勸, 甲: 歡欣}
+  - {type: variant, offset: 9836, length: 1, content: 標X19n0344_p0298a08, 大: 票, 甲: 標}
+  - {type: variant, offset: 9865, length: 2, content: 時我X19n0344_p0311b09, 大: 時, 甲: 時我}
+  - {type: variant, offset: 9875, length: 3, content: 所畏者, 甲: ''}
+  - {type: variant, offset: 9882, length: 1, content: 此, 甲: ''}
+  - {type: variant, offset: 9890, length: 2, content: 所，善, 原: 欣普, 甲: 欣普}
+  - {type: variant, offset: 9893, length: 1, content: 向, 甲: 而}
+  - {type: variant, offset: 9894, length: 2, content: 天眼X19n0344_p0311b11, 大: 大根, 甲: 天眼}
+  - {type: variant, offset: 9903, length: 1, content: 孰, 甲: 熟}
+  - {type: variant, offset: 9910, length: 1, content: 依, 甲: ''}
+  - {type: variant, offset: 9916, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 9918, length: 1, content: 云, 甲: 言}
+  - {type: variant, offset: 9923, length: 1, content: 二X19n0344_p0298a15, 大: 三, 甲: 二}
+  - {type: variant, offset: 9937, length: 1, content: 智, 甲: 皆}
+  - {type: variant, offset: 9938, length: 1, content: 頸, 甲: 領}
+  - {type: variant, offset: 9938, length: 2, content: 二法, 甲: 非法}
+  - {type: variant, offset: 9939, length: 1, content: 疾, 甲: 病}
+  - {type: variant, offset: 9943, length: 1, content: 如, 原: 如為體, 甲: 如為體}
+  - {type: variant, offset: 9943, length: 1, content: 逢, 甲: 達}
+  - {type: variant, offset: 9948, length: 1, content: 強, 原: 獨}
+  - {type: variant, offset: 9953, length: 1, content: 乃X19n0344_p0323a20, 大: 及}
+  - {type: variant, offset: 9958, length: 1, content: 位, 甲: 住}
+  - {type: variant, offset: 9959, length: 1, content: 因X19n0344_p0337a14, 大: 圓, 甲: 因}
+  - {type: variant, offset: 9966, length: 1, content: 略, 甲: 界}
+  - {type: variant, offset: 9970, length: 1, content: 恩, 原: 思}
+  - {type: variant, offset: 9977, length: 1, content: 救, 甲: 拔}
+  - {type: variant, offset: 9982, length: 1, content: 就, 甲: 熟}
+  - {type: variant, offset: 9998, length: 1, content: 云, 甲: 言}
+  - {type: variant, offset: 10014, length: 1, content: 恒X19n0344_p0337a18, 大: 情, 甲: 恒}
+  - {type: variant, offset: 10016, length: 1, content: 何, 甲: 何為}
+  - {type: variant, offset: 10027, length: 1, content: 為, 甲: ''}
+  - {type: variant, offset: 10027, length: 1, content: 今, 甲: 令}
+  - {type: variant, offset: 10032, length: 1, content: 初, 甲: 勸}
+  - {type: variant, offset: 10053, length: 1, content: 性, 甲: ''}
+  - {type: variant, offset: 10056, length: 1, content: 熱X19n0344_p0347b02, 大: 熟, 甲: 熱}
+  - {type: variant, offset: 10063, length: 2, content: 行者, 甲: 者行}
+  - {type: variant, offset: 10070, length: 1, content: 佛, 甲: 伴}
+  - {type: variant, offset: 10078, length: 1, content: 疾, 甲: 病}
+  - {type: variant, offset: 10078, length: 1, content: 三, 甲: 二}
+  - {type: variant, offset: 10081, length: 1, content: 寶, 甲: 法寶}
+  - {type: variant, offset: 10091, length: 1, content: 立X19n0344_p0253b09, 大: 之, 甲: 立}
+  - {type: variant, offset: 10098, length: 1, content: 初, 甲: ''}
+  - {type: variant, offset: 10128, length: 1, content: 此, 甲: 此無}
+  - {type: variant, offset: 10133, length: 0, content: X19n0344_p0358b12, 大: 故, 甲: ''}
+  - {type: variant, offset: 10134, length: 1, content: 各, 甲: 名}
+  - {type: variant, offset: 10138, length: 1, content: 復, 甲: 有}
+  - {type: variant, offset: 10140, length: 1, content: 或, 原: 或為, 甲: 罭}
+  - {type: variant, offset: 10142, length: 1, content: 見, 甲: ''}
+  - {type: variant, offset: 10145, length: 1, content: 主X19n0344_p0287a19, 大: 立, 甲: 主}
+  - {type: variant, offset: 10151, length: 2, content: 聞希, 甲: 希聞}
+  - {type: variant, offset: 10164, length: 1, content: 變, 甲: 其變}
+  - {type: variant, offset: 10169, length: 1, content: 密, 甲: 蜜}
+  - {type: variant, offset: 10204, length: 1, content: 波X19n0344_p0298b08, 大: 婆}
+  - {type: variant, offset: 10204, length: 1, content: 既, 原: 即, 甲: 即}
+  - {type: variant, offset: 10205, length: 1, content: 休, 甲: 體}
+  - {type: variant, offset: 10206, length: 1, content: 蜜X19n0344_p0298b08, 大: 密, 甲: 蜜}
+  - {type: variant, offset: 10209, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 10209, length: 1, content: 訖X19n0344_p0323b11, 大: 說, 甲: 訖}
+  - {type: variant, offset: 10217, length: 1, content: 訖X19n0344_p0323b11, 大: 說, 甲: 訖}
+  - {type: variant, offset: 10222, length: 1, content: 此X19n0344_p0253b16, 大: 以, 甲: 此}
+  - {type: variant, offset: 10227, length: 1, content: 執X19n0344_p0347b14, 大: 軌, 甲: 執}
+  - {type: variant, offset: 10229, length: 1, content: 至, 甲: 至此}
+  - {type: variant, offset: 10232, length: 1, content: 政X19n0344_p0311c08, 大: 故, 原: 政, 甲: 政}
+  - {type: variant, offset: 10252, length: 1, content: 著, 甲: 有}
+  - {type: variant, offset: 10255, length: 1, content: 蜜X19n0344_p0323b13, 大: 密, 甲: 蜜}
+  - {type: variant, offset: 10261, length: 4, content: 便起，分別, 甲: 分別便起}
+  - {type: variant, offset: 10267, length: 1, content: 萬X19n0344_p0298b13, 大: 方, 甲: 萬}
+  - {type: variant, offset: 10275, length: 1, content: 亦, 甲: 又}
+  - {type: variant, offset: 10278, length: 1, content: 蜜X19n0344_p0323b13, 大: 密, 甲: 蜜}
+  - {type: variant, offset: 10296, length: 1, content: 所, 甲: 諸}
+  - {type: variant, offset: 10302, length: 1, content: 日, 甲: 曰}
+  - {type: variant, offset: 10303, length: 1, content: 生, 甲: 生苦生}
+  - {type: variant, offset: 10305, length: 1, content: 牲《斷句十三經．孝經．紀孝行章》（漢籍電子文獻資料庫，第3頁）, 大: 性, 甲: 牲}
+  - {type: variant, offset: 10310, length: 4, content: 方便六通, 甲: ''}
+  - {type: variant, offset: 10335, length: 1, content: 苦, 甲: 壞}
+  - {type: variant, offset: 10344, length: 1, content: 震, 甲: 振}
+  - {type: variant, offset: 10345, length: 1, content: 摧, 甲: 擁}
+  - {type: variant, offset: 10349, length: 1, content: 王X19n0344_p0272b11, 大: 生, 甲: 王}
+  - {type: variant, offset: 10349, length: 1, content: 贊, 甲: 讚}
+  - {type: variant, offset: 10355, length: 1, content: 惑X19n0344_p0383c23, 大: 感, 甲: 惑}
+  - {type: variant, offset: 10360, length: 1, content: 此, 原: 法}
+  - {type: variant, offset: 10362, length: 1, content: 說, 原: 離}
+  - {type: variant, offset: 10365, length: 1, content: 照, 甲: 照達}
+  - {type: variant, offset: 10367, length: 1, content: 遠, 甲: ''}
+  - {type: variant, offset: 10375, length: 1, content: 知, 甲: 加}
+  - {type: variant, offset: 10387, length: 1, content: 方X19n0344_p0371a05, 大: 万, 甲: 方}
+  - {type: variant, offset: 10389, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 10390, length: 1, content: 少X19n0344_p0272b13, 大: 沙, 甲: 少}
+  - {type: variant, offset: 10394, length: 1, content: 二, 甲: ''}
+  - {type: variant, offset: 10403, length: 1, content: 住X19n0344_p0323b22, 大: 往, 甲: 住}
+  - {type: variant, offset: 10433, length: 1, content: 此, 原: ''}
+  - {type: variant, offset: 10441, length: 1, content: 諍X19n0344_p0347c03, 大: 淨, 甲: 諍}
+  - {type: variant, offset: 10442, length: 1, content: 正, 原: 正智}
+  - {type: variant, offset: 10452, length: 1, content: 詣X19n0344_p0311c22, 大: 諸, 甲: 詣}
+  - {type: variant, offset: 10462, length: 1, content: 若, 甲: 苦}
+  - {type: variant, offset: 10465, length: 1, content: 若X19n0344_p0358c09, 大: 著, 甲: 若}
+  - {type: variant, offset: 10472, length: 1, content: '歡T38n1782_p1112c03 校勘[13]T38n1782_p1114a15', 大: 勸, 甲: 歡}
+  - {type: variant, offset: 10475, length: 1, content: 樂, 甲: 業}
+  - {type: variant, offset: 10487, length: 1, content: 捲, 甲: 倦}
+  - {type: variant, offset: 10489, length: 1, content: 捲, 甲: 倦}
+  - {type: variant, offset: 10495, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 10497, length: 2, content: 得絕, 甲: 絕得}
+  - {type: variant, offset: 10501, length: 1, content: 捲, 甲: 倦}
+  - {type: variant, offset: 10503, length: 1, content: 慳X19n0344_p0347c07, 大: 堅, 甲: 慳}
+  - {type: variant, offset: 10505, length: 1, content: 香, 甲: 如}
+  - {type: variant, offset: 10513, length: 1, content: 擁X19n0344_p0384a10, 大: 權, 甲: 擁}
+  - {type: variant, offset: 10514, length: 1, content: 修, 甲: ''}
+  - {type: variant, offset: 10516, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 10530, length: 2, content: 為不, 甲: 及未}
+  - {type: variant, offset: 10534, length: 1, content: 懷, 甲: 壞}
+  - {type: variant, offset: 10538, length: 2, content: 賢聖, 甲: 聖賢}
+  - {type: variant, offset: 10551, length: 3, content: 初謙退X19n0344_p0371a17, 大: 初, 原: 初謙退, 甲: 初謙退}
+  - {type: variant, offset: 10568, length: 1, content: 孰, 甲: 熟}
+  - {type: variant, offset: 10573, length: 1, content: 申, 甲: 由}
+  - {type: variant, offset: 10582, length: 1, content: 福, 甲: ''}
+  - {type: variant, offset: 10588, length: 1, content: 門X19n0344_p0347c14, 大: 問, 原: 門, 甲: 門}
+  - {type: variant, offset: 10594, length: 1, content: 及X19n0344_p0298c09, 大: 乃, 甲: 及}
+  - {type: variant, offset: 10602, length: 1, content: 則, 甲: 即}
+  - {type: variant, offset: 10607, length: 1, content: 又X19n0344_p0253c12, 大: 文, 甲: 又}
+  - {type: variant, offset: 10613, length: 1, content: 並, 甲: 辨}
+  - {type: variant, offset: 10621, length: 1, content: 清X19n0344_p0312a10, 大: 請, 甲: 清}
+  - {type: variant, offset: 10623, length: 1, content: 犯X19n0344_p0312a10, 大: 化, 甲: 犯}
+  - {type: variant, offset: 10623, length: 1, content: 威, 甲: 滅}
+  - {type: variant, offset: 10628, length: 1, content: 己X19n0344_p0312a10, 大: 已}
+  - {type: variant, offset: 10637, length: 1, content: 使X19n0344_p0384a18, 大: 便, 甲: 使}
+  - {type: variant, offset: 10654, length: 1, content: 即, 大: 既}
+  - {type: variant, offset: 10655, length: 1, content: 主X19n0344_p0323c19, 大: 生, 甲: 主}
+  - {type: variant, offset: 10657, length: 4, content: 因不起故, 大: 因起不起故, 甲: ''}
+  - {type: variant, offset: 10661, length: 1, content: 權, 甲: 昔權}
+  - {type: variant, offset: 10673, length: 1, content: 彼, 甲: 根}
+  - {type: variant, offset: 10678, length: 1, content: 又, 甲: 若}
+  - {type: variant, offset: 10681, length: 1, content: 疾, 甲: 病}
+  - {type: variant, offset: 10688, length: 1, content: 憍X19n0344_p0323c20, 大: 愊, 甲: 憍}
+  - {type: variant, offset: 10692, length: 1, content: 詞, 原: 辭, 甲: 辭}
+  - {type: variant, offset: 10692, length: 1, content: 如X19n0344_p0347c20, 大: 加, 甲: 如}
+  - {type: variant, offset: 10694, length: 1, content: 又X19n0344_p0337c15, 大: 文, 原: 又, 甲: 又}
+  - {type: variant, offset: 10698, length: 1, content: 今, 甲: 今}
+  - {type: variant, offset: 10700, length: 1, content: 道, 甲: 導}
+  - {type: variant, offset: 10705, length: 1, content: 出X19n0344_p0272c08, 大: 五, 甲: 出}
+  - {type: variant, offset: 10708, length: 1, content: 如, 甲: 如如}
+  - {type: variant, offset: 10709, length: 3, content: 弟子品, 大: 第子品, 甲: 弟子}
+  - {type: variant, offset: 10711, length: 1, content: 納, 甲: 納}
+  - {type: variant, offset: 10715, length: 1, content: 是, 甲: 此}
+  - {type: variant, offset: 10727, length: 0, content: X19n0344_p0298c18, 大: 子, 甲: ''}
+  - {type: variant, offset: 10728, length: 1, content: 乃, 甲: ''}
+  - {type: variant, offset: 10743, length: 1, content: 棄X19n0344_p0337c18, 大: 妄, 甲: 棄}
+  - {type: variant, offset: 10743, length: 1, content: 校, 甲: 校}
+  - {type: variant, offset: 10749, length: 1, content: 至, 甲: 至不}
+  - {type: variant, offset: 10754, length: 1, content: 疾X19n0344_p0298c20, 大: 癡, 甲: 疾}
+  - {type: variant, offset: 10754, length: 1, content: 故, 甲: 妙}
+  - {type: variant, offset: 10769, length: 1, content: 令, 甲: 今}
+  - {type: variant, offset: 10773, length: 2, content: 慈悲X19n0344_p0298c21, 大: 悲慈, 甲: 慈悲}
+  - {type: variant, offset: 10779, length: 1, content: 備X19n0344_p0324a03, 大: 修, 甲: 備}
+  - {type: variant, offset: 10783, length: 1, content: 利, 大: 剎}
+  - {type: variant, offset: 10786, length: 1, content: 棄X19n0344_p0337c18, 大: 妄, 甲: 棄}
+  - {type: variant, offset: 10788, length: 1, content: 困X19n0344_p0298c21, 大: 因, 甲: 困}
+  - {type: variant, offset: 10792, length: 1, content: 篤X19n0344_p0298c21, 大: 蔦, 甲: 篤}
+  - {type: variant, offset: 10802, length: 1, content: 備X19n0344_p0324a03, 大: 修, 甲: 備}
+  - {type: variant, offset: 10810, length: 1, content: 樂, 甲: 樂于}
+  - {type: variant, offset: 10821, length: 1, content: 石, 原: 感, 甲: 罭}
+  - {type: variant, offset: 10823, length: 1, content: 標X19n0344_p0299a01, 大: 票, 甲: 標}
+  - {type: variant, offset: 10823, length: 1, content: 宣, 甲: 宜}
+  - {type: variant, offset: 10826, length: 1, content: 誨, 大: 悔, 甲: 誨}
+  - {type: variant, offset: 10826, length: 5, content: 五顯己【CB】，已【大】己已不受, 甲: ''}
+  - {type: variant, offset: 10828, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 10830, length: 1, content: 心X19n0344_p0371b12, 大: 後, 原: 心, 甲: 心}
+  - {type: variant, offset: 10831, length: 1, content: 至, 甲: 至不}
+  - {type: variant, offset: 10836, length: 2, content: 如是X19n0344_p0312a23, 大: 如, 甲: 如是}
+  - {type: variant, offset: 10842, length: 1, content: 詞X19n0344_p0299a02, 大: 辭, 甲: 詞}
+  - {type: variant, offset: 10844, length: 1, content: 敢X19n0344_p0299a02, 大: 散, 甲: 敢}
+  - {type: variant, offset: 10854, length: 1, content: 生, 甲: 在}
+  - {type: variant, offset: 10856, length: 1, content: 路, 甲: 路}
+  - {type: variant, offset: 10863, length: 1, content: 悲X19n0344_p0348a09, 大: 慈, 甲: 悲}
+  - {type: variant, offset: 10863, length: 1, content: 難X19n0344_p0384b09, 大: 雖, 甲: 難}
+  - {type: variant, offset: 10864, length: 2, content: 聽聞, 甲: 聞聽}
+  - {type: variant, offset: 10870, length: 1, content: 現, 甲: 施}
+  - {type: variant, offset: 10872, length: 1, content: 或, 甲: ''}
+  - {type: variant, offset: 10882, length: 1, content: 愧X19n0344_p0371b15, 大: 悔, 原: 愧, 甲: 愧}
+  - {type: variant, offset: 10886, length: 1, content: 上, 甲: 土}
+  - {type: variant, offset: 10897, length: 1, content: 苦X19n0344_p0348a12, 大: 若, 甲: 苦}
+  - {type: variant, offset: 10898, length: 1, content: 尊, 甲: 尊住}
+  - {type: variant, offset: 10901, length: 2, content: 各使X19n0344_p0299a05, 大: 若便, 甲: 各使}
+  - {type: variant, offset: 10902, length: 1, content: 餘, 甲: 餘所能}
+  - {type: variant, offset: 10927, length: 1, content: 善, 甲: 喜}
+  - {type: variant, offset: 10930, length: 1, content: 喚X19n0344_p0324a13, 大: 嘆, 甲: 喚}
+  - {type: variant, offset: 10935, length: 0, content: X19n0344_p0348a14, 大: 曰, 甲: ''}
+  - {type: variant, offset: 10937, length: 1, content: 遂, 原: 還}
+  - {type: variant, offset: 10938, length: 1, content: 中, 甲: ''}
+  - {type: variant, offset: 10940, length: 2, content: 修於, 甲: 是脩}
+  - {type: variant, offset: 10945, length: 1, content: 二X19n0344_p0384b15, 大: 一, 甲: 二}
+  - {type: variant, offset: 10960, length: 1, content: 珠, 甲: 珠寶}
+  - {type: variant, offset: 10960, length: 1, content: 助, 原: 勸}
+  - {type: variant, offset: 10963, length: 1, content: 亦, 甲: 又}
+  - {type: variant, offset: 10968, length: 1, content: 詞X19n0344_p0299a12, 大: 調, 甲: 詞}
+  - {type: variant, offset: 10973, length: 2, content: 為主, 甲: 主為}
+  - {type: variant, offset: 10987, length: 2, content: 由詞, 甲: 詞由}
+  - {type: variant, offset: 10998, length: 1, content: 除, 甲: 陳}
+  - {type: variant, offset: 11020, length: 1, content: 文, 原: 久}
+  - {type: variant, offset: 11023, length: 1, content: 故, 甲: 故}
+  - {type: variant, offset: 11025, length: 1, content: 蓋, 甲: 蔭}
+  - {type: variant, offset: 11030, length: 0, content: X19n0344_p0371c02, 大: 也, 原: '', 甲: ''}
+  - {type: variant, offset: 11043, length: 1, content: 懷, 甲: 壞}
+  - {type: variant, offset: 11053, length: 1, content: 者, 甲: 昔}
+  - {type: variant, offset: 11063, length: 1, content: 學X19n0344_p0384b23, 大: 字, 甲: 學}
+  - {type: variant, offset: 11071, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 11078, length: 1, content: 慈X19n0344_p0384c01, 大: 慧, 甲: 慈}
+  - {type: variant, offset: 11090, length: 1, content: 列X19n0344_p0273a08, 大: 烈, 甲: 列}
+  - {type: variant, offset: 11090, length: 1, content: 流, 甲: 流}
+  - {type: variant, offset: 11091, length: 1, content: 宴X19n0344_p0299a20, 大: 晏, 甲: 宴}
+  - {type: variant, offset: 11097, length: 1, content: 來X19n0344_p0273a08, 大: 東, 甲: 來}
+  - {type: variant, offset: 11112, length: 1, content: 有, 甲: ''}
+  - {type: variant, offset: 11115, length: 1, content: 無, 甲: 無盡}
+  - {type: variant, offset: 11118, length: 1, content: 無, 甲: ''}
+  - {type: variant, offset: 11120, length: 1, content: 漏, 甲: 染}
+  - {type: variant, offset: 11121, length: 1, content: 體, 甲: 體無盡}
+  - {type: variant, offset: 11124, length: 1, content: 有, 甲: ''}
+  - {type: variant, offset: 11131, length: 1, content: 即, 甲: 則}
+  - {type: variant, offset: 11141, length: 2, content: 不二X19n0344_p0359b07, 大: 不, 甲: 不二}
+  - {type: variant, offset: 11155, length: 1, content: 令, 甲: 住}
+  - {type: variant, offset: 11178, length: 1, content: 等, 甲: 爾}
+  - {type: variant, offset: 11184, length: 1, content: 想, 甲: 相}
+  - {type: variant, offset: 11187, length: 1, content: 間X19n0344_p0312b19, 大: 同, 甲: 間}
+  - {type: variant, offset: 11193, length: 1, content: 中, 甲: ''}
+  - {type: variant, offset: 11194, length: 1, content: 者X19n0344_p0371c13, 大: 有, 甲: 者}
+  - {type: variant, offset: 11208, length: 1, content: 方, 甲: 乃}
+  - {type: variant, offset: 11210, length: 1, content: 我, 甲: ''}
+  - {type: variant, offset: 11212, length: 1, content: 所, 甲: ''}
+  - {type: variant, offset: 11224, length: 1, content: 品, 甲: 梵}
+  - {type: variant, offset: 11229, length: 1, content: 殖, 原: 在}
+  - {type: variant, offset: 11230, length: 1, content: 地, 甲: 地}
+  - {type: variant, offset: 11239, length: 1, content: 盡, 甲: 盡}
+  - {type: variant, offset: 11242, length: 1, content: 貌, 大: 貎, 甲: 體}
+  - {type: variant, offset: 11267, length: 1, content: 名, 甲: 若}
+  - {type: variant, offset: 11277, length: 1, content: 眾, 甲: 象}
+  - {type: variant, offset: 11284, length: 1, content: 住, 甲: 盡}
+  - {type: variant, offset: 11286, length: 2, content: 不二X19n0344_p0359b16, 大: 不, 甲: 不二}
+  - {type: variant, offset: 11292, length: 1, content: 刪, 甲: 則}
+  - {type: variant, offset: 11322, length: 1, content: 故, 甲: 分}
+  - {type: variant, offset: 11324, length: 1, content: 實, 甲: ''}
+  - {type: variant, offset: 11356, length: 1, content: 言, 甲: 言諸}
+  - {type: variant, offset: 11358, length: 1, content: 等, 甲: ''}
+  - {type: variant, offset: 11362, length: 1, content: 倒, 甲: 例}
+  - {type: variant, offset: 11367, length: 1, content: 授X19n0344_p0384c20, 大: 受, 甲: 授}
+  - {type: variant, offset: 11392, length: 1, content: 體, 甲: 識}
+  - {type: variant, offset: 11394, length: 1, content: 本X19n0344_p0273b02, 大: 太, 甲: 本}
+  - {type: variant, offset: 11403, length: 1, content: 又, 甲: 支}
+  - {type: variant, offset: 11404, length: 1, content: 四, 甲: 四大}
+  - {type: variant, offset: 11412, length: 1, content: 依, 甲: 為}
+  - {type: variant, offset: 11423, length: 1, content: 誡, 甲: 戒}
+  - {type: variant, offset: 11424, length: 1, content: 想, 甲: 相}
+  - {type: variant, offset: 11430, length: 1, content: 旨X19n0344_p0299b16, 大: 者, 甲: 旨}
+  - {type: variant, offset: 11430, length: 1, content: 者, 甲: 剩}
+  - {type: variant, offset: 11431, length: 1, content: 逆, 甲: 迷}
+  - {type: variant, offset: 11456, length: 1, content: 均, 原: 易}
+  - {type: variant, offset: 11477, length: 1, content: 取, 甲: 所}
+  - {type: variant, offset: 11486, length: 1, content: 起, 原: 起故, 甲: 起故}
+  - {type: variant, offset: 11493, length: 1, content: 心, 原: 心而不能亡有漏之身}
+  - {type: variant, offset: 11494, length: 1, content: 熟X19n0344_p0372a10, 大: 就, 甲: 熟}
+  - {type: variant, offset: 11513, length: 1, content: 也, 甲: 也此上應理義}
+  - {type: variant, offset: 11527, length: 1, content: 厭, 甲: 壓}
+  - {type: variant, offset: 11528, length: 1, content: 天, 甲: 天}
+  - {type: variant, offset: 11540, length: 1, content: 娑, 大: 婆}
+  - {type: variant, offset: 11542, length: 1, content: 剎, 大: 婆, 甲: 剎}
+  - {type: variant, offset: 11543, length: 1, content: 娑, 大: 剎, 甲: 剎}
+  - {type: variant, offset: 11548, length: 1, content: 弘, 甲: 加}
+  - {type: variant, offset: 11555, length: 1, content: 發T38n1782_p1063b07, 大: 支, 原: 發}
+  - {type: variant, offset: 11562, length: 1, content: 云, 甲: 道}
+  - {type: variant, offset: 11562, length: 1, content: 捲, 甲: 捲}
+  - {type: variant, offset: 11563, length: 1, content: 捲, 甲: 捲}
+  - {type: variant, offset: 11565, length: 1, content: 捲, 甲: 捲}
+  - {type: variant, offset: 11572, length: 1, content: 捲, 甲: 捲}
+  - {type: variant, offset: 11575, length: 3, content: 滅心於X19n0344_p0299b23, 大: 滅, 甲: 滅心於}
+  - {type: variant, offset: 11576, length: 1, content: 瞻X19n0344_p0372a16, 大: 膽, 甲: 瞻}
+  - {type: variant, offset: 11582, length: 1, content: 滅, 原: 藏, 甲: 藏}
+  - {type: variant, offset: 11592, length: 1, content: 進, 原: 進息}
+  - {type: variant, offset: 11596, length: 1, content: 要, 甲: 惡}
+  - {type: variant, offset: 11596, length: 1, content: 火, 甲: 大}
+  - {type: variant, offset: 11618, length: 1, content: 未X19n0344_p0372a19, 大: 末, 甲: 未}
+  - {type: variant, offset: 11624, length: 2, content: 攝持, 甲: 持攝}
+  - {type: variant, offset: 11630, length: 1, content: 義X19n0344_p0299c03, 大: 空, 甲: 義}
+  - {type: variant, offset: 11637, length: 1, content: 第, 甲: ''}
+  - {type: variant, offset: 11668, length: 1, content: 誑, 甲: 詐}
+  - {type: variant, offset: 11668, length: 1, content: 於X19n0344_p0299c05, 大: 方, 原: 於, 甲: 於}
+  - {type: variant, offset: 11681, length: 2, content: 中故X19n0344_p0288b06, 大: 中, 甲: 中故}
+  - {type: variant, offset: 11690, length: 1, content: 遊X19n0344_p0372a24, 大: 淤, 甲: 遊}
+  - {type: variant, offset: 11694, length: 1, content: 趣X19n0344_p0372a24, 大: 起, 甲: 趣}
+  - {type: variant, offset: 11695, length: 1, content: 淪, 甲: 倫}
+  - {type: variant, offset: 11707, length: 1, content: 歡, 大: 勸}
+  - {type: variant, offset: 11708, length: 0, content: X19n0344_p0349a02, 大: 故, 甲: ''}
+  - {type: variant, offset: 11726, length: 2, content: 二依, 甲: 土佛}
+  - {type: variant, offset: 11731, length: 0, content: X19n0344_p0324c16, 大: 住, 甲: ''}
+  - {type: variant, offset: 11741, length: 1, content: 既, 甲: 已}
+  - {type: variant, offset: 11752, length: 1, content: 喜T16n0680_p0720c02T16n0680_p0720c27, 大: 嘉, 甲: 喜}
+  - {type: variant, offset: 11753, length: 2, content: 不實, 大: 實, 甲: 不實}
+  - {type: variant, offset: 11764, length: 1, content: 宮, 原: 冥}
+  - {type: variant, offset: 11792, length: 1, content: 闕, 甲: 𨷂}
+  - {type: variant, offset: 11801, length: 1, content: 齊T38n1781_p0937a02T85n2772_p0377c26, 大: 濟}
+  - {type: variant, offset: 11806, length: 1, content: 今, 原: ''}
+  - {type: variant, offset: 11807, length: 1, content: 手T38n1782_p1113c05, 大: 乎, 甲: 手}
+  - {type: variant, offset: 11815, length: 1, content: 劣X19n0344_p0299c13, 大: 省, 甲: 劣}
+  - {type: variant, offset: 11838, length: 1, content: 等X19n0344_p0360a02, 大: 小, 原: 等, 甲: 等}
+  - {type: variant, offset: 11846, length: 1, content: 蛟, 甲: 蚊}
+  - {type: variant, offset: 11856, length: 1, content: 也, 甲: 已}
+  - {type: variant, offset: 11873, length: 1, content: 擁X19n0344_p0385b07, 大: 權, 甲: 擁}
+  - {type: variant, offset: 11877, length: 1, content: 有, 甲: 符}
+  - {type: variant, offset: 11888, length: 1, content: 以, 甲: 已}
+  - {type: variant, offset: 11891, length: 1, content: 已, 甲: 以}
+  - {type: variant, offset: 11894, length: 1, content: 非, 甲: 非九}
+  - {type: variant, offset: 11909, length: 1, content: 持, 甲: 治}
+  - {type: variant, offset: 11910, length: 1, content: 第, 甲: ''}
+  - {type: variant, offset: 11923, length: 1, content: 異, 甲: 具}
+  - {type: variant, offset: 11964, length: 1, content: 即X19n0344_p0360a10, 大: 尋, 甲: 即}
+  - {type: variant, offset: 11977, length: 1, content: 而, 甲: ''}
+  - {type: variant, offset: 11980, length: 1, content: 境, 甲: 境而}
+  - {type: variant, offset: 11983, length: 1, content: 而, 甲: ''}
+  - {type: variant, offset: 11984, length: 1, content: 進, 甲: ''}
+  - {type: variant, offset: 12004, length: 1, content: 本, 甲: ''}
+  - {type: variant, offset: 12004, length: 1, content: 復X19n0344_p0360a13, 大: 後, 甲: 復}
+  - {type: variant, offset: 12019, length: 1, content: 歸, 甲: 從}
+  - {type: variant, offset: 12019, length: 2, content: 三初, 甲: 初三}
+  - {type: variant, offset: 12065, length: 0, content: X19n0344_p0254c17, 大: 亦, 甲: ''}
+  - {type: variant, offset: 12068, length: 1, content: 經, 原: 說, 甲: 說}
+  - {type: variant, offset: 12068, length: 1, content: 孜, 甲: 攻}
+  - {type: variant, offset: 12070, length: 1, content: 孜, 甲: 攻}
+  - {type: variant, offset: 12072, length: 1, content: 疑X19n0344_p0360a17, 大: 凝, 甲: 疑}
+  - {type: variant, offset: 12081, length: 1, content: 獷, 大: 礦}
+  - {type: variant, offset: 12085, length: 1, content: 轉T09n0278_p0466a01T33n1710_p0526b22, 大: 縛, 甲: 轉}
+  - {type: variant, offset: 12085, length: 1, content: 沒, 甲: 投}
+  - {type: variant, offset: 12090, length: 1, content: 復X19n0344_p0360a18, 大: 後, 甲: 復}
+  - {type: variant, offset: 12093, length: 1, content: 云, 甲: 心}
+  - {type: variant, offset: 12104, length: 1, content: 今, 原: 今說, 甲: 今說}
+  - {type: variant, offset: 12105, length: 1, content: 彼, 甲: 後}
+  - {type: variant, offset: 12116, length: 1, content: 道, 甲: 導}
+  - {type: variant, offset: 12141, length: 1, content: 界, 甲: ''}
+  - {type: variant, offset: 12163, length: 2, content: 造作, 甲: 作造}
+  - {type: variant, offset: 12168, length: 1, content: 顯, 甲: ''}
+  - {type: variant, offset: 12172, length: 1, content: 比, 原: 此}
+  - {type: variant, offset: 12204, length: 1, content: 巍, 甲: 山巍}
+  - {type: variant, offset: 12221, length: 1, content: 知, 甲: 如}
+  - {type: variant, offset: 12227, length: 2, content: 不二X19n0344_p0360b02, 大: 不, 甲: 不二}
+  - {type: variant, offset: 12246, length: 1, content: 惛, 甲: 昏}
+  - {type: variant, offset: 12249, length: 1, content: 起, 甲: 依}
+  - {type: variant, offset: 12253, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 12255, length: 1, content: 收, 甲: 收}
+  - {type: variant, offset: 12274, length: 1, content: 定, 甲: 是}
+  - {type: variant, offset: 12292, length: 1, content: 二, 甲: 土}
+  - {type: variant, offset: 12299, length: 1, content: 擁X19n0344_p0372c15, 大: 權, 甲: 擁}
+  - {type: variant, offset: 12328, length: 1, content: 應, 甲: 菩薩能為故雖不捨生死而無煩惱雖入涅槃而無所住應}
+  - {type: variant, offset: 12331, length: 1, content: 無, 原: ''}
+  - {type: variant, offset: 12339, length: 2, content: 邪路, 甲: 耶斷}
+  - {type: variant, offset: 12347, length: 1, content: 二, 甲: 土}
+  - {type: variant, offset: 12351, length: 1, content: 巍, 甲: 然}
+  - {type: variant, offset: 12371, length: 1, content: 不, 甲: 亦}
+  - {type: variant, offset: 12379, length: 1, content: 來, 甲: 末}
+  - {type: variant, offset: 12383, length: 1, content: 中, 甲: 下}
+  - {type: variant, offset: 12390, length: 1, content: 亨, 大: 享}
+  - {type: variant, offset: 12405, length: 1, content: 性, 甲: 法}
+  - {type: variant, offset: 12406, length: 1, content: 染X19n0344_p0372c22, 大: 深, 甲: 染}
+  - {type: variant, offset: 12415, length: 1, content: 覺, 甲: 覺}
+  - {type: variant, offset: 12418, length: 1, content: 諸, 甲: 端}
+  - {type: variant, offset: 12421, length: 1, content: 若, 甲: ''}
+  - {type: variant, offset: 12423, length: 2, content: 本來, 甲: ''}
+  - {type: variant, offset: 12424, length: 1, content: 總, 原: 總明, 甲: 總明}
+  - {type: variant, offset: 12425, length: 1, content: 轂X19n0344_p0325b10, 大: 較, 甲: 穀}
+  - {type: variant, offset: 12425, length: 1, content: 同, 原: 因, 甲: 因}
+  - {type: variant, offset: 12428, length: 1, content: 則, 甲: 即}
+  - {type: variant, offset: 12435, length: 1, content: 末, 原: 來}
+  - {type: variant, offset: 12439, length: 1, content: 取, 甲: 所}
+  - {type: variant, offset: 12442, length: 1, content: 遂, 甲: 逐}
+  - {type: variant, offset: 12443, length: 1, content: 應, 原: 應取, 甲: 應取}
+  - {type: variant, offset: 12445, length: 1, content: 都, 甲: 覩}
+  - {type: variant, offset: 12458, length: 1, content: 蘇, 原: 葪}
+  - {type: variant, offset: 12480, length: 2, content: 處謂, 甲: 所詮}
+  - {type: variant, offset: 12483, length: 1, content: 暗, 甲: 明}
+  - {type: variant, offset: 12488, length: 1, content: 胦, 甲: 軼}
+  - {type: variant, offset: 12489, length: 2, content: 行故X19n0344_p0300b06, 大: 行, 甲: 行故}
+  - {type: variant, offset: 12490, length: 1, content: 言, 原: 古}
+  - {type: variant, offset: 12514, length: 1, content: 策, 原: ''}
+  - {type: variant, offset: 12514, length: 1, content: 閏, 大: 𨳝}
+  - {type: variant, offset: 12524, length: 1, content: 倒, 甲: 側}
+  - {type: variant, offset: 12547, length: 1, content: 腨, 原: 㬉}
+  - {type: variant, offset: 12549, length: 2, content: 菽者X19n0344_p0300b11, 大: 者菽, 甲: 菽者}
+  - {type: variant, offset: 12552, length: 1, content: 邪T38n1782_p1093b02, 大: 耶}
+  - {type: variant, offset: 12561, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 12563, length: 1, content: 綠X19n0344_p0300b11, 大: 緣, 原: 綠, 甲: 綠}
+  - {type: variant, offset: 12568, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 12574, length: 1, content: 闕, 甲: 𨷂}
+  - {type: variant, offset: 12577, length: 1, content: 闕, 甲: 𨷂}
+  - {type: variant, offset: 12585, length: 0, content: X19n0344_p0255a20, 大: 我, 甲: ''}
+  - {type: variant, offset: 12613, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 12618, length: 1, content: 見, 甲: ''}
+  - {type: variant, offset: 12637, length: 1, content: 潤, 甲: 軟}
+  - {type: variant, offset: 12651, length: 1, content: 姓X19n0344_p0274b03, 大: 姪, 甲: 姓}
+  - {type: variant, offset: 12654, length: 1, content: 毘, 甲: 吡}
+  - {type: variant, offset: 12682, length: 1, content: 光, 甲: 晃}
+  - {type: variant, offset: 12688, length: 1, content: 毘, 甲: 吡}
+  - {type: variant, offset: 12705, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 12712, length: 1, content: 毘, 甲: 吡}
+  - {type: variant, offset: 12721, length: 1, content: 道, 甲: 通}
+  - {type: variant, offset: 12736, length: 1, content: 記, 甲: 無}
+  - {type: variant, offset: 12748, length: 1, content: 圓, 甲: 洪}
+  - {type: variant, offset: 12752, length: 1, content: 軌X19n0344_p0300b24, 大: 執, 甲: 軌}
+  - {type: variant, offset: 12763, length: 1, content: 願, 甲: 顧}
+  - {type: variant, offset: 12774, length: 2, content: 真如, 原: ''}
+  - {type: variant, offset: 12781, length: 1, content: 諸, 甲: 諾}
+  - {type: variant, offset: 12782, length: 1, content: 婆, 甲: 婆}
+  - {type: variant, offset: 12797, length: 1, content: 臘, 甲: ''}
+  - {type: variant, offset: 12805, length: 2, content: 無此, 原: 此無, 甲: 此無}
+  - {type: variant, offset: 12821, length: 1, content: 者, 甲: ''}
+  - {type: variant, offset: 12866, length: 1, content: 故, 甲: 說}
+  - {type: variant, offset: 12889, length: 1, content: 微, 甲: 徵}
+  - {type: variant, offset: 12896, length: 1, content: 摧, 原: 擁, 甲: 擁}
+  - {type: variant, offset: 12903, length: 1, content: 虔, 甲: 此虔}
+  - {type: variant, offset: 12911, length: 1, content: 適, 甲: 適悅}
+  - {type: variant, offset: 12912, length: 1, content: 耶X19n0344_p0373b12, 大: 那, 甲: 耶}
+  - {type: variant, offset: 12926, length: 1, content: 種, 甲: 種}
+  - {type: variant, offset: 12927, length: 1, content: 重, 甲: ''}
+  - {type: variant, offset: 12946, length: 1, content: 清X19n0344_p0373b13, 大: 請, 甲: 清}
+  - {type: variant, offset: 12958, length: 1, content: 洪X19n0344_p0325c14, 大: 供, 甲: 洪}
+  - {type: variant, offset: 13007, length: 1, content: 說, 甲: 言說}
+  - {type: variant, offset: 13009, length: 1, content: 此X19n0344_p0289b04, 大: 之, 甲: 此}
+  - {type: variant, offset: 13015, length: 1, content: 觀, 甲: 覩}
+  - {type: variant, offset: 13017, length: 1, content: 何X19n0344_p0314a07, 大: 所, 甲: 何}
+  - {type: variant, offset: 13033, length: 1, content: 叔X19n0344_p0255b20, 大: 林, 甲: 叔}
+  - {type: variant, offset: 13049, length: 1, content: 戒X19n0344_p0314a10, 大: 或, 甲: 戒}
+  - {type: variant, offset: 13049, length: 1, content: 都, 甲: 覩}
+  - {type: variant, offset: 13052, length: 1, content: 如, 甲: 如}
+  - {type: variant, offset: 13078, length: 1, content: 大, 甲: 天}
+  - {type: variant, offset: 13083, length: 1, content: 傾, 大: 顧, 甲: 傾}
+  - {type: variant, offset: 13088, length: 1, content: 悟X19n0344_p0361a11, 大: 悎, 甲: 悟}
+  - {type: variant, offset: 13112, length: 1, content: 二X19n0344_p0361a13, 大: 入, 甲: 二}
+  - {type: variant, offset: 13133, length: 1, content: 方, 甲: 力}
+  - {type: variant, offset: 13140, length: 1, content: 己, 大: 已}
+  - {type: variant, offset: 13168, length: 1, content: 義, 原: 義不}
+  - {type: variant, offset: 13168, length: 1, content: 因, 原: 圓, 甲: 圓}
+  - {type: variant, offset: 13175, length: 1, content: 化X19n0344_p0289b12, 大: 他, 甲: 化}
+  - {type: variant, offset: 13177, length: 1, content: 隨, 甲: 墮}
+  - {type: variant, offset: 13194, length: 2, content: 盤結, 甲: 結盤}
+  - {type: variant, offset: 13213, length: 1, content: 河, 甲: ''}
+  - {type: variant, offset: 13216, length: 1, content: 滅, 甲: ''}
+  - {type: variant, offset: 13218, length: 1, content: 上, 甲: ''}
+  - {type: variant, offset: 13227, length: 2, content: 古人, 甲: 舊文}
+  - {type: variant, offset: 13233, length: 1, content: 住, 甲: ''}
+  - {type: variant, offset: 13239, length: 1, content: 惙, 原: 懈}
+  - {type: variant, offset: 13242, length: 1, content: 議, 甲: 議}
+  - {type: variant, offset: 13255, length: 1, content: 所, 甲: 邊}
+  - {type: variant, offset: 13303, length: 1, content: 為, 甲: ''}
+  - {type: variant, offset: 13335, length: 1, content: 觀, 甲: ''}
+  - {type: variant, offset: 13397, length: 1, content: 得, 甲: ''}
+  - {type: variant, offset: 13397, length: 1, content: 相, 甲: 相相}
+  - {type: variant, offset: 13403, length: 1, content: 有X19n0344_p0373c18, 大: 者, 甲: 有}
+  - {type: variant, offset: 13416, length: 1, content: 著, 原: 者, 甲: 者}
+  - {type: variant, offset: 13436, length: 1, content: 念, 甲: 念}
+  - {type: variant, offset: 13449, length: 1, content: 又X19n0344_p0275a04, 大: 文, 甲: 又}
+  - {type: variant, offset: 13452, length: 1, content: 界X19n0344_p0275a04, 大: 所, 甲: 界}
+  - {type: variant, offset: 13457, length: 1, content: 端, 甲: 教}
+  - {type: variant, offset: 13471, length: 1, content: 汎, 甲: 沈}
+  - {type: variant, offset: 13484, length: 1, content: 第, 甲: ''}
+  - {type: variant, offset: 13492, length: 1, content: 問, 甲: 門}
+  - {type: variant, offset: 13509, length: 2, content: 尊䐡X19n0344_p0326a19, 大: 尊, 甲: 尊臍}
+  - {type: variant, offset: 13512, length: 1, content: 曰, 甲: 云}
+  - {type: variant, offset: 13515, length: 1, content: 替, 甲: 贊}
+  - {type: variant, offset: 13550, length: 1, content: 黶, 原: 厭}
+  - {type: variant, offset: 13554, length: 1, content: 默, 甲: 點}
+  - {type: variant, offset: 13558, length: 1, content: 若, 甲: 告}
+  - {type: variant, offset: 13563, length: 1, content: 足, 甲: 掌}
+  - {type: variant, offset: 13577, length: 0, content: X19n0344_p0289c15, 大: 生, 甲: ''}
+  - {type: variant, offset: 13578, length: 1, content: 土, 甲: 劣土}
+  - {type: variant, offset: 13579, length: 1, content: 文X19n0344_p0326a23, 大: 交, 甲: 文}
+  - {type: variant, offset: 13599, length: 1, content: 輝, 甲: 暉}
+  - {type: variant, offset: 13633, length: 1, content: 古, 甲: 舊}
+  - {type: variant, offset: 13638, length: 1, content: 是, 甲: ''}
+  - {type: variant, offset: 13658, length: 2, content: 揚讚, 甲: 讚揚}
+  - {type: variant, offset: 13664, length: 1, content: 是, 甲: 是第}
+  - {type: variant, offset: 13678, length: 1, content: 谷X19n0344_p0326b04, 大: 各, 甲: 谷}
+  - {type: variant, offset: 13712, length: 1, content: 是, 甲: 見}
+  - {type: variant, offset: 13713, length: 1, content: 日, 甲: 目}
+  - {type: variant, offset: 13720, length: 1, content: 漸X19n0344_p0326b06, 大: 漱, 甲: 漸}
+  - {type: variant, offset: 13725, length: 1, content: 法, 甲: 心}
+  - {type: variant, offset: 13758, length: 1, content: 此, 甲: ''}
+  - {type: variant, offset: 13768, length: 1, content: 圓, 甲: 因}
+  - {type: variant, offset: 13815, length: 1, content: 示, 甲: 樂}
+  - {type: variant, offset: 13867, length: 1, content: 無, 原: 無為}
+  - {type: variant, offset: 13897, length: 1, content: 半X19n0344_p0326b16, 大: 生, 甲: 半}
+  - {type: variant, offset: 13920, length: 1, content: 細, 甲: 稠}
+  - {type: variant, offset: 13954, length: 1, content: 於, 甲: 於前}
+  - {type: variant, offset: 13990, length: 1, content: 古, 甲: 舊}
+  - {type: variant, offset: 13997, length: 17, content: 天保六乙未中冬中七日晝寫畢沙門遊識, 甲: ''}
+  - {type: variant, offset: 13999, length: 1, content: 入, 甲: 入}
+  - {type: variant, offset: 14002, length: 0, content: X19n0344_p0326b21, 大: 是, 甲: ''}
+  - {type: variant, offset: 14006, length: 1, content: 濶, 甲: 濶}
+  - {type: variant, offset: 14023, length: 1, content: 竅X19n0344_p0326b21, 大: 眾, 甲: 竅}
+  - {type: variant, offset: 14027, length: 1, content: 好X19n0344_p0326b21, 大: 滿, 甲: 好}
+  - {type: variant, offset: 14029, length: 1, content: 真, 甲: 真}
+  - {type: variant, offset: 14056, length: 1, content: 所, 甲: 故}
+  - {type: variant, offset: 14056, length: 1, content: 常, 甲: 甞}
+  - {type: variant, offset: 14080, length: 1, content: 是X19n0344_p0326c01, 大: 光, 甲: 是}
+  - {type: variant, offset: 14085, length: 1, content: 毀, 甲: 毀可亂}
+  - {type: variant, offset: 14093, length: 1, content: 真, 甲: 其}
+  - {type: variant, offset: 14100, length: 1, content: 蓮, 甲: ''}
+  - {type: variant, offset: 14105, length: 1, content: 古, 甲: 舊}
+  - {type: variant, offset: 14127, length: 1, content: 皮, 甲: 支}
+  - {type: variant, offset: 14134, length: 0, content: X19n0344_p0326c04, 大: 貌, 甲: ''}
+  - {type: variant, offset: 14138, length: 1, content: 法, 甲: ''}
+  - {type: variant, offset: 14142, length: 1, content: 所X19n0344_p0326c04, 大: 諸, 甲: 所}
+  - {type: variant, offset: 14178, length: 1, content: 入, 甲: 人}
+  - {type: variant, offset: 14185, length: 1, content: 來, 甲: 末}
+  - {type: variant, offset: 14191, length: 1, content: 不, 甲: ''}
+  - {type: variant, offset: 14206, length: 1, content: 雀T06n0220_p0968c16, 大: 萑}
+  - {type: variant, offset: 14240, length: 1, content: 勝, 甲: 通}
+  - {type: variant, offset: 14256, length: 1, content: 便, 原: 便成有增益思故執所執有不順空有損減思故撥無, 甲: 便成有增益思故執所執有不順空有損減思故撥無}
+  - {type: variant, offset: 14257, length: 1, content: 網, 甲: 約}
+  - {type: variant, offset: 14284, length: 1, content: 古, 甲: 舊}
+  - {type: variant, offset: 14302, length: 1, content: 古, 甲: 舊}
+  - {type: variant, offset: 14360, length: 2, content: 言音X19n0344_p0326c04, 大: 言, 甲: 言音}
+  - {type: variant, offset: 14430, length: 2, content: 所執, 大: 非所執, 甲: 所執}
+  - {type: variant, offset: 14433, length: 1, content: 古, 甲: 舊}
+  - {type: variant, offset: 14447, length: 1, content: 之, 甲: 歸}
+  - {type: variant, offset: 14463, length: 1, content: 為X19n0344_p0275c13, 大: 名, 甲: 為}
+  - {type: variant, offset: 14482, length: 1, content: 者X19n0344_p0302a08, 大: 有, 甲: 者}
+  - {type: variant, offset: 14499, length: 1, content: 夷X19n0344_p0275c15, 大: 裏, 甲: 夷}
+  - {type: variant, offset: 14501, length: 1, content: 末, 甲: 未}
+  - {type: variant, offset: 14514, length: 1, content: 中, 甲: 中有}
+  - {type: variant, offset: 14515, length: 1, content: 畫X19n0344_p0326c24, 大: 盡, 原: 畫, 甲: 畫}
+  - {type: variant, offset: 14521, length: 1, content: 夷X19n0344_p0275c15, 大: 表, 甲: 夷}
+  - {type: variant, offset: 14533, length: 1, content: 其, 甲: 具}
+  - {type: variant, offset: 14545, length: 1, content: 蔽, 甲: 敞}
+  - {type: variant, offset: 14550, length: 1, content: 離, 甲: 難}
+  - {type: variant, offset: 14565, length: 1, content: 古, 甲: 舊}
+  - {type: variant, offset: 14593, length: 1, content: 末X19n0344_p0256c07, 大: 永, 甲: 末}
+  - {type: variant, offset: 14595, length: 1, content: 此, 甲: 至}
+  - {type: variant, offset: 14615, length: 1, content: 性, 甲: 性故}
+  - {type: variant, offset: 14620, length: 1, content: 從, 甲: 徒}
+  - {type: variant, offset: 14624, length: 1, content: 日, 甲: 月}
+  - {type: variant, offset: 14627, length: 1, content: 前, 甲: 前制}
+  - {type: variant, offset: 14678, length: 1, content: 勝, 甲: 勝義}
+  - {type: variant, offset: 14688, length: 1, content: 如, 甲: 知}
+  - {type: variant, offset: 14698, length: 1, content: 從, 甲: 凝}
+  - {type: variant, offset: 14699, length: 1, content: 密, 甲: 蜜}
+  - {type: variant, offset: 14705, length: 1, content: 辨, 甲: 辦}
+  - {type: variant, offset: 14723, length: 0, content: X19n0344_p0302a23, 大: 主謂, 甲: ''}
+  - {type: variant, offset: 14742, length: 1, content: 談, 甲: 淡}
+  - {type: variant, offset: 14756, length: 1, content: 德, 甲: 能}
+  - {type: variant, offset: 14761, length: 2, content: 甚為, 甲: 為甚}
+  - {type: variant, offset: 14777, length: 1, content: 文, 甲: 支}
+  - {type: variant, offset: 14811, length: 2, content: 施法, 甲: 法施}
+  - {type: variant, offset: 14813, length: 1, content: 如, 原: 加, 甲: 加}
+  - {type: variant, offset: 14833, length: 2, content: 相似, 甲: 似相}
+  - {type: variant, offset: 14860, length: 1, content: 觀X19n0344_p0327a20, 大: 勸, 甲: 觀}
+  - {type: variant, offset: 14887, length: 2, content: 俱不, 原: 俱下, 甲: 但下}
+  - {type: variant, offset: 14898, length: 2, content: 處是, 甲: 是處}
+  - {type: variant, offset: 14901, length: 1, content: 諸, 甲: 無所}
+  - {type: variant, offset: 14911, length: 1, content: 與X19n0344_p0276a14, 大: 千, 甲: 與}
+  - {type: variant, offset: 14919, length: 1, content: 樂, 原: 樂他}
+  - {type: variant, offset: 14930, length: 1, content: 古, 甲: 舊}
+  - {type: variant, offset: 14965, length: 1, content: 法, 原: 諸, 甲: 諸}
+  - {type: variant, offset: 14977, length: 2, content: 法花X19n0344_p0276a17, 大: 花, 甲: 法花}
+  - {type: variant, offset: 15021, length: 1, content: 權, 甲: 根}
+  - {type: variant, offset: 15028, length: 1, content: 幻, 甲: 幻}
+  - {type: variant, offset: 15047, length: 1, content: 矯, 甲: 倦}
+  - {type: variant, offset: 15051, length: 0, content: X19n0344_p0327b07, 大: 不大者也, 原: '', 甲: ''}
+  - {type: variant, offset: 15068, length: 1, content: 知, 甲: 如}
+  - {type: variant, offset: 15082, length: 1, content: 子, 甲: 了}
+  - {type: variant, offset: 15130, length: 1, content: 讚X19n0344_p0302c01, 大: 識, 甲: 讚}
+  - {type: variant, offset: 15135, length: 2, content: 乃應X19n0344_p0302c01, 大: 應, 甲: 乃應}
+  - {type: variant, offset: 15148, length: 1, content: 乘, 甲: 非小}
+  - {type: variant, offset: 15250, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 15301, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 15307, length: 1, content: 解, 甲: 義}
+  - {type: variant, offset: 15308, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 15339, length: 1, content: 辭, 甲: 詞}
+  - {type: variant, offset: 15354, length: 1, content: 還, 甲: 去}
+  - {type: variant, offset: 15381, length: 1, content: 光, 甲: 色}
+  - {type: variant, offset: 15383, length: 1, content: 蔽X19n0344_p0302c17, 大: 弊, 甲: 蔽}
+  - {type: variant, offset: 15404, length: 1, content: 法, 甲: ''}
+  - {type: variant, offset: 15534, length: 1, content: 復, 甲: 復}
+  - {type: variant, offset: 15556, length: 1, content: 藏, 甲: 減}
+  - {type: variant, offset: 15623, length: 1, content: 建X19n0344_p0328a01, 大: 是, 甲: 建}
+  - {type: variant, offset: 15652, length: 1, content: 後X19n0344_p0276c07, 大: 復, 甲: 後}
+  - {type: variant, offset: 15662, length: 2, content: 伏魔, 甲: ''}
+  - {type: variant, offset: 15664, length: 1, content: 名, 甲: 名力}
+  - {type: variant, offset: 15668, length: 1, content: 宣X19n0344_p0328a04, 大: 宜, 甲: 宣}
+  - {type: variant, offset: 15707, length: 1, content: 勸, 甲: ''}
+  - {type: variant, offset: 15781, length: 1, content: 足X19n0344_p0328a11, 大: 是, 原: 足, 甲: 足}
+  - {type: variant, offset: 15880, length: 1, content: 邪, 甲: 耶}
+  - {type: variant, offset: 16160, length: 1, content: 此, 甲: 是}
+  - {type: variant, offset: 16246, length: 1, content: 蜜X19n0344_p0277a15, 大: 密, 甲: 蜜}
+  - {type: variant, offset: 16484, length: 1, content: 即, 甲: 則}
+  - {type: variant, offset: 16493, length: 1, content: 終, 甲: ''}
+  - {type: variant, offset: 16827, length: 1, content: 輪, 甲: 轉}
+  - {type: variant, offset: 16934, length: 1, content: 畏, 甲: 怖}
+  - {type: variant, offset: 16961, length: 1, content: 德, 甲: 德海}
+  - {type: variant, offset: 16988, length: 1, content: 怖, 甲: 怖之}
+  - {type: variant, offset: 17188, length: 1, content: 大, 甲: 太}
+  - {type: variant, offset: 17197, length: 1, content: 憎, 甲: 增}
+  - {type: variant, offset: 17199, length: 1, content: 孰, 甲: 熟}
+  - {type: variant, offset: 17227, length: 2, content: 性故X19n0344_p0277c21, 大: 性, 甲: 性故}
+  - {type: variant, offset: 17240, length: 1, content: 寶X19n0344_p0277c21, 大: 法, 甲: 寶}
+  - {type: variant, offset: 17310, length: 1, content: 前, 甲: ''}
+  - {type: variant, offset: 17315, length: 1, content: 中, 甲: 中此}
+  - {type: variant, offset: 17382, length: 1, content: 共X19n0344_p0278a07, 大: 其, 甲: 共}
+  - {type: variant, offset: 17401, length: 1, content: 二X19n0344_p0278a08, 大: 上, 甲: 二}
+  - {type: variant, offset: 17790, length: 1, content: 喜, 甲: 喜生}
+  - {type: variant, offset: 17793, length: 1, content: 生, 甲: ''}
+  - {type: variant, offset: 17831, length: 1, content: 方, 甲: 力}
+  - {type: variant, offset: 17914, length: 1, content: 畏, 甲: ''}
+  - {type: variant, offset: 17949, length: 1, content: 愛, 甲: 受}
+  - {type: variant, offset: 18090, length: 1, content: 拘T38n1782_p1044a25, 大: 𤘽}
+  - {type: variant, offset: 18487, length: 1, content: 之, 甲: 此}
+  - {type: variant, offset: 18540, length: 1, content: 一, 甲: 初}
+  - {type: variant, offset: 18608, length: 1, content: 及, 甲: 變}
+  - {type: variant, offset: 18619, length: 1, content: 令, 甲: 合}
+  - {type: variant, offset: 18624, length: 1, content: 便, 甲: 後}
+  body: []
+  back: []
+hash: sha256:0ef5f04fcdc76db323950aaed406a7151bd9dd7b85a4625ceccf91fc789a9296
