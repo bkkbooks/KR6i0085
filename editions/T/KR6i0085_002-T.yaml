@@ -8,7 +8,7 @@ body:
   hash: sha256:3b33cad77803b539dcad5d107657fe096fd2e50e4f8475f77ec9ba08e72f976a
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 說無垢稱經疏卷第一本, id: KR6i0085_T_001a-juan-start, juan_n: 001a, jhead: 說無垢稱經疏卷第一本}
-  - {type: 品, offset: 8, content: 1 序品(一本-二末), id: KR6i0085_T_001a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 8, content: 1 序品(一本-二末), id: KR6i0085_T_001a-mulu-1, level: '1', mulu_type: 品}
   - {type: 'cbeta:mulu', offset: 8, content: '1', id: KR6i0085_T_001a-mulu-2, level: '2'}
   - {type: 'cbeta:juan-end', offset: 14816, content: 說無垢稱經疏第一本, id: KR6i0085_T_001a-juan-end, juan_n: 001a, jhead: 說無垢稱經疏第一本}
 metadata:
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T38/T38n1782.xml
     old_id: T38n1782
-hash: sha256:f71f4e6f487ef973bf4241db220d88bbdd87b4982fa05b3ab9e2c46ac15374f0
+hash: sha256:f3b52583523fd82c21dd0e49f7e8b5542353901c7396ac8c58a89a27fad45234

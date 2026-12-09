@@ -8,7 +8,7 @@ body:
   hash: sha256:4261fff7e71ae1802bcb80fe0e6127f3d1a509991a922a381998374c63539649
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 說無垢稱經贊卷第四本, id: KR6i0085_T_004a-juan-start, juan_n: 004a, jhead: 說無垢稱經贊卷第四本}
-  - {type: 品, offset: 3959, content: 4 菩薩品(四本-四末), id: KR6i0085_T_004a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 3959, content: 4 菩薩品(四本-四末), id: KR6i0085_T_004a-mulu-1, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 15849, content: 說無垢稱經贊卷第四本, id: KR6i0085_T_004a-juan-end, juan_n: 004a, jhead: 說無垢稱經贊卷第四本}
 metadata:
   title: 說無垢稱經疏
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T38/T38n1782.xml
     old_id: T38n1782
-hash: sha256:311ceaae03654e3ca41ca1ae33cac08102edfdbebedfec0bbdff8c436eef9c4e
+hash: sha256:4cf838f7c7eed7d747dd3797d06f5d673b63d8bfd9a81c3ca249ae3765c0a2e6

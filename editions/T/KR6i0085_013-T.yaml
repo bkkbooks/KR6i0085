@@ -8,9 +8,9 @@ body:
   hash: sha256:10a5132508f5c6787164f26a4cc62fb64c65558682abc1113d6ff43cf6e798c4
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 說無垢稱經贊卷第六末, id: KR6i0085_T_006b-juan-start, juan_n: 006b, jhead: 說無垢稱經贊卷第六末}
-  - {type: 品, offset: 0, content: 12 觀如來品(六末), id: KR6i0085_T_006b-mulu-1, level: '1'}
-  - {type: 品, offset: 5152, content: 13 法供養品(六末), id: KR6i0085_T_006b-mulu-2, level: '1'}
-  - {type: 品, offset: 10372, content: 14 囑累品(六末), id: KR6i0085_T_006b-mulu-3, level: '1'}
+  - {type: 'cbeta:mulu', offset: 0, content: 12 觀如來品(六末), id: KR6i0085_T_006b-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 5152, content: 13 法供養品(六末), id: KR6i0085_T_006b-mulu-2, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 10372, content: 14 囑累品(六末), id: KR6i0085_T_006b-mulu-3, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 12387, content: 說無垢稱經贊卷第六, id: KR6i0085_T_006b-juan-end, juan_n: 006b, jhead: 說無垢稱經贊卷第六}
 metadata:
   title: 說無垢稱經疏
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T38/T38n1782.xml
     old_id: T38n1782
-hash: sha256:312d501ce9084044066cfb40b6f708b2e022cafc84b4e54ef626f293ffdf7d33
+hash: sha256:30195f77e7fa262fe0d531f4fc9ca14706178009c79537eb95edcb0a390998a5

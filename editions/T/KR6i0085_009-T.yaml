@@ -8,7 +8,7 @@ body:
   hash: sha256:5dfd2e4a4b330f3ca58926473db9b6674dcee8daf421c37e93c4806b73e31f58
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 說無垢稱經贊卷第四末, id: KR6i0085_T_004b-juan-start, juan_n: 004b, jhead: 說無垢稱經贊卷第四末}
-  - {type: 品, offset: 2338, content: 5 問疾品(四末-五本), id: KR6i0085_T_004b-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 2338, content: 5 問疾品(四末-五本), id: KR6i0085_T_004b-mulu-1, level: '1', mulu_type: 品}
   - {type: 'cbeta:mulu', offset: 2338, content: '1', id: KR6i0085_T_004b-mulu-2, level: '2'}
   - {type: 'cbeta:juan-end', offset: 10815, content: 說無垢稱經贊卷第四末, id: KR6i0085_T_004b-juan-end, juan_n: 004b, jhead: 說無垢稱經贊卷第四末}
 metadata:
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T38/T38n1782.xml
     old_id: T38n1782
-hash: sha256:91b8f83cbbba38cc74a965e79118af81290c0061ae26de6154cca09e9f7dd9cb
+hash: sha256:d423df3b2e23dd9c9e1379ffda462beeef8322963d8073563534484a210fcdda

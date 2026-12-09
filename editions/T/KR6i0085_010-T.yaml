@@ -8,8 +8,8 @@ body:
   hash: sha256:1ecce1c3cac35aae2d67a30698b2cbaf4a87748f5dbb6129b796c4f95df48e13
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 說無垢稱經贊卷第五本, id: KR6i0085_T_005a-juan-start, juan_n: 005a, jhead: 說無垢稱經贊卷第五本}
-  - {type: 品, offset: 3717, content: 6 不思議品(五本), id: KR6i0085_T_005a-mulu-1, level: '1'}
-  - {type: 品, offset: 8859, content: 7 觀有情品(五本-五末), id: KR6i0085_T_005a-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 3717, content: 6 不思議品(五本), id: KR6i0085_T_005a-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 8859, content: 7 觀有情品(五本-五末), id: KR6i0085_T_005a-mulu-2, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 11986, content: 說無垢稱經本, id: KR6i0085_T_005a-juan-end, juan_n: 005a, jhead: 說無垢稱經本}
 metadata:
   title: 說無垢稱經疏
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T38/T38n1782.xml
     old_id: T38n1782
-hash: sha256:d4b1e776f849b9ea9c17c51817df4c20c7644dcb4fa55b70282e4647ceb8456f
+hash: sha256:5f5cd58b9d8a592efbdb7a4688567958e6795994070c1ee9ce95779cd906b5d5

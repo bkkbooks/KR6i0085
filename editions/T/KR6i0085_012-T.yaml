@@ -8,8 +8,8 @@ body:
   hash: sha256:54dc285672794a04e5327209c238b3908d74061ae2b2b3d2bff4ddd28eaa68cc
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 說無垢稱經贊卷第六本, id: KR6i0085_T_006a-juan-start, juan_n: 006a, jhead: 說無垢稱經贊卷第六本}
-  - {type: 品, offset: 8, content: 10 香臺品(六本), id: KR6i0085_T_006a-mulu-1, level: '1'}
-  - {type: 品, offset: 6036, content: 11 菩薩行品(六本), id: KR6i0085_T_006a-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 8, content: 10 香臺品(六本), id: KR6i0085_T_006a-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 6036, content: 11 菩薩行品(六本), id: KR6i0085_T_006a-mulu-2, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 14110, content: 說無垢稱經贊卷第六本, id: KR6i0085_T_006a-juan-end, juan_n: 006a, jhead: 說無垢稱經贊卷第六本}
 metadata:
   title: 說無垢稱經疏
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T38/T38n1782.xml
     old_id: T38n1782
-hash: sha256:1c97b471b1856b9cbc59d93d6906ff59037891c302907e77c5c1d06b994bc530
+hash: sha256:e38b88a946081caa432c15191f9aecc0c8926a8681aa3981900bd8cf98022764
